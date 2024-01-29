@@ -1,5 +1,5 @@
 # Table of contents
-1. [Interview 1](home)
+1. [Home](home)
 2. [Problems Selected](Problems-Selected)\
     2.1. [Interview 1](Interview-1)\
     2.2. [Interview 2](Interview-2)\
