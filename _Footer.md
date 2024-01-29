@@ -17,12 +17,6 @@ $~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 To see more about the project click on the [organization]()$~~~~~~~~~~~~~~~~~~~~~~$
 *Tomas* - [See profile](https://github.com/Tomas1307)
 
-<blockquote style="background-color: #fff200; padding: 10px; border-radius: 5px; text-align: center;">
-  <img src="https://educacion.uniandes.edu.co/sites/default/files/Uniandes.png" alt="Your Image" style="display: block; margin: 0 auto; height:2.5rem; object-fit: cover; ">
-</blockquote>
-
-
-
 
 
 
