@@ -1,6 +1,6 @@
 ___
 
-**Departamento de Ingeniería de Sistemas y Computación**$~~~~~~~~~~~~~~~~$
+**Departamento de Ingeniería de Sistemas y Computación**$~~~~~~~~~~~~~~~$
 **Our team**\
 Universidad de los Andes $~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~$
 Daniel - [See profile](https://github.com/danielrealesp)\
