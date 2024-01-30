@@ -22,7 +22,7 @@ The app also could aim to promote active transportation by providing a feature f
 As we are a group of **6 students**, two problems were selected by two members of the team, and the other two problems were selected by only one member of the team. In the next table, you can see the problems and the members of the team that selected them.
 
 <table border="1" class="dataframe">  <thead>    <tr style="text-align: right;">      
-<th>Number</th>      <th>Problem Name</th>      <th>Members</th>    </tr>  </thead>  <tbody>    <tr>      <th>1</th>      <td>Los Andes Parking App</td>      <td><li>Santiago</li></td>    </tr>    <tr>      <th>2</th>      <td>Campus interactive map application.</td>      <td><li>Tales</li><li>Tomas</li></td>    </tr>    <tr>      <th>3</th>      <td>University gastronomic offer</td>      <td><li>Diego</li><li>Jhon</li></td>    </tr>    <tr>      <th>4</th>      <td>Sustainable transportation on a university campus.
+<th>Number</th>      <th>Problem Name</th>      <th>Members</th>    </tr>  </thead>  <tbody>    <tr>      <th>1</th>      <td>Los Andes Parking App</td>      <td><li>Santiago</li><li>Jhon</li></td>    </tr>    <tr>      <th>2</th>      <td>Campus interactive map application.</td>      <td><li>Tales</li><li>Tomas</li></td>    </tr>    <tr>      <th>3</th>      <td>University gastronomic offer</td>      <td><li>Diego</li></td>    </tr>    <tr>      <th>4</th>      <td>Sustainable transportation on a university campus.
 </td>      <td><li>Daniel</li></td>    </tr>  </tbody></table>
 
 ---
