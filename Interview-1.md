@@ -10,7 +10,10 @@
 - **Duration**: Duration of the interview
 
 ## 2. Problem
-Copy and paste the problem that you are going to solve.
+
+It's well known that Los Andes University's parking lots are limited, all potential users (specially students), have to make long lines and wait tens of minutes for being able to park inside the only parking lot that this institution has. One of the biggest problems is not knowing when a parking lot is free, if are they full or what's the approximate time in line for getting a place to park. Knowing the actual situation, if the potential users of the parking lot could get real time information about the parking lot state, statistics about it or even make a reservation, lots of problems related with it could be solved.
+
+
 ## 3. Hypothesis
 ## 4. Methodology Interview
 Each team member must do an interview
