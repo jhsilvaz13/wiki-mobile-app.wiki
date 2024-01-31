@@ -15,17 +15,29 @@ It's well known that Los Andes University's parking lots are limited, all potent
 Knowing the actual situation, if the potential users of the parking lot could get real time information about the parking lot state, statistics about it or even make a reservation, lots of problems related with it could be solved.  
 
 ## 3. Hypothesis
+Because of the Universidad de Los Andes doesn't have a parking lot management system that provides real time information about the parking lot state, students prefer to use other parking services outside the university.
 
-## 3. Methodology Interview
-Each team member must do an interview
-and use the techniques learned in class and described on C1.
-## 4. Questions
-- **Question 1**
-    - **Purpose**: lorem ipsum
- 
-## 5. Complete Situations
 
- You have to identify 4 complete situations for each interview. You
+## 4. Methodology Interview
+The methodology used for the interview was
+## 5. Questions
+According to the types of questions that was reviewed on the C1, the interviewee has to answer some differents types of questions to extract the information needed for the project. On this way was created the following squential subgroups of questions.
+
+* **Information Questions:** This type of questions only are used to extract some general information. It's important that the interviewee indeed uses the product or service that is being analyzed, on this case the parking lot of the Universidad de los Andes. 
+     - **What is your name?**     
+     - **Which career are you studying?** 
+     - **How many years have you been studying at the university?**
+     - **How many times do you use a car or motorcycle to go to the university?**
+     - **Do you use the parking lot of the university? If so, how many times a week?**
+* **Context Questions:** This type of questions are used to understand the context of the interviewee, and the way that he/she interacts with the problem.  
+    - **Do you use the parking service of the university? If so, since when?**
+    - **In average, how much day of the week do you use the parking service?**
+    - **In average, how much hours do you use this service?**
+    - **Why do you start to use the aparking service of the university?**
+
+## 6. Complete Situations
+
+You have to identify 4 complete situations for each interview. You
 should guide yourself in this process by the guidelines detailed on O1, which refer to:
 "What", "How", "Why" methodology
 
@@ -68,5 +80,5 @@ should guide yourself in this process by the guidelines detailed on O1, which re
 </table>
 
 
-## 6. Results
+## 7. Results
 The audio of the interview is available [here](https://uniandes.padlet.org/isis35101/interviews-202410-5a3vo4a220sv0wm5).
