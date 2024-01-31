@@ -21,20 +21,32 @@ Because of the Universidad de Los Andes doesn't have a parking lot management sy
 ## 4. Methodology Interview
 The methodology used for the interview was
 ## 5. Questions
-According to the types of questions that was reviewed on the C1, the interviewee has to answer some differents types of questions to extract the information needed for the project. On this way was created the following squential subgroups of questions.
+According to the types of questions that was reviewed on the C1, the interviewee has to answer some differents types of questions to extract the information needed for the problem. On this way was created the following squential subgroups of questions.
 
-* **Information Questions:** This type of questions only are used to extract some general information. It's important that the interviewee indeed uses the product or service that is being analyzed, on this case the parking lot of the Universidad de los Andes. 
+* **Information Questions:** This type of questions only are used to extract some general information. It's important that the interviewee indeed uses the product or service that is being analyzed, on this case the parking lot of the Universidad de los Andes. The big part of the questions are probing questions, so the interviewer can be sure that the interviewee is the right person to answer the questions.
      - **What is your name?**     
      - **Which career are you studying?** 
      - **How many years have you been studying at the university?**
      - **How many times do you use a car or motorcycle to go to the university?**
-     - **Do you use the parking lot of the university? If so, how many times a week?**
-* **Context Questions:** This type of questions are used to understand the context of the interviewee, and the way that he/she interacts with the problem.  
-    - **Do you use the parking service of the university? If so, since when?**
-    - **In average, how much day of the week do you use the parking service?**
-    - **In average, how much hours do you use this service?**
-    - **Why do you start to use the aparking service of the university?**
+     - **Do you use the parking lot of the university? If so, since when?**
 
+* **Context Questions:** This type of questions are used to understand the context of the interviewee, and the way that he/she interacts with the problem. This questions are open questions.
+    - **In average, how much day of the week do you use the parking service?**
+    - **In average, how much hours in a day do you use this service?**
+    - **Why do you start to use the parking service of the university? Didn't you consider other options?**
+
+* **Constrast Questions:** This type of questions are used to contrast the two types of parking service that the interviewee can use, i.e. the parking service of the university and the parking service near the university. The type of question are open question because we want to extract more information about the interviewee's experience.
+    - **Which are the advantages of using the parking service of the university?**
+    - **Did you used other parking services near the university? If so, which are the advantages of using this service?**
+    - **Do you consider that quality on parking services in the university is the same as the quality of the parking services near the university?**
+    - **Did you have any problem with the parking service of the university? If so, which was the problem?**
+
+*  **Focused Questions:** This questions are used to know which are the answers of the interviewee in situation very similar to the problem, the types of questions are checking and leading.
+    - **Suppose that you should to use parking service of the university, but you don't know if the parking lot is full. Do you prefer wait for a place or use another parking service near the university? Suppose the situations where:**
+        - You have a class in 10 minutes.
+        - You have sufficient time to wait for a place.
+        - You knowed that the parking lot is full.
+    - **If exists a parking service near the university that provides real time information about the parking lot state, statistics about it or even make a reservation, would you use this service? Why?**
 ## 6. Complete Situations
 
 You have to identify 4 complete situations for each interview. You
