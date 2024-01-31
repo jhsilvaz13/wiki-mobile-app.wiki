@@ -23,7 +23,24 @@ Each team member must do an interview
 and use the techniques learned in class and described on C1.
 ## 5. Questions
 - **Question 1**
-    - **Purpose**: lorem ipsum
+    - How do you currently perceive the parking situation at the University of the Andes?. Can you share any specific experience you have faced while trying to park on the campus.
+
+- **Question 2**
+    - What impact do you think a real-time information system for the university parking lots, providing details such as availability, popularity and reservation options, could have a change of the overall user experience of students and other potential users.
+
+- **Question 3**
+    - Could you describe any specific instances where the lack of real-time information about the full status of the parking lot has caused inconvenience or disruptions in your daily routine at the university.
+
+- **Question 4**
+    - Can the implementation of the parking time management system influence your decision-making process when it comes to choosing whether or not to drive to the campus?. Why?
+
+- **Question 4**
+    - Can the implementation of the parking time management system influence your decision-making process when it comes to choosing whether or not to drive to the campus?. Why?.
+
+- **Question 5**
+    - From your perspective, do you consider any additional features or information would you find most valuable in a real-time parking information system for the University?. If the answer is yes, which features would you consider?
+
+
  
 ## 6. Complete Situations
 
