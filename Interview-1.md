@@ -1,12 +1,12 @@
 ## 1. Information of the interview
-- **Interviewer**: Name of the interviewer
-- **Interviewee**: Name of the interviewee
-    - **Role**: Role of the interviewee(Student, Teacher, Which career, etc.)
-    - **Age**: Age of the interviewee
+- **Interviewer**: Fernando Alvarez
+- **Interviewer**: Santiago Pardo Morales
+    - **Role**: Electronic and Electrical Engineering Student
+    - **Age**: 21
 
-- **Date**: Date of the interview
-- **Place**: Place of the interview
-- **Type of interview**: Type of interview (face-to-face, virtual, etc.)
+- **Date**: January 30th 2024
+- **Place**: Zoom Interview
+- **Type of interview**: Virtual Interview
 - **Duration**: Duration of the interview
 
 ## 2. Problem
