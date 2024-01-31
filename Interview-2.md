@@ -47,6 +47,7 @@ According to the types of questions that was reviewed on the C1, the interviewee
         - You have sufficient time to wait for a place.
         - You knowed that the parking lot is full.
     - **If exists a parking service near the university that provides real time information about the parking lot state, statistics about it or even make a reservation, would you use this service? Why?**
+
 ## 6. Complete Situations
 
 You have to identify 4 complete situations for each interview. You
@@ -93,4 +94,4 @@ should guide yourself in this process by the guidelines detailed on O1, which re
 
 
 ## 7. Results
-The audio of the interview is available [here](https://uniandes.padlet.org/isis35101/interviews-202410-5a3vo4a220sv0wm5).
+The audio of the interview is available [here](paste the link here).
