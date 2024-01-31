@@ -5,7 +5,7 @@
     - **Age**: 21
 
 - **Date**: January 30th 2024
-- **Place**: Zoom Interview
+- **Place**: Zoom Meeting
 - **Type of interview**: Virtual Interview
 - **Duration**: Duration of the interview
 
