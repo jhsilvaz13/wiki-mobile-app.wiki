@@ -19,7 +19,7 @@ Because of the Universidad de Los Andes doesn't have a parking lot management sy
 
 
 ## 4. Methodology Interview
-The methodology used for the interview was
+The interview was conducted on a virtual meeting, using some of the techniques learned in class, such as the use of open, closed, probing, leading and checking questions. The interview was conducted in a sequential way, starting with the information questions, then the context questions, the contrast questions and finally the focused questions. Below are the questions used in the interview.
 ## 5. Questions
 According to the types of questions that was reviewed on the C1, the interviewee has to answer some differents types of questions to extract the information needed for the problem. On this way was created the following squential subgroups of questions.
 
