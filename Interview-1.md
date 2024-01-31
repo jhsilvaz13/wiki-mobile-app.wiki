@@ -1,6 +1,6 @@
 ## 1. Information of the interview
 - **Interviewer**: Fernando Alvarez
-- **Interviewer**: Santiago Pardo Morales
+- **Interviewee**: Santiago Pardo Morales
     - **Role**: Electronic and Electrical Engineering Student
     - **Age**: 21
 
@@ -15,6 +15,9 @@ It's well known that Los Andes University's parking lots are limited, all potent
 
 
 ## 3. Hypothesis
+
+Implementing a real-time information system, such as availability, popularity, statistics and reservations for the University of the Andes' parking lot, will extensively lessen congestion, waiting instances and normal inconvenience for users, specially students. This development in parking management is anticipated to enhance person revel in, streamline the parking system, and contribute to extra efficient and satisfactory parking system of the University.
+
 ## 4. Methodology Interview
 Each team member must do an interview
 and use the techniques learned in class and described on C1.
