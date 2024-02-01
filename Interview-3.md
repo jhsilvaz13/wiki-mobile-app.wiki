@@ -49,10 +49,10 @@ should guide yourself in this process by the guidelines detailed on O1, which re
 </tr>
 <tr>
     <td>1</td>
-    <td>Text</td>
-    <td>Text</td>
-    <td>Text</td>
-    <td>Text</td>
+    <td> Students of advanced semesters, including the ninth, experience ongoing difficulties in orientation on campus.</td>
+    <td> Despite being in higher semesters, they still struggle to navigate, particularly in buildings with multiple classes.</td>
+    <td> The persistence of orientation challenges throughout the academic journey suggests that current solutions might not adequately address the evolving needs of students in different semesters.</td>
+    <td> Students in advanced semesters (e.g., ninth) who face ongoing orientation challenges.</td>
 </tr>
 <tr>
     <td>2</td>
