@@ -7,7 +7,7 @@
 - **Date**: 1 Feb 2024
 - **Place**: University
 - **Type of interview**: Virtual
-- **Duration**: Duration of the interview
+- **Duration**: 5 minutes
 
 ## 2. Problem
 There are a lot of different places for eating breakfast, lunch, snacks, desserts or drink some coffee around the university. But, is there a place where to find the diverse offer? The answer is sadly negative. This hinders the possibility of people to know new places, prevents the gastronomic offer diversification and obstructs the growth of establishments with potential. Finally, nowadays the most powerful way in which a place can make itself known in the community is by voice to voice, using advertisements or being located on a concurrent place.
