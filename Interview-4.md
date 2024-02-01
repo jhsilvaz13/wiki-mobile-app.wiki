@@ -1,12 +1,12 @@
 ## 1. Information of the interview
-- **Interviewer**: Name of the interviewer
-- **Interviewee**: Name of the interviewee
-    - **Role**: Role of the interviewee(Student, Teacher, Which career, etc.)
-    - **Age**: Age of the interviewee
+- **Interviewer**: Diego Rubio
+- **Interviewee**: Santiago Diaz
+    - **Role**: Systems engineering student
+    - **Age**: 22
 
-- **Date**: Date of the interview
-- **Place**: Place of the interview
-- **Type of interview**: Type of interview (face-to-face, virtual, etc.)
+- **Date**: 1 Feb 2024
+- **Place**: University
+- **Type of interview**: Virtual
 - **Duration**: Duration of the interview
 
 ## 2. Problem
