@@ -72,4 +72,7 @@ should guide yourself in this process by the guidelines detailed on O1, which re
 </table>
 
 ## 7. Results - Summary
-The audio of the interview is available [here](paste the link here).    
+The audio of the interview is available [here](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/98b8c1a7-bcdb-4367-a648-a1e1b0419fc6).    
+
+
+
