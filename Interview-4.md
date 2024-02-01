@@ -73,6 +73,5 @@ should guide yourself in this process by the guidelines detailed on O1, which re
 
 ## 7. Results - Summary
 The audio of the interview is available [here](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/98b8c1a7-bcdb-4367-a648-a1e1b0419fc6).    
-
-
+There was no need of a summary because the interview was short and concise
 
