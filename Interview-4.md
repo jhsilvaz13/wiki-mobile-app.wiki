@@ -14,8 +14,7 @@ There are a lot of different places for eating breakfast, lunch, snacks, dessert
 ## 3. Hypothesis
 Given the lack of a centralized place providing information about diverse gastronomic options near the university, people face difficulties in discovering new places to eat, limiting the diversification of the culinary offerings and hindering the growth of potentially successful establishments. 
 ## 4. Methodology Interview
-Each team member must do an interview
-and use the techniques learned in class and described on C1.
+The interview consisted of posing a series of questions centered around the identified problem. The aim was to delve into the individual's experiences and challenges when it comes to discovering diverse gastronomic options near the university. 
 ## 5. Questions
 - **Question 1**
     - **Purpose**: lorem ipsum
