@@ -56,24 +56,24 @@ should guide yourself in this process by the guidelines detailed on O1, which re
 </tr>
 <tr>
     <td>2</td>
-    <td>Text</td>
-    <td>Text</td>
-    <td>Text</td>
-    <td>Text</td>
+    <td>Contrary to expectations, students in higher semesters encounter challenges in specific buildings with multiple classes.</td>
+    <td>They find it difficult to locate themselves efficiently within these buildings, affecting their overall navigation experience.</td>
+    <td> The diversity of needs in different buildings emphasizes the necessity for a solution that caters to the unique challenges posed by specific structures on campus.</td>
+    <td>Students in higher semesters facing challenges in buildings with complex layouts.</td>
 </tr>
 <tr>
     <td>3</td>
-    <td>Text</td>
-    <td>Text</td>
-    <td>Text</td>
-    <td>Text</td>
+    <td>Current locations, as perceived by a ninth-semester student, are considered inadequate, indicating a need for improvement.</td>
+    <td>The student expressed dissatisfaction, suggesting that certain areas lack proper signage or are challenging to navigate.</td>
+    <td>This situation underscores the opportunity to enhance existing information and provide tailored solutions for specific locations, ultimately improving the overall orientation experience.</td>
+    <td>Ninth-semester student dissatisfied with current location information.</td>
 </tr>
 <tr>
     <td>4</td>
-    <td>Text</td>
-    <td>Text</td>
-    <td>Text</td>
-    <td>Text</td>
+    <td>The maximum current location is not perceived as good by a ninth-semester student, emphasizing the importance of intuitiveness.</td>
+    <td>The student's critical evaluation suggests that even experienced users value an intuitive application interface for effective orientation.</td>
+    <td>This highlights the necessity of ensuring that the application is user-friendly, particularly for users who are more experienced in navigating the campus.</td>
+    <td>Ninth-semester student emphasizing the importance of intuitive design for experienced users.</td>
 </tr>
 </table>
 
