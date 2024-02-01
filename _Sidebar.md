@@ -1,7 +1,7 @@
 # Table of contents
 1. [Home](home)
 2. [MS2](MS2)
-    * [Problems Selected](Problems-Selected)
+    * [Selected Problems](Selected-Problems)
         * [Interview 1](Interview-1)
         * [Interview 2](Interview-2)
         * [Interview 3](Interview-3)
