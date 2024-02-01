@@ -1,23 +1,38 @@
 ## 1. Information of the interview
 - **Interviewer**: Tomas Acosta Bernal
 - **Interviewee**: Gabriel Garcia
-    - **Role**: Estudiante Ingeniería Electronica - Noveno Semestre
-    - **Age**: Age of the interviewee
+    - **Role**: Electronic Engineering - Ninth Semester
+    - **Age**: 21
 
-- **Date**: Date of the interview
-- **Place**: Place of the interview
-- **Type of interview**: Type of interview (face-to-face, virtual, etc.)
-- **Duration**: Duration of the interview
+- **Date**: 30/01/2024
+- **Place**: ML - Universidad de los Andes
+- **Type of interview**: face-to-face
+- **Duration**: 3 min
 
 ## 2. Problem
 Copy and paste the problem that you are going to solve.
 ## 3. Hypothesis
+
+The implementation of an interactive map application, designed to provide quick and accurate information about the location of buildings, dining areas, and study spaces, will alleviate the orientation challenges faced by newcomers to the campus. The lack of clear and accessible information regarding building locations and routes negatively impacts users experiences on the campus, and the proposed solution aims to enhance the accessibility and intuitiveness of information to optimize the orientation and navigation experience on campus.
+
 ## 4. Methodology Interview
+
 Each team member must do an interview
 and use the techniques learned in class and described on C1.
+
 ## 5. Questions
-- **Question 1**
-    - **Purpose**: lorem ipsum
+
+Can you share a personal experience regarding difficulties in orienting yourself and finding key locations when you first arrived on campus?
+
+Purpose: To encourage the person to reflect on their initial experiences and challenges when navigating the campus for the first time, providing insights into the specific difficulties faced.
+
+How would you describe the accessibility of information regarding the location of buildings and key areas on campus?
+
+Purpose: To gather perceptions about the current state of information accessibility, aiming to understand whether the existing information is clear, readily available, and easy to access.
+
+Would you be more inclined to use an interactive map application that doesn't require a significant learning curve?
+
+Purpose: To gauge the user's preference for an application that is user-friendly and intuitive, exploring their willingness to adopt a tool that is easy to learn and navigate.
  
 ## 6. Complete Situations
 
