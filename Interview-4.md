@@ -43,10 +43,10 @@ should guide yourself in this process by the guidelines detailed on O1, which re
 </tr>
 <tr>
     <td>1</td>
-    <td>Text</td>
-    <td>Text</td>
-    <td>Text</td>
-    <td>Text</td>
+    <td>Ask the participant to describe a specific instance when they were actively looking for diverse gastronomic options near the university.</td>
+    <td>Inquire about the participant's approach and methods during the situation.</td>
+    <td>Explore the reasons behind their choices and actions during the situation</td>
+    <td>Discuss the outcome of their actions, whether positive or negative, and understand how it impacted their overall experience</td>
 </tr>
 <tr>
     <td>2</td>
