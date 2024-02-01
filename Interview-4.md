@@ -50,24 +50,24 @@ should guide yourself in this process by the guidelines detailed on O1, which re
 </tr>
 <tr>
     <td>2</td>
-    <td>Text</td>
-    <td>Text</td>
-    <td>Text</td>
-    <td>Text</td>
+    <td>Inquire about a recent instance when the participant discovered a new place to eat or drink near the university.</td>
+    <td>Explore the methods and sources the participant used to discover the new dining or drinking place.</td>
+    <td>Investigate the reasons behind their choice of discovering new places using the identified methods.</td>
+    <td>Discuss the outcome of their discovery, evaluating whether the experience was positive and met their expectations.</td>
 </tr>
 <tr>
     <td>3</td>
-    <td>Text</td>
-    <td>Text</td>
-    <td>Text</td>
-    <td>Text</td>
+    <td>Ask the participant to recall a specific time they actively sought diverse gastronomic options near the university</td>
+    <td>Explore the participant's approach and methods during that specific situation</td>
+    <td>Investigate the reasons behind their decision to explore new places at that particular time</td>
+    <td>Discuss the outcome of their actions, whether positive or negative, and understand how it affected their overall experience.</td>
 </tr>
 <tr>
     <td>4</td>
-    <td>Text</td>
-    <td>Text</td>
-    <td>Text</td>
-    <td>Text</td>
+    <td>Ask the participant to recall a time when they learned about a popular dining place through community interaction.</td>
+    <td>Explore the participant's experiences with community interactions and their impact on discovering new dining places.</td>
+    <td>Investigate the reasons behind the participant's reliance on community interactions for dining recommendations.</td>
+    <td>Discuss the outcome of their experience with community-driven dining recommendations and whether they shared their discoveries with others</td>
 </tr>
 </table>
 
