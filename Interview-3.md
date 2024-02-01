@@ -17,22 +17,21 @@ The implementation of an interactive map application, designed to provide quick 
 
 ## 4. Methodology Interview
 
-Each team member must do an interview
-and use the techniques learned in class and described on C1.
+During the in-person interview conducted in the ML building, a methodology centered on observation and active participation was employed. Interviewers aimed to gather detailed information by immersing themselves in the physical campus environment, allowing for a deeper understanding of user experiences. Through direct observation, the goal was to capture natural interactions and challenges that interviewees faced while navigating the campus. Additionally, an open dialogue was encouraged through strategic questions that prompted interviewees to share their personal experiences, highlighting specific difficulties and needs related to orientation in the university setting. This in-person methodology sought not only to obtain verbal responses but also to comprehend interviewees expressions, gestures, and emotions in their real context.
 
 ## 5. Questions
 
-Can you share a personal experience regarding difficulties in orienting yourself and finding key locations when you first arrived on campus?
+**Can you share a personal experience regarding difficulties in orienting yourself and finding key locations when you first arrived on campus?**
 
-Purpose: To encourage the person to reflect on their initial experiences and challenges when navigating the campus for the first time, providing insights into the specific difficulties faced.
+**Purpose:** To encourage the person to reflect on their initial experiences and challenges when navigating the campus for the first time, providing insights into the specific difficulties faced.
 
-How would you describe the accessibility of information regarding the location of buildings and key areas on campus?
+**How would you describe the accessibility of information regarding the location of buildings and key areas on campus?**
 
-Purpose: To gather perceptions about the current state of information accessibility, aiming to understand whether the existing information is clear, readily available, and easy to access.
+**Purpose: **To gather perceptions about the current state of information accessibility, aiming to understand whether the existing information is clear, readily available, and easy to access.
 
-Would you be more inclined to use an interactive map application that doesn't require a significant learning curve?
+**Would you be more inclined to use an interactive map application that doesn't require a significant learning curve?**
 
-Purpose: To gauge the user's preference for an application that is user-friendly and intuitive, exploring their willingness to adopt a tool that is easy to learn and navigate.
+**Purpose:** To gauge the user's preference for an application that is user-friendly and intuitive, exploring their willingness to adopt a tool that is easy to learn and navigate.
  
 ## 6. Complete Situations
 
