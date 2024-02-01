@@ -17,15 +17,15 @@ Given the lack of a centralized place providing information about diverse gastro
 The interview consisted of posing a series of questions centered around the identified problem. The aim was to delve into the individual's experiences and challenges when it comes to discovering diverse gastronomic options near the university. 
 ## 5. Questions
 - **Question 1**: Can you tell me about your experience trying to find diverse gastronomic options near the university? Have you encountered difficulties in discovering new places?
-    - ** Purpose: Understand the participant's personal encounters and challenges when seeking diverse gastronomic options, gaining insights into their specific experiences.
+    - *Purpose*: Understand the participant's personal encounters and challenges when seeking diverse gastronomic options, gaining insights into their specific experiences.
 - **Question 2**: How do you currently discover new places to eat or have a drink near the university? Do you rely on advertising, word of mouth recommendations, or do you search online?
-    - ** Purpose: Explore how the participant currently discovers new dining or drinking places, identifying the primary sources of information and preferences.
+    - *Purpose*: Explore how the participant currently discovers new dining or drinking places, identifying the primary sources of information and preferences.
 - **Question 3**: Do you believe that the lack of diversity in the nearby gastronomic offerings affects your choice of places to eat or drink? Would you like to have access to more diverse options?
-    - ** Purpose: Probe into the participant's perception of the impact of limited gastronomic diversity on their choices and preferences, and assess their interest in having access to a broader range of options.
+    - *Purpose*: Probe into the participant's perception of the impact of limited gastronomic diversity on their choices and preferences, and assess their interest in having access to a broader range of options.
 - **Question 4**: How do you generally find out about new popular places to eat? Do you share your gastronomic discoveries with friends or colleagues? How important is personal recommendation to you?
-     - ** Purpose: Gain insights into how the participant learns about popular dining places, assess the influence of social interactions on their choices, and understand the importance of personal recommendations.
+     - *Purpose*: Gain insights into how the participant learns about popular dining places, assess the influence of social interactions on their choices, and understand the importance of personal recommendations.
 - **Question 5**: Are you aware of cases where potentially successful establishments have faced challenges in growing due to a lack of visibility? Do you think some places could benefit more if they were better known in the community?
-     - ** Purpose: Investigate whether the participant is aware of businesses facing growth challenges due to visibility issues and gather opinions on the potential benefits for establishments if they were more widely recognized in the community.
+     - *Purpose*: Investigate whether the participant is aware of businesses facing growth challenges due to visibility issues and gather opinions on the potential benefits for establishments if they were more widely recognized in the community.
  
 ## 6. Complete Situations
 
