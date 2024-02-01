@@ -1,7 +1,7 @@
 ## 1. Information of the interview
-- **Interviewer**: Name of the interviewer
-- **Interviewee**: Name of the interviewee
-    - **Role**: Role of the interviewee(Student, Teacher, Which career, etc.)
+- **Interviewer**: Tomas Acosta Bernal
+- **Interviewee**: Gabriel Garcia
+    - **Role**: Estudiante Ingeniería Electronica - Noveno Semestre
     - **Age**: Age of the interviewee
 
 - **Date**: Date of the interview
