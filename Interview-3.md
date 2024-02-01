@@ -10,7 +10,10 @@
 - **Duration**: 3 min
 
 ## 2. Problem
-Copy and paste the problem that you are going to solve.
+
+There are a lot of different places for eating breakfast, lunch, snacks, desserts or drink some coffee around the university. But, is there a place where to find the diverse offer? The answer is sadly negative. This hinders the possibility of people to know new places, prevents the gastronomic offer diversification and obstructs the growth of establishments with potential. 
+Finally, nowadays the most powerful way in which a place can make itself known in the community is by voice to voice, using advertisements or being located on a concurrent place.
+
 ## 3. Hypothesis
 
 The implementation of an interactive map application, designed to provide quick and accurate information about the location of buildings, dining areas, and study spaces, will alleviate the orientation challenges faced by newcomers to the campus. The lack of clear and accessible information regarding building locations and routes negatively impacts users experiences on the campus, and the proposed solution aims to enhance the accessibility and intuitiveness of information to optimize the orientation and navigation experience on campus.
@@ -79,4 +82,20 @@ should guide yourself in this process by the guidelines detailed on O1, which re
 
 
 ## 7. Results - Summary
+
+**Continuous Need for Guidance:**
+
+While initially believed that the application would be most beneficial for newcomers to the campus, the interview reveals that even higher-semester students, such as those in the ninth semester, still face difficulties in orienting themselves, especially in buildings with multiple classes. This suggests that the need for guidance persists throughout the academic career.
+
+**Location Challenges in Specific Buildings:**
+
+The perception that only first-semester students would benefit from the application is challenged when it's discovered that those in higher semesters, spending significant time in a single building due to their classes, also encounter challenges in locating certain places on campus. This underscores the importance of considering the diversity of orientation needs in different contexts within the campus.
+
+**Critical Evaluation of Current Locations:**
+
+The mention that the current location is not considered good, even by a ninth-semester student, suggests that specific areas of the university may lack clear signage or be difficult to navigate. This highlights the opportunity to enhance existing information and provide a solution that addresses orientation challenges in specific locations.
+
+**Importance of Intuitiveness:**
+
+Although not explicitly mentioned in the hypothesis, the interview suggests that the maximum current location is not perceived as good by a ninth-semester student. This indicates that intuitiveness and effectiveness of the application will be critical aspects to ensure its utility, even for more experienced users.
 The audio of the interview is available [here](paste the link here).
