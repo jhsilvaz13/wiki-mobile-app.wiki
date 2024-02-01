@@ -17,7 +17,15 @@ Given the lack of a centralized place providing information about diverse gastro
 The interview consisted of posing a series of questions centered around the identified problem. The aim was to delve into the individual's experiences and challenges when it comes to discovering diverse gastronomic options near the university. 
 ## 5. Questions
 - **Question 1**
-    - **Purpose**: lorem ipsum
+    - Can you tell me about your experience trying to find diverse gastronomic options near the university? Have you encountered difficulties in discovering new places?
+- **Question 2**
+    - How do you currently discover new places to eat or have a drink near the university? Do you rely on advertising, word of mouth recommendations, or do you search online?
+- **Question 3**
+    - Do you believe that the lack of diversity in the nearby gastronomic offerings affects your choice of places to eat or drink? Would you like to have access to more diverse options?
+- **Question 4**
+    - How do you generally find out about new popular places to eat? Do you share your gastronomic discoveries with friends or colleagues? How important is personal recommendation to you?
+- **Question 5**
+    - Are you aware of cases where potentially successful establishments have faced challenges in growing due to a lack of visibility? Do you think some places could benefit more if they were better known in the community?
  
 ## 6. Complete Situations
 
