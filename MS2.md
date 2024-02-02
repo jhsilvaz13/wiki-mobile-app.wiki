@@ -44,3 +44,21 @@ detailed on the delivered report."
 based on the brainstorming. Everyone must contribute to this process
 "You should provide evidence that all the team's members contributed, and we
 should be able to verify it."
+
+## Solution
+1. You can see the Selected Problems in the [Selected Problems](Selected-Problems)
+2. You can see each interview structure in the following links:
+    * [Interview 1](Interview-1)
+    * [Interview 2](Interview-2)
+    * [Interview 3](Interview-3)
+    * [Interview 4](Interview-4)
+    * [Interview 5](Interview-5)
+3. You can see a folder with the audio files of the interviews [here]()
+
+4. You can see the complete situations for each interview in the same links of the interviews.
+
+5. You can see the Journey Maps in the [Journey Maps](Journey-Maps)
+
+6. You can see the brainstorming process in the [Brainstorming](Brainstorming-Process)
+
+7. You can see the video of the solution prototype in the [Prototype](Prototype)
