@@ -7,7 +7,6 @@
         * [Interview 3](Interview-3)
         * [Interview 4](Interview-4)
         * [Interview 5](Interview-5)
-        * [Interview 6](Interview-6)
     * [Journey Maps](Journey-Maps)
     * [Brainstorming-Process](Brainstorming-Process)
     * [Prototype](Prototype)
