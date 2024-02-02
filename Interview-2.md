@@ -65,17 +65,17 @@ should guide yourself in this process by the guidelines detailed on O1, which re
 </tr>
 <tr>
     <td>1</td>
-    <td>Text</td>
-    <td>Text</td>
-    <td>Text</td>
-    <td>Text</td>
+    <td>Students are agree with the price of the parking service of the university.</td>
+    <td>Students don't have any problem with the price of the parking service of the university.</td>
+    <td>They think that the price is fair for the service that they receive. Also on comparison with other parking services near the university, the price is similar and even lower in some cases.</td>
+    <td>Students that use frequently the parking service of the university. On this case, the interviewee used the parking service of the university for more than 1 year.</td>
 </tr>
 <tr>
     <td>2</td>
-    <td>Text</td>
-    <td>Text</td>
-    <td>Text</td>
-    <td>Text</td>
+    <td>Students are worried about the security of their vehicles and also about the security of themselves.</td>
+    <td>Students like the security measures that the university has implemented on the parking lot. They feel safe when they use the parking service of the university. They don't like some measures that others parking services near the university has implemented </td>
+    <td>Because in the university, the security measures are more strict than in other parking services near the university. Also, the university has a security team that is always on the parking lot. Finally is more secure to park the vehicle in the university because they don't have to walk long distances to get to the university.</td>
+    <td>Students that use frequently the parking service of the university.</td>
 </tr>
 <tr>
     <td>3</td>
