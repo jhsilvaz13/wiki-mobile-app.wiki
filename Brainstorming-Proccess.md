@@ -1,0 +1,3 @@
+The ideation process commenced with the divergence phase, wherein each team member contributed ideas to address the identified problem. Subsequently, we synthesized all the proposals and selected the most promising one based on criteria evaluating its feasibility and effectiveness in solving the identified issue.
+
+Following this, we created a mockup of the application, providing a visual sketch of our envisioned solution. Additionally, we employed Figma to construct a wireframe, establishing it as our prototype. This approach aligns with our Design Thinking methodology, which integrates empathy, feasibility, and technical viability in problem-solving, ensuring a comprehensive and efficient solution.
