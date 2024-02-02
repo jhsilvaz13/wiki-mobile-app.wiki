@@ -4,7 +4,7 @@ amount of work depends on the size of your team.
 
 ### Deliverable Description
 
-- [X] 1. ***[Max 0 points]*** You have to list the 4 problems that you selected, in O1, in the wiki. If you do not deliver this, your deliverable will not be graded.
+1. ***[Max 0 points]*** You have to list the 4 problems that you selected, in O1, in the wiki. If you do not deliver this, your deliverable will not be graded. [x]
 
 2. **[Max 2 points]** You have to deliver the interview structure used for each interview. This structure should include at least all the questions made in the interviews and the purpose of each question (e.g., get to know the interviewee, get more details of
 the problem that the person is facing, etc.). Each team member must do an interview and use the techniques learned in class and described on C1.
