@@ -1,7 +1,7 @@
 ## 1. Information of the interview
 - **Interviewer**: Jhon Jairo Silva Zabala
 - **Interviewee**: Diego Alejandro Merchan Cifuentes
-    - **Role**: Mechanics Engineer Student
+    - **Role**: Mechanical Engineer Student
     - **Age**: 19
 
 - **Date**: Fecruary 01, 2024
