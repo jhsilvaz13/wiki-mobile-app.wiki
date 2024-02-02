@@ -1,9 +1,8 @@
 ---
 
-**Departamento de Ingeniería de Sistemas y Computación**$~~~~~~~~~~~~~~$
-**Our team**\
+**Departamento de Ingeniería de Sistemas y Computación**\
 Universidad de los Andes $~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~$
-Daniel - [See profile](https://github.com/danielrealesp)\
+**Our team**\
 Pregrado
 $~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~$
 Diego Andrés Rubio - [See profile](https://github.com/diegorubio100)\
