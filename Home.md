@@ -1,1 +1,1 @@
-This is home for documentation of Mobile App Project for Mobile App Building Class
+This is home for documentation of Mobile App Project for Mobile App Building Class. You can find the content index where you can see the deliverables for tasks.
