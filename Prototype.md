@@ -1,1 +1,6 @@
-a
+![Login](https://github.com/jhsilvaz13/wiki-mobile-app/blob/main/assets/images/Login.png)
+![SignUp](https://github.com/jhsilvaz13/wiki-mobile-app/blob/main/assets/images/SignUp.png)
+![Home](https://github.com/jhsilvaz13/wiki-mobile-app/blob/main/assets/images/Home.png)
+![HomeAfterFilter](https://github.com/jhsilvaz13/wiki-mobile-app/blob/main/assets/images/Home-after-filter.png)
+![Restaurant](https://github.com/jhsilvaz13/wiki-mobile-app/blob/main/assets/images/Restaurant.png)
+![Map](https://github.com/jhsilvaz13/wiki-mobile-app/blob/main/assets/images/Map.png)
