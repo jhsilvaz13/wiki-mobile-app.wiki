@@ -79,17 +79,17 @@ should guide yourself in this process by the guidelines detailed on O1, which re
 </tr>
 <tr>
     <td>3</td>
-    <td>Text</td>
-    <td>Text</td>
-    <td>Text</td>
-    <td>Text</td>
+    <td>Students consider that the parking service of the university is better than the parking services near the university.</td>
+    <td>They feels comfortable with the parking service of the university. They don't have any problem with the parking service of the university.</td>
+    <td>Because the parking service of the university is more efficient than the parking services near the university. Also, the parking service of the university is more secure than the parking services near the university.</td>
+    <td>Students that use frequently the parking service of the university.</td>
 </tr>
 <tr>
     <td>4</td>
-    <td>Text</td>
-    <td>Text</td>
-    <td>Text</td>
-    <td>Text</td>
+    <td>Students select a parking service firtsly because of the security measures that the parking service has implemented, also the building structure of the parking lot and finally the price of the parking service.</td>
+    <td> They evaluate this features of the parking service before to select it.</td>
+    <td>hey consider that the security measures are the most important thing when they select a parking service. In a hypothetical situation always they select the parking service that has the best security measures.</td>
+    <td>Students that use frequently the parking service of the university.</td>
 </tr>
 </table>
 
