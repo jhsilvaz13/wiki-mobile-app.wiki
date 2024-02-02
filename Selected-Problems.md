@@ -25,6 +25,6 @@ As we are a group of **6 students**, two problems were selected by two members o
 <th>Number</th>      <th>Problem Name</th>      <th>Members</th>    </tr>  </thead>  <tbody>    <tr>      <th>1</th>      <td>Los Andes Parking App</td>      <td><li>Santiago</li><li>Jhon</li></td>    </tr>    <tr>      <th>2</th>      <td>Campus interactive map application.</td>      <td><li>Tales</li><li>Tomas</li></td>    </tr>    <tr>      <th>3</th>      <td>University gastronomic offer</td>      <td><li>Diego</li></td>    </tr>    <tr>      <th>4</th>      <td>Sustainable transportation on a university campus.
 </td>      <td><li>Daniel</li></td>    </tr>  </tbody></table>
 
-**Note**: Daniel left the team on February 2nd, 2024. The team decided to continue with the project with 5 members. The problem of sustainable transportation on a university campus was not developed because of this situation the time was not enough to do interviews and develop the problem.
+**Note**: Daniel left the team on February 2nd, 2024. The team decided to continue with the project with 5 members. The problem of sustainable transportation on a university campus was not developed because of this situation and the time was not enough to do interviews and develop the problem.
 
 ---

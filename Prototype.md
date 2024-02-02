@@ -21,6 +21,7 @@ This is the home page of the app. It will display a list of restaurants in the u
 ### HomeAfterFilter
 
 This is the home page after the user has applied a filter. The list of restaurants will be updated to display only the restaurants that match the user's filter criteria.
+
 ![HomeAfterFilter](https://github.com/jhsilvaz13/wiki-mobile-app/blob/main/assets/images/Home-after-filter.png)
 
 ### Restaurant
