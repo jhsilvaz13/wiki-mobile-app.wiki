@@ -1,13 +1,13 @@
 ## 1. Information of the interview
 - **Interviewer**: Jhon Jairo Silva Zabala
-- **Interviewee**: Name of the interviewee
-    - **Role**: Role of the interviewee(Student, Teacher, Which career, etc.)
-    - **Age**: Age of the interviewee
+- **Interviewee**: Diego Alejandro Merchan Cifuentes
+    - **Role**: Mechanics Engineer Student
+    - **Age**: 19
 
-- **Date**: January 30, 2024
-- **Place**: Universidad de los Andes
-- **Type of interview**: Face to face interview
-- **Duration**: Duration of the interview
+- **Date**: Fecruary 01, 2024
+- **Place**: Google Meet
+- **Type of interview**: Virtual Intervies
+- **Duration**: 8 minutes and 35 seconds
 
 ## 2. Problem
 
@@ -20,6 +20,7 @@ Because of the Universidad de Los Andes doesn't have a parking lot management sy
 
 ## 4. Methodology Interview
 The interview was conducted on a virtual meeting, using some of the techniques learned in class, such as the use of open, closed, probing, leading and checking questions. The interview was conducted in a sequential way, starting with the information questions, then the context questions, the contrast questions and finally the focused questions. Below are the questions used in the interview.
+
 ## 5. Questions
 According to the types of questions that was reviewed on the C1, the interviewee has to answer some differents types of questions to extract the information needed for the problem. On this way was created the following squential subgroups of questions.
 
@@ -94,4 +95,4 @@ should guide yourself in this process by the guidelines detailed on O1, which re
 
 
 ## 7. Results - Summary
-The audio of the interview is available [here](paste the link here).
+The audio of the interview is available [here](https://uniandes-my.sharepoint.com/:u:/r/personal/j_silva_uniandes_edu_co/Documents/Entrevista-Andes-Parking.MP3?csf=1&web=1&e=RxIetD&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D).
