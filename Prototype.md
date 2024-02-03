@@ -1,5 +1,7 @@
 ## Video
-[![Watch the video](https://img.youtube.com/vi/<VIDEO_ID>/hqdefault.jpg)](https://www.youtube.com/embed/<VIDEO_ID>)
+
+https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/ac150ff5-a11e-4b9c-a012-ff276c2832c1
+
 
 ## Wireframes
 
