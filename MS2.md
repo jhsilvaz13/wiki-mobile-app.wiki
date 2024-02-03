@@ -53,7 +53,7 @@ should be able to verify it."
     * [Interview 3](Interview-3)
     * [Interview 4](Interview-4)
     * [Interview 5](Interview-5)
-3. You can see a folder with the audio files of the interviews [here]()
+3. You can see a folder with the audio files of the interviews [here](https://github.com/jhsilvaz13/wiki-mobile-app/tree/main/assets/audios/interviews)
 
 4. You can see the complete situations for each interview in the same links of the interviews.
 
