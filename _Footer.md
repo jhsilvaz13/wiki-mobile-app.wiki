@@ -2,7 +2,7 @@
 
 **Departamento de Ingeniería de Sistemas y Computación**\
 Universidad de los Andes $~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~$
-**Our team**\   
+**Our team** \   
 Pregrado
 $~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~$
 Diego Andrés Rubio - [See profile](https://github.com/diegorubio100)\
