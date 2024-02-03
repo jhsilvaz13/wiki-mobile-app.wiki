@@ -84,17 +84,17 @@ should guide yourself in this process by the guidelines detailed on O1, which re
 </tr>
 <tr>
     <td>3</td>
-    <td>Text</td>
-    <td>Text</td>
-    <td>Text</td>
-    <td>Text</td>
+    <td>The current parking challenges significantly impact the overall user experience of students and other potential users.</td>
+    <td>This is deduced through qualitative data, including user anecdotes and feedback, describing how existing parking challenges influence daily lives and experiences on campus.</td>
+    <td>Understanding the impact on user experience emphasizes the need for a solution that goes beyond logistical improvements, aiming to enhance overall satisfaction and well-being.</td>
+    <td>Users, encompassing students and potential users, are directly impacted by the challenges in the current parking situation.</td>
 </tr>
 <tr>
     <td>4</td>
-    <td>Text</td>
-    <td>Text</td>
-    <td>Text</td>
-    <td>Text</td>
+    <td>The university recognizes an opportunity to implement a real-time information system to address existing parking challenges systematically.</td>
+    <td>This recognition is based on an analysis of best practices, technological advancements, and the feasibility of implementing a system providing users with accurate and timely information.</td>
+    <td>The introduction of a real-time information system is seen as a strategic move not only to alleviate current parking issues but also to enhance the efficiency and effectiveness of parking management.</td>
+    <td>The university administration and stakeholders are involved in recognizing and exploring the potential for implementing systematic improvements through a real-time information system. Users will ultimately benefit from these enhancements.</td>
 </tr>
 </table>
 
