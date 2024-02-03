@@ -95,4 +95,6 @@ should guide yourself in this process by the guidelines detailed on O1, which re
 
 
 ## 7. Results - Summary
-The audio of the interview is available [here](https://uniandes-my.sharepoint.com/:u:/r/personal/j_silva_uniandes_edu_co/Documents/Entrevista-Andes-Parking.MP3?csf=1&web=1&e=RxIetD&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D).
+
+
+The audio of the interview is available [here](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/67643ce4-b131-4128-a682-7f2328e6608e)
