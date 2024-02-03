@@ -86,4 +86,7 @@ Specific Buildings Challenges:
 
 The assumption that only first-semester students would find the application beneficial is challenged when it becomes apparent that students in higher semesters, who spend significant time in a single building due to their classes, also face challenges in locating specific places on campus. This highlights the importance of considering the diverse orientation needs in different contexts within the campus.
 
-The audio of the interview is available [here](paste the link here).    
+The audio of the interview is available [here](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/fc130fb3-2477-4dc4-bcf1-aa3a1f6187a8).
+    
+
+
