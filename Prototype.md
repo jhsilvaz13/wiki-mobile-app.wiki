@@ -18,6 +18,7 @@ If users don't have an account, they can create one by clicking on the "Sign Up"
 
 ### Home
 This is the home page of the app. It will display a list of restaurants in the university. Users can filter the list by cuisine type, price range, and distance. They can also search for a specific restaurant by name or even they can search for a specific type of food.
+
 ![Home](https://github.com/jhsilvaz13/wiki-mobile-app/blob/main/assets/images/Home.png)
 
 ### HomeAfterFilter
@@ -29,6 +30,7 @@ This is the home page after the user has applied a filter. The list of restauran
 ### Restaurant
 
 Here the user can see the details of a specific restaurant. They can see the restaurant's name, address, phone number, and a list of the dishes that the restaurant offers. Also some reviews of the restaurant.
+
 ![Restaurant](https://github.com/jhsilvaz13/wiki-mobile-app/blob/main/assets/images/Restaurant.png)
 
 ### Map
