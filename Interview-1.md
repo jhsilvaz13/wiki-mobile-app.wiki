@@ -1,6 +1,6 @@
 ## 1. Information of the interview
-- **Interviewer**: Fernando Alvarez
-- **Interviewee**: Santiago Pardo Morales
+- **Interviewee**: Fernando Alvarez
+- **Interviewer**: Santiago Pardo Morales
     - **Role**: Electronic and Electrical Engineering Student
     - **Age**: 21
 
@@ -19,11 +19,23 @@ It's well known that Los Andes University's parking lots are limited, all potent
 Implementing a real-time information system, such as availability, popularity, statistics and reservations for the University of the Andes' parking lot, will extensively lessen congestion, waiting instances and normal inconvenience for users, specially students. This development in parking management is anticipated to enhance person revel in, streamline the parking system, and contribute to extra efficient and satisfactory parking system of the University.
 
 ## 4. Methodology Interview
-Each team member must do an interview
-and use the techniques learned in class and described on C1.
+
+The interview was conducted in a virtual meeting using some of the techniques learned in class such as the use of open, closed, probing, leading and checking questions. In particular, this interview tried to focus more on bringing open questions in order to make the answers and the design thinking process more detailed; however, other type of questions were also included in this interview
+
+
 ## 5. Questions
-- **Question 1**
-    - How do you currently perceive the parking situation at the University of the Andes?. Can you share any specific experience you have faced while trying to park on the campus.
+
+The first questions were introductory, focusing more on the background of the interviewee and how this could have an influence with the context of the problem, some of the questions were:
+
+     - **What is your name?**     
+     - **Which career are you studying?** 
+     - **How old are you?**
+     - **Where do you study?**
+
+
+The next question focused more on trying to introduce the problem to the interviewee and its opinion and experiences towards the problem in order to then, get into the detail, this question was specifically
+
+    - **How do you currently perceive the parking situation at the University of the Andes?. Can you share any specific experience you have faced while trying to park on the campus.**
 
 - **Question 2**
     - What impact do you think a real-time information system for the university parking lots, providing details such as availability, popularity and reservation options, could have a change of the overall user experience of students and other potential users.
