@@ -88,4 +88,5 @@ should guide yourself in this process by the guidelines detailed on O1, which re
 
 
 ## 7. Results - Summary
-The audio of the interview is available [here](paste the link here).    
+The audio of the interview is available  [here](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/e80d40bc-43a6-4199-aba0-01d020d3aa50)
+
