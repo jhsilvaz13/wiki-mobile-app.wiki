@@ -35,7 +35,8 @@ The first questions were introductory, focusing more on the background of the in
 
 The next question focused more on trying to introduce the problem to the interviewee and its opinion and experiences towards the problem in order to then, get into the detail, this question was specifically
 
-    - **How do you currently perceive the parking situation at the University of the Andes?. Can you share any specific experience you have faced while trying to park on the campus.**
+    - How do you currently perceive the parking situation at the University of the Andes?.
+    - Can you share any specific experience you have faced while trying to park on the campus?.
 
 - **Question 2**
     - What impact do you think a real-time information system for the university parking lots, providing details such as availability, popularity and reservation options, could have a change of the overall user experience of students and other potential users.
