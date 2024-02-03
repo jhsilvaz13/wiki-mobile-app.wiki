@@ -27,10 +27,10 @@ The interview was conducted in a virtual meeting using some of the techniques le
 
 The first questions were introductory, focusing more on the background of the interviewee and how this could have an influence with the context of the problem, some of the questions were:
 
-     - ** What is your name? **     
-     - ** Which career are you studying? ** 
-     - ** How old are you? **
-     - ** Where do you study? **
+     - **What is your name?**
+     - **Which career are you studying?**
+     - **How old are you?**
+     - **Where do you study?**
 
 
 The next question focused more on trying to introduce the problem to the interviewee and its opinion and experiences towards the problem in order to then, get into the detail, this question was specifically
