@@ -25,3 +25,11 @@ XY:
     * a. At least 3 personas in total for the groups of 6
     * b. At least 2 personas in total for the groups of 5, 4 and 3
 - [ ] 5. **[Max 3 points]** You must provide a description of the solution for the problem that you have selected. You must explain in a general way how it would be solved.
+
+## Solution
+
+### 1. Brainstorming Process
+### 2. Decision Process
+### 3. Empathy Maps
+### 4. Personas
+### 5. Solution Description
