@@ -1,0 +1,27 @@
+## MS3 – Detailed Description
+Here you can find a detailed description of what you have to deliver in MS3.
+
+## Deliverable Description
+
+- [X] 1. **[Max 1 point]** You must deliver a thorough explanation an evidence of your
+brainstorming process. You must describe your process and list the ideas derived
+from it. Include evidence (e.g., screenshots) of this task and apply the concepts
+taught in class.
+- [ ] 2. **[Max 1 points]** You must explain the decision process based on what you have
+learned to select one idea (i.e., converge and divergence strategies). Include the
+process that you used to choose the idea for the semester. It must be clear that
+you used one of the techniques taught in class.
+- [ ] 3. **[Max 2 points]** You must deliver XY empathy maps. Remember that each empathy
+map should correspond to a different prospective user. You should answer each
+question from the template accordingly and relate it to the prospective users. You
+must use the template provided by the course.
+XY:
+
+    * a. At least 5 empathy maps in total for the groups of 5 or 6
+    * b. At least 4 empathy maps in total for the groups of 4
+    * c. At least 3 empathy maps in total for the groups of 3
+
+- [ ] 4. **[Max 3 points]** You must identify YX personas following the guidelines explained in the C2 workshop. Describe each one of them. You must use the template provided by the course. YX:
+    * a. At least 3 personas in total for the groups of 6
+    * b. At least 2 personas in total for the groups of 5, 4 and 3
+- [ ] 5. **[Max 3 points]** You must provide a description of the solution for the problem that you have selected. You must explain in a general way how it would be solved.
