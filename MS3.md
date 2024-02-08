@@ -37,7 +37,7 @@ XY:
 
 ![Emphaty Mural Visitor](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/1c094a6d-b7dd-4839-b275-e4585b870bbd)
 * **News students at univeristy(1-3 semester):** A first to third-semester university student, newly arrived and still familiarizing themselves with the campus and surrounding area. They are eager to explore and try new dining options but feel overwhelmed by the choices and lack of consolidated information
-![Untitled_2024-02-08_19-45-06](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/2963239f-03cb-4654-a2d0-402dcb671073)
+![Untitled_2024-02-08_19-48-41](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/19e25d25-2f0a-4686-84ca-0194cb278bec)
 
 
 ### 4. Personas
