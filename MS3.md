@@ -47,9 +47,10 @@ XY:
 
 * **Persona who is new or recent to university :** 
 Alex is a 19-year-old freshman majoring in Computer Science, seeking to discover diverse and affordable dining options around campus. As a digital native, Alex is highly proficient with technology, using it to navigate their academic and social life. They prioritize efficiency in finding new eateries that match their culinary tastes and budget, relying on digital platforms for recommendations
+![persona2](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/95298f29-1131-4658-ae56-c6d2018a39d8)
 
 
-![persona2](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/cb9913e9-c941-48b1-84ef-42452ea6d1ab)
+
 
 
 ### 5. Solution Description
