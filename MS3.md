@@ -45,4 +45,9 @@ XY:
 
 ![Persona1 drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/9b2ab496-75c9-4d93-8743-a10af3ae1fc1)
 
+* **Persona who is new or recent to university :** This type of Persona could be a visitor or a student in exchange, is only a customer who is not good at location in the university area, also this type of Persona is worried about the food he/she may consumed.
+[persona2.pdf](https://github.com/jhsilvaz13/wiki-mobile-app/files/14214337/persona2.pdf)
+
+
+
 ### 5. Solution Description
