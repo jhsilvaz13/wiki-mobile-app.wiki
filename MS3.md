@@ -45,9 +45,11 @@ XY:
 
 ![Persona1 drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/9b2ab496-75c9-4d93-8743-a10af3ae1fc1)
 
-* **Persona who is new or recent to university :** This type of Persona could be a visitor or a student in exchange, is only a customer who is not good at location in the university area, also this type of Persona is worried about the food he/she may consumed.
-[persona2.pdf](https://github.com/jhsilvaz13/wiki-mobile-app/files/14214337/persona2.pdf)
+* **Persona who is new or recent to university :** 
+Alex is a 19-year-old freshman majoring in Computer Science, seeking to discover diverse and affordable dining options around campus. As a digital native, Alex is highly proficient with technology, using it to navigate their academic and social life. They prioritize efficiency in finding new eateries that match their culinary tastes and budget, relying on digital platforms for recommendations
 
+
+![persona2](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/cb9913e9-c941-48b1-84ef-42452ea6d1ab)
 
 
 ### 5. Solution Description
