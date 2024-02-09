@@ -44,6 +44,9 @@ XY:
 * **University staff member:** University students and staff members looking for diverse dining options near the campus.
 ![WhatsApp Image 2024-02-09 at 08 59 20](https://github.com/jhsilvaz13/wiki-mobile-app/assets/78179214/f07f0927-d587-4fdf-9447-4c032081eac5)
 
+* **Students that have spend 2-3 years:** Students that have gone to the same lunch places during his whole career. 
+![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/78095146/cdad5f16-4b9a-4ecd-ab36-4eeecfafaec7)
+
 ### 4. Personas
 * **Persona who doesn´t know the university:** This type of Persona could be a visitor or a student in exchange, is only a customer who is not good at location in the university area, also this type of Persona is worried about the food he/she may consumed.
 
