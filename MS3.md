@@ -41,7 +41,7 @@ XY:
 
 ![Untitled_2024-02-08_19-48-41](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/19e25d25-2f0a-4686-84ca-0194cb278bec)
 
-* **University staff member: ** University students and staff members looking for diverse dining options near the campus.
+* **University staff member:** University students and staff members looking for diverse dining options near the campus.
 ![WhatsApp Image 2024-02-09 at 08 59 20](https://github.com/jhsilvaz13/wiki-mobile-app/assets/78179214/f07f0927-d587-4fdf-9447-4c032081eac5)
 
 ### 4. Personas
@@ -49,7 +49,7 @@ XY:
 
 ![Persona1 drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/9b2ab496-75c9-4d93-8743-a10af3ae1fc1)
 
-* **Persona who is new or recent to university :** 
+* **Persona who is new or recent to university:** 
 Alex is a 19-year-old freshman majoring in Computer Science, seeking to discover diverse and affordable dining options around campus. As a digital native, Alex is highly proficient with technology, using it to navigate their academic and social life. They prioritize efficiency in finding new eateries that match their culinary tastes and budget, relying on digital platforms for recommendations
 
 ![persona2 drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/4e9483db-48b4-4505-82ed-1f21c5f490c8)
