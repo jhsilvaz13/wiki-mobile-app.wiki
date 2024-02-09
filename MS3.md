@@ -41,6 +41,9 @@ XY:
 
 ![Untitled_2024-02-08_19-48-41](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/19e25d25-2f0a-4686-84ca-0194cb278bec)
 
+* **University staff member: ** University students and staff members looking for diverse dining options near the campus.
+![WhatsApp Image 2024-02-09 at 08 59 20](https://github.com/jhsilvaz13/wiki-mobile-app/assets/78179214/f07f0927-d587-4fdf-9447-4c032081eac5)
+
 ### 4. Personas
 * **Persona who doesn´t know the university:** This type of Persona could be a visitor or a student in exchange, is only a customer who is not good at location in the university area, also this type of Persona is worried about the food he/she may consumed.
 
@@ -50,6 +53,8 @@ XY:
 Alex is a 19-year-old freshman majoring in Computer Science, seeking to discover diverse and affordable dining options around campus. As a digital native, Alex is highly proficient with technology, using it to navigate their academic and social life. They prioritize efficiency in finding new eateries that match their culinary tastes and budget, relying on digital platforms for recommendations
 
 ![persona2 drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/4e9483db-48b4-4505-82ed-1f21c5f490c8)
+
+
 
 
 
