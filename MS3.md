@@ -35,7 +35,7 @@ XY:
 ### 3. Empathy Maps
 * **Visitor:** A visitor is a user who does not know the University of the Andes, this is not a student, professor or administrator, he is a person who had to come to the university for some purpose and is now looking for something to eat for lunch.
 
-![Emphaty Mural Visitor](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/2a377106-5ebe-438d-b603-cc8f62ad6213)
+![Emphaty Mural Visitor](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/82448a5f-636c-4eab-8603-6edb5478428d)
 
 * **News students at university(1-3 semester):** A first to third-semester university student, newly arrived and still familiarizing themselves with the campus and surrounding area. They are eager to explore and try new dining options but feel overwhelmed by the choices and lack of consolidated information.
 
