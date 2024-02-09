@@ -78,6 +78,37 @@ In class, we implemented a brainstorming methodology to address the identified p
 
 
 ### 2. Decision Process
+
+After the brainstorming session for our App, the decision-making process ocurred as follows:
+
+1. **Identify Core Features:** 
+   - Review of all the proposed ideas and identify the core features that align most closely with the our interests as a team.
+
+2. **Core Common Problem:**
+   - We sat down and defined which problems of our daily life could be resolved via an app that we would work on.
+
+3. **Prioritize Feasibility:**
+   - Which problems could we to prioritize based on their importance and feasibility. Focus on features that address the most critical pain points of the 
+     target persona.
+
+4. **Analyse Existing Options:**
+   - Analyze options' strengths and weaknesses to identify opportunities for differentiation.
+
+5. **Technical Feasibility Assessment:**
+   - Assess the technical feasibility of implementing each possible feature, considering factors such as available resources, technology stack, 
+     development timeline, and potential integration challenges.
+
+6. **Cost-Benefit Analysis:**
+   - Estimate the costs associated with developing and maintaining each feature, including development time, resources, and ongoing operational expenses.
+
+7. **Decision Making:**
+   - Based on the prioritized features, teacher feedback, technical feasibility assessment, and cost-benefit analysis, we decided as a group how the 
+     choosen app would benefit us, our academical progress and the class goal. 
+
+8. **Decision:**
+   - After a couple of short term debates we went for the Gastronomic Exploration App, as it checked every box of the Decision Making Process. Then we 
+     would move onto the next phase. 
+
 ### 3. Empathy Maps
 * **Visitor:** A visitor is a user who does not know the University of the Andes, this is not a student, professor or administrator, he is a person who had to come to the university for some purpose and is now looking for something to eat for lunch.
 
