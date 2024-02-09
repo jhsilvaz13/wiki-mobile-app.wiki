@@ -31,6 +31,49 @@ XY:
 
 
 ### 1. Brainstorming Process
+
+In class, we implemented a brainstorming methodology to address the identified pain points in our target persona. The process unfolded as follows. These proposals emerged as creative and practical solutions to address the identified pain points. The brainstorming methodology allowed for different ideas to be discussed and refined in the classroom, providing a collaborative approach to tackle the specific challenges faced by our target persona at the university.
+
+**Gastronomic Exploration App:** Develop a mobile app specifically for the university community that suggests diverse eating places based on user preferences and ratings, creating a centralized hub for discovering new culinary experiences.
+
+**Virtual Food Tours:** Organize virtual food tours within the university through an online platform, allowing users to explore various eateries virtually and decide on their next dining destination.
+
+**Community Ratings Platform: **Create a community-driven rating platform where users can share their dining experiences, providing valuable insights to others looking for diverse dining options.
+
+**Interactive Map:** Design an interactive map that showcases all the eateries around the university, categorizing them based on the type of food they offer, making it easier for users to locate diverse options.
+
+**Culinary Events Calendar:** Develop a calendar app that highlights food-related events, promotions, and new restaurant openings, reducing decision fatigue and keeping users updated on the latest gastronomic happenings.
+
+**Dining Companions Matching:** Integrate a feature into the app that allows users to find dining companions, connecting people who don't want to eat alone and fostering a sense of community.
+
+**Quick Decision Tool:** Create a decision-making tool within the app that helps users choose where to eat by considering their preferences, reducing overwhelm and making the decision process more efficient.
+
+**Featured Dish of the Day: **Encourage restaurants to showcase a special dish of the day, creating excitement and encouraging users to explore new menu items.
+
+**Discounts and Rewards Program:** Implement a loyalty program that offers discounts and rewards for trying out different restaurants, incentivizing users to diversify their dining choices.
+
+**User-Generated Foodie Challenges:** Introduce challenges within the app where users can complete tasks like trying a new type of cuisine, earning badges and recognition within the community.
+
+**QR Code Menus:** Implement QR code menus for restaurants, allowing users to scan and view menus before deciding on a place, reducing disappointment and indecision.
+
+**Diverse Cuisine Events:** Host events that celebrate diverse cuisines, bringing together restaurants offering various types of food to a central location on specific days.
+
+**Personalized Foodie Profiles:** Allow users to create profiles within the app, sharing their food preferences and experiences, creating a personalized recommendation system.
+
+**Weekly Digest Newsletter:** Send out a weekly newsletter highlighting new restaurants, popular dishes, and upcoming events, keeping the community informed and engaged.
+
+**Foodie Social Network:** Build a social network within the app where users can connect, share their dining experiences, and recommend hidden gems to each other.
+
+**Educational Workshops:** Host workshops on culinary appreciation, educating the community about different cuisines and fostering a culture of exploration.
+
+**Dining Challenges:** Introduce monthly dining challenges where users can participate in trying a certain number of new places, creating a sense of adventure and accomplishment.
+
+**Augmented Reality (AR) Restaurant Finder: **Develop an AR feature within the app that helps users locate nearby restaurants through their phone's camera, enhancing the overall experience of discovering new places.
+
+**Curated Foodie Trails:** Design curated trails or routes for users to follow, guiding them through a series of diverse eateries, making it easy for them to explore without feeling overwhelmed.
+
+**Restaurant Showcase Events:** Organize periodic showcase events where restaurants can present their specialties, allowing users to sample various dishes and make informed choices based on firsthand experiences.
+
 ### 2. Decision Process
 ### 3. Empathy Maps
 * **Visitor:** A visitor is a user who does not know the University of the Andes, this is not a student, professor or administrator, he is a person who had to come to the university for some purpose and is now looking for something to eat for lunch.
