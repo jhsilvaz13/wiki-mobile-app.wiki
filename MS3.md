@@ -35,10 +35,11 @@ XY:
 ### 3. Empathy Maps
 * **Visitor:** A visitor is a user who does not know the University of the Andes, this is not a student, professor or administrator, he is a person who had to come to the university for some purpose and is now looking for something to eat for lunch.
 
-![Emphaty Mural Visitor](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/1c094a6d-b7dd-4839-b275-e4585b870bbd)
-* **News students at university(1-3 semester):** A first to third-semester university student, newly arrived and still familiarizing themselves with the campus and surrounding area. They are eager to explore and try new dining options but feel overwhelmed by the choices and lack of consolidated information
-![Untitled_2024-02-08_19-48-41](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/19e25d25-2f0a-4686-84ca-0194cb278bec)
+![Emphaty Mural Visitor](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/2a377106-5ebe-438d-b603-cc8f62ad6213)
 
+* **News students at university(1-3 semester):** A first to third-semester university student, newly arrived and still familiarizing themselves with the campus and surrounding area. They are eager to explore and try new dining options but feel overwhelmed by the choices and lack of consolidated information.
+
+![Untitled_2024-02-08_19-48-41](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/19e25d25-2f0a-4686-84ca-0194cb278bec)
 
 ### 4. Personas
 * **Persona who doesn´t know the university:** This type of Persona could be a visitor or a student in exchange, is only a customer who is not good at location in the university area, also this type of Persona is worried about the food he/she may consumed.
