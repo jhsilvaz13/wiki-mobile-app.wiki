@@ -7,11 +7,11 @@ Here you can find a detailed description of what you have to deliver in MS3.
 brainstorming process. You must describe your process and list the ideas derived
 from it. Include evidence (e.g., screenshots) of this task and apply the concepts
 taught in class.
-- [ ] 2. **[Max 1 points]** You must explain the decision process based on what you have
+- [X] 2. **[Max 1 points]** You must explain the decision process based on what you have
 learned to select one idea (i.e., converge and divergence strategies). Include the
 process that you used to choose the idea for the semester. It must be clear that
 you used one of the techniques taught in class.
-- [ ] 3. **[Max 2 points]** You must deliver XY empathy maps. Remember that each empathy
+- [X] 3. **[Max 2 points]** You must deliver XY empathy maps. Remember that each empathy
 map should correspond to a different prospective user. You should answer each
 question from the template accordingly and relate it to the prospective users. You
 must use the template provided by the course.
@@ -21,10 +21,10 @@ XY:
     * b. At least 4 empathy maps in total for the groups of 4
     * c. At least 3 empathy maps in total for the groups of 3
 
-- [ ] 4. **[Max 3 points]** You must identify YX personas following the guidelines explained in the C2 workshop. Describe each one of them. You must use the template provided by the course. YX:
+- [X] 4. **[Max 3 points]** You must identify YX personas following the guidelines explained in the C2 workshop. Describe each one of them. You must use the template provided by the course. YX:
     * a. At least 3 personas in total for the groups of 6
     * b. At least 2 personas in total for the groups of 5, 4 and 3
-- [ ] 5. **[Max 3 points]** You must provide a description of the solution for the problem that you have selected. You must explain in a general way how it would be solved.
+- [X] 5. **[Max 3 points]** You must provide a description of the solution for the problem that you have selected. You must explain in a general way how it would be solved.
 
 ## Solution
 
@@ -125,7 +125,7 @@ After the brainstorming session for our App, the decision-making process ocurred
 ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/78095146/cdad5f16-4b9a-4ecd-ab36-4eeecfafaec7)
 
 ### 4. Personas
-* **Persona who doesn´t know the university:** This type of Persona could be a visitor or a student in exchange, is only a customer who is not good at location in the university area, also this type of Persona is worried about the food he/she may consumed.
+* **Persona who doesn´t know the university:**  Noah Lolande is a 22-year-old student from another city who is visiting the University of the Andes for the first time. He is unfamiliar with the campus and is looking for a place to eat lunch. Noah is feeling overwhelmed by the number of options and is looking for a quick and convenient way to find a place to eat. AS a digital native, he is comfortable using technology to find information and make decisions. He is looking for a diverse range of dining options that are affordable and inside the campus.
 
 ![Persona1 drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/9b2ab496-75c9-4d93-8743-a10af3ae1fc1)
 
@@ -133,10 +133,5 @@ After the brainstorming session for our App, the decision-making process ocurred
 Alex is a 19-year-old freshman majoring in Computer Science, seeking to discover diverse and affordable dining options around campus. As a digital native, Alex is highly proficient with technology, using it to navigate their academic and social life. They prioritize efficiency in finding new eateries that match their culinary tastes and budget, relying on digital platforms for recommendations
 
 ![persona2 drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/4e9483db-48b4-4505-82ed-1f21c5f490c8)
-
-
-
-
-
 
 ### 5. Solution Description
