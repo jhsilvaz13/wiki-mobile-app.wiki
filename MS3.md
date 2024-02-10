@@ -139,3 +139,22 @@ Alex is a 19-year-old freshman majoring in Computer Science, seeking to discover
 ![persona2 drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/4e9483db-48b4-4505-82ed-1f21c5f490c8)
 
 ### 5. Solution Description
+
+
+Based on the previous steps from this activity, the selected problem consists on the lack of a centralized and diverse food hub near the university, encouraging the ability of students and other university members of discovering new dining options and opening their mind to other places. To solve this problem, the proposed solution is to develop a Gastronomic Exploration App adjusted to the needs and preferences of people such as the people mentioned in the Persona diagrams.
+
+**Features of the Gastronomic Exploration App:**
+* This app will offer a comprehensive database of eating options near the University of the Andes, categorized by types such as cuisine, affordability in economic terms and proximity to the campus.
+* Users can personalize their preferences, such as dietary restrictions and budget constraints, to receive tailored recommendations for dining options to match their criteria.
+* Interactive maps within the map will provide users with visual guidance to navigate to their chosen dining destinations, ensuring ease of access and convenience.
+* Integration of user-generated ratings and reviews will offer value insights into the quality and popularity of each dining establishment, helping users make informed decisions.
+**Implementation of the solution:**
+* The development process will involve collaboration with local restaurants to gather information and establish partnerships for inclusion in the app's database.
+* Using agile development methodologies, the app could be built iteratively with continuous feedback loops from target users such as the Personas to ensure alignment with their needs and preferences.
+* Rigorous testing and quality assurance procedures will be conducted to ensure the app's functionality, usability and reliability across different devices and operating systems depending on the developing language.
+**Deployment and Promotion:**
+* This app will be launched on popular app stores, accompanied by a targeting marketing campaign to raise awareness and encourage adoption among the university community.
+* Partnerships with campus organizations, student groups and local businesses will be leveraged to promote the app and incentivize user engagement through special offers and promotions.
+* Ongoing support and updates will be provided to maintain the app's relevance and effectiveness in facilitating diverse eating experiences near the university.
+
+Overall, this app represents a user-centric solution that addresses the identified pain points by providing a centralized platform for discovering, exploring and enjoying diverse eating options near the University of the Andes. This app aims to enhance the culinary experience of Personas and users while giving a wide variety of restaurants
