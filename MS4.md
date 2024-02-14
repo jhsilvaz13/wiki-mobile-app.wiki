@@ -39,14 +39,14 @@ business questions (previously defined). The data sources used must be
 obtainable through the designed solution or must be publicly available
 
 ## Solution
-### 1. Problem description and proposed solution
-### 2. Analytics Persona
-### 3. PAS
-### 4. Context Canvas
-### 5. Business Questions
+### 1. Problem description and proposed solution(Jhon)
+### 2. Analytics Persona (Diego)
+### 3. PAS(Tales)
+### 4. Context Canvas (Jhon)
+### 5. Business Questions(Tomas)
 - Type 1: 1 question
 - Type 2: 4 questions
 - Type 3: 3 questions
 - Type 4: 1 question
 - Type 5: 1 question
-### 6. VD Map
+### 6. VD Map(Santiago)
