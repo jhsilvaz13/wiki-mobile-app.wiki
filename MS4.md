@@ -39,7 +39,7 @@ business questions (previously defined). The data sources used must be
 obtainable through the designed solution or must be publicly available
 
 ## Solution
-### 1. Problem description and proposed solution(Jhon)
+### 1. Problem description and proposed solution(Tomas)
 ### 2. Analytics Persona (Diego)
 ### 3. PAS(Tales)
 ### 4. Context Canvas (Jhon)
