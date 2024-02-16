@@ -51,9 +51,53 @@ obtainable through the designed solution or must be publicly available
 ![ContextCanvas drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/1b299e65-1617-4f89-a17a-28b05f80f376)
 
 ### 5. Business Questions(Tomas)
-- Type 1: 1 question
-- Type 2: 4 questions
-- Type 3: 3 questions
-- Type 4: 1 question
-- Type 5: 1 question
+
+## Type 1:
+
+### What is the average app loading time?
+
+Justification: Understanding average loading time helps identify potential performance bottlenecks. Faster loading times lead to better user experience, higher engagement, and potentially increased conversion rates. It also helps benchmark your app against competitors.
+
+## Type 2:
+
+### What motivates users to leave reviews?
+
+Justification: Knowing motivation helps attract more reviews. Some motivators include feeling valued, helping others, or sharing their experience. This information helps tailor incentives and improve the review system.
+
+### Can you describe the user journey during a restaurant reservation through the app?
+
+Justification: Identifying pain points in the reservation process helps streamline it for improved user experience and potentially higher conversion rates. Understanding the journey reveals friction points and areas for improvement.
+
+### Are there any pain points or areas for improvement in terms of ease of use and efficiency?
+
+Justification: Similar to the previous question, this directly addresses user pain points and guides efforts to improve ease of use and efficiency, leading to better user experience and engagement.
+
+### What specific aspects of the search process contribute to user satisfaction or dissatisfaction?
+Justification: Understanding user perception of the search process helps identify areas for improvement in accuracy, relevance, and ease of use. This leads to happier users and potentially higher conversion rates.
+
+## Type 3:
+
+### What characteristics do the most frequently favorited restaurants share?
+
+Justification: Identifying characteristics of popular restaurants helps attract similar restaurants to the platform, potentially increasing user engagement and satisfaction. Analyzing trends helps optimize marketing efforts and cater to specific segments.
+
+### Where do students prefer to consult the equipment: with QR code or by searching in the list?
+
+Justification: Understanding preferred access methods helps optimize the user experience and resource allocation. Knowing if students prefer the quicker QR code scan or prefer to browse could inform decisions on prominent placement and promotion of each method.
+
+### How long does a user take to search a restaurant?
+Justification: This information helps assess search efficiency and identify potential problems. If searches take too long, it could indicate issues with search functionality or user understanding. Identifying these issues helps improve search experience and save user time.
+
+## Type 4:
+
+### Can we identify correlations between user preferences and specific ordering patterns?
+Justification: Analyzing this correlation helps personalize recommendations and potentially increase order value. Understanding which preferences lead to specific orders allows for targeted marketing and promotion of relevant options to different user segments.
+
+## *Type :
+
+### Which sections do the users spend most of the time in the app?
+
+Justification: Knowing which sections are most popular helps understand user priorities and preferences. This information can guide content strategy, feature development, and promotional efforts to better cater to user needs and drive engagement.
+Remember, you can always build upon these justifications to fit your specific context and goals. Use the data you gather to continuously refine your questions and gain deeper insights into your app's performance and user behavior.
+
 ### 6. VD Map(Santiago)
