@@ -39,7 +39,20 @@ business questions (previously defined). The data sources used must be
 obtainable through the designed solution or must be publicly available
 
 ## Solution
-### 1. Problem description and proposed solution(Tomas)
+### 1. Problem description and proposed solution
+**Problem Description**: Our main problem consists on the lack of a centralized and diverse food hub near the university, encouraging the ability of students and other university members of discovering new dining options and opening their mind to other places. To solve this problem, we did a multi step brainstorming sesion in the last's week deliverable, and ended up proposing the solution as a Gastronomic Exploration App: adjusted to the needs and preferences of people such as the people mentioned in the Persona diagrams.
+
+**Proposed Solution**: Based on the brainstorming ideas provided earlier and the Persona diagrams, the proposed solution for the Gastronomic Exploration App for the university campus would include several features. These features aim to enhance the dining experience for users, facilitate the discovery of diverse culinary options, and foster a sense of community among the university population. Some of these features arent limited to: 
+- Provide users with personalized suggestions for eating places on campus based on their preferences and ratings.
+- Offer virtual food tours within the university through an online platform.
+- Create a community-driven rating platform where users can share their dining experiences, providing insights to others.
+- Develop a calendar app highlighting food-related events, promotions, and new restaurant openings.
+- Offer a decision-making tool within the app to assist users in choosing where to eat based on their preferences.
+- Encourage restaurants to showcase special dishes of the day to attract users' attention.
+
+
+This comprehensive solution aims to provide users with a holistic gastronomic experience while promoting community engagement and supporting local businesses on the university campus.
+
 ### 2. Analytics Persona (Diego)
 **Description**: Carolina is the manager of a coffee shop in the sorroundings of the university. She's interested in using the data retriveded from the application to make her business grow and to generate more profit.
 ![analyticspersona drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/672266d8-7177-4da5-b470-11cd8679f031)
