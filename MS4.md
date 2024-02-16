@@ -41,6 +41,9 @@ obtainable through the designed solution or must be publicly available
 ## Solution
 ### 1. Problem description and proposed solution(Tomas)
 ### 2. Analytics Persona (Diego)
+**Description**: Carolina is the manager of a coffee shop in the sorroundings of the university. She's interested in using the data retriveded from the application to make her business grow and to generate more profit.
+![analyticspersona drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/672266d8-7177-4da5-b470-11cd8679f031)
+
 ### 3. PAS(Tales)
 ### 4. Context Canvas (Jhon)
 ### 5. Business Questions(Tomas)
