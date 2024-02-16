@@ -45,7 +45,11 @@ obtainable through the designed solution or must be publicly available
 ![analyticspersona drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/672266d8-7177-4da5-b470-11cd8679f031)
 
 ### 3. PAS(Tales)
-### 4. Context Canvas (Jhon)
+
+## 4. Context Canvas (Jhon)
+
+![ContextCanvas drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/1b299e65-1617-4f89-a17a-28b05f80f376)
+
 ### 5. Business Questions(Tomas)
 - Type 1: 1 question
 - Type 2: 4 questions
