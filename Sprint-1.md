@@ -182,12 +182,12 @@ Justification: Analyzing this correlation helps personalize recommendations and 
 
 Justification: Identifying location-based preferences helps personalize the user experience. Understanding correlations between location and cuisine/price preferences allows for tailoring search results and recommendations to better match user expectations. This can lead to increased user satisfaction and potentially higher engagement and conversion rates.
 
-*Type :
+### *Type :
 
 **Which sections do the users spend most of the time in the app?**
 
 Justification: Knowing which sections are most popular helps understand user priorities and preferences. This information can guide content strategy, feature development, and promotional efforts to better cater to user needs and drive engagement. Remember, you can always build upon these justifications to fit your specific context and goals. Use the data you gather to continuously refine your questions and gain deeper insights into your app's performance and user behavior.
 
-**What keywords or phrases do users most frequently use in the search bar? **
+**What keywords or phrases do users most frequently use in the search bar?**
 
 Justification: Analyzing frequently used search terms helps optimize content visibility and improve search result relevance. Knowing what users are searching for allows for targeting content and improving search algorithms to deliver more accurate and relevant results. This can significantly improve user experience and satisfaction.
