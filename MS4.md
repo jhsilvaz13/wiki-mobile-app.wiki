@@ -191,3 +191,5 @@ Justification: Knowing which sections are most popular helps understand user pri
 Remember, you can always build upon these justifications to fit your specific context and goals. Use the data you gather to continuously refine your questions and gain deeper insights into your app's performance and user behavior.
 
 ### 6. VD Map
+![VDMAP drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/78179214/fcac9c56-9a65-46cb-a3d4-900ebcbb837a)
+
