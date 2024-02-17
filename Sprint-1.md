@@ -61,7 +61,8 @@ d. At least 6 quality scenarios for the group of 3
 
 # Solution
 
-1. Problem: Limited Food Exploration Around University
+ ### 1. Problem: Limited Food Exploration Around University
+
 Students at the university struggle to discover the diverse range of dining options available. This lack of a central platform creates several 
 
 ### challenges:
