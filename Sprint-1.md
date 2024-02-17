@@ -6,10 +6,10 @@
 
 YX:
 
-> a. At least 12 PAS for the group of 6
-> b. At least 10 PAS for the group of 5
-> c. At least 8 PAS for the group of 4
-> d. At least 6 PAS for the group of 3
+  * a. At least 12 PAS for the group of 6
+  * b. At least 10 PAS for the group of 5
+  * c. At least 8 PAS for the group of 4
+  * d. At least 6 PAS for the group of 3
 
 3. [Max 5 points] Provide a Context Canvas for your solution. The context canvas must include all the content specified on MS3-O1 template.
 
@@ -28,11 +28,11 @@ YX:
 
 7. [Max 10 points] Provide a total of 14 business questions using the following
 restrictions (This is evaluated in the Wiki):
-> a. At least 2 type 1 questions
-> b. At least 4 type 2 questions
-> c. At least 4 type 3 questions
-> d. At least 2 type 4 questions
-> e. At least 2 type 5 questions
+  * a. At least 2 type 1 questions
+  * b. At least 4 type 2 questions
+  * c. At least 4 type 3 questions
+  * d. At least 2 type 4 questions
+  * e. At least 2 type 5 questions
 
 8. [Max 10 points] Provide a VD Map for your solution. The VD Map must display all 14 business questions, and the data sources used on it must be obtainable through the designed solution or are publicly available. This task will also be graded considering the quality of the provided business questions.
 
@@ -41,17 +41,17 @@ restrictions (This is evaluated in the Wiki):
 
 10. .[Max 5 points] Provide FS functional scenarios for your solution. These scenarios are described using the book’s framework (user action, system response and execution context). (This is evaluated in the Wiki).
 
-> a. At least 12 functional scenarios for the group of 6
-> b. At least 10 functional scenarios for the group of 5
-> c. At least 8 functional scenarios for the group of 4
-> d. At least 6 functional scenarios for the group of 3
+  * a. At least 12 functional scenarios for the group of 6
+  * b. At least 10 functional scenarios for the group of 5
+  * c. At least 8 functional scenarios for the group of 4
+  * d. At least 6 functional scenarios for the group of 3
 
 11. [Max 5 points] Provide QS quality scenarios for your solution. These scenarios are described with the book’s framework in mind (scenario name, quality attributes, app status and context, changes in the context and system reaction). (This is evaluated in the Wiki).
 
-a. At least 12 quality scenarios for the group of 6
-b. At least 10 quality scenarios for the group of 5
-c. At least 8 quality scenarios for the group of 4
-d. At least 6 quality scenarios for the group of 3
+  * At least 12 quality scenarios for the group of 6
+  * At least 10 quality scenarios for the group of 5
+  * At least 8 quality scenarios for the group of 4
+  * At least 6 quality scenarios for the group of 3
 
 12. . [Max 30 points] You are able to justify your design decisions and choices when defining the context for a solution (quality and functional scenarios). (This is evaluated in the Viva Voce).
 
