@@ -15,14 +15,14 @@ YX:
 
 4. [Max 5 points] Each persona description should include at least: You must use the template provided by the course.
 
-> a. At least 3 prospective personas and an Analytics personas in total for the group of 6.
+  * a. At least 3 prospective personas and an Analytics personas in total for the group of 6.
 
-> b. At least 2 prospective personas and an Analytics personas in total for the group of 5, 4 and 3.
+  * b. At least 2 prospective personas and an Analytics personas in total for the group of 5, 4 and 3.
 
 5. [Max 5 points] Describe XY empathy maps for your problem. You must include an answer for the Thinks, Sees, Feels and Does sections relating each answer to the problems that were chosen .
 
-> a. At least 4 empathy maps in total for the group of 5 or 6.
-> b. At least 3 empathy maps in total for the group of 4 and 3
+  * a. At least 4 empathy maps in total for the group of 5 or 6.
+  * b. At least 3 empathy maps in total for the group of 4 and 3
 
 6. [Max 30 points] You are able to justify you design decisions and choices when defining the context for a solution (persona, empathy maps, PAS, context canvas). (This is evaluated in the Viva Voce).
 
@@ -61,7 +61,9 @@ restrictions (This is evaluated in the Wiki):
 
 # Solution
 
- ### 1. Problem: Limited Food Exploration Around University
+** ## 1. Problem Solution **
+
+### Problem : Limited Food Exploration Around University
 
 Students at the university struggle to discover the diverse range of dining options available. This lack of a central platform creates several 
 
@@ -76,6 +78,7 @@ Students at the university struggle to discover the diverse range of dining opti
 * Proposed Solution: Gastronomic Exploration App
 
 To address these issues, the proposed solution is a mobile application serving as a comprehensive guide to the university's culinary scene. It empowers users to:
+
 * Explore diverse options: Discover restaurants and eateries across various cuisines, price ranges, and food types.
 
 * Find perfect matches: Utilize filters and search functionality to pinpoint options meeting specific preferences.
@@ -122,3 +125,5 @@ This app proposal addresses a genuine need and offers value to both users and re
 * Market analysis: Understand user demographics, needs, and behaviors to tailor the app accordingly.
 * Competitive analysis: Research existing solutions and identify the app's unique selling proposition.
 * Business plan: Develop a detailed business plan outlining the revenue model, marketing strategy, and financial projections.
+
+**## 7. Business Questions**
