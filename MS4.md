@@ -56,61 +56,81 @@ This comprehensive solution aims to provide users with a holistic gastronomic ex
 
 ### 3. **Problems-Alternative-Solutions (PAS)**
 
-**PAS 1 Problem**: Jane wants to buy a vegan lunch for herself and her boyfriend, but struggles to find an affordable restaurant. As a result, she often skips lunch and waits until she gets home.
+**PAS 1**
+
+**Problem**: Jane wants to buy a vegan lunch for herself and her boyfriend, but struggles to find an affordable restaurant. As a result, she often skips lunch and waits until she gets home.
 
 **Alternative**: Jane could bring lunch from home, but this depends on her or her family's availability to cook.
 
 **Solution**: A mobile app that displays nearby gastronomic options, allowing users to filter vegan food by desired price range.
 
-**PAS 2 Problem**: John wants to eat affordable, balanced food to save money for the weekend but finds searching for such restaurants time-consuming.
+**PAS 2**
+
+**Problem**: John wants to eat affordable, balanced food to save money for the weekend but finds searching for such restaurants time-consuming.
 
 **Alternative**: John could reach out to friends and family on social media for recommendations.
 
-**Solution**: A mobile app with comprehensive listings of nearby restaurants, including their offerings and pricing.
+**Solution**: A mobile app with comprehensive listings of nearby restaurants, including their offerings and pricing
 
-**PAS 3 Problem**: Alex's favorite restaurant near campus closed, and he's searching for alternatives within his budget. However, he's hesitant to dine at unfamiliar restaurants without knowing their prices.
+**PAS 3**
+
+**Problem**: Alex's favorite restaurant near campus closed, and he's searching for alternatives within his budget. However, he's hesitant to dine at unfamiliar restaurants without knowing their prices.
 
 **Alternative**: Alex could visit different restaurants and inquire about their menus before deciding.
 
 **Solution**: An app that displays menu prices alongside restaurant offerings.
 
-**PAS 4 Problem**: Sam has limited funds for lunch and needs an affordable option near campus.
+**PAS 4**
+
+**Problem**: Sam has limited funds for lunch and needs an affordable option near campus.
 
 **Alternative**: Sam could search for nearby restaurants on social media platforms like Instagram.
 
-**Solution**: An app that allows users to filter nearby restaurants by price.
+**Solution**: An app that allows users to filter nearby restaurants by price
 
-**PAS 5 Problem**: Lily has limited time for lunch between classes and needs to find a quick option.
+**PAS 5**
+
+**Problem**: Lily has limited time for lunch between classes and needs to find a quick option.
 
 **Alternative**: Lily could ask friends for recommendations on fast-serving restaurants or use university vending machines.
 
 **Solution**: A mobile app displaying average serving times for nearby restaurants.
 
-**PAS 6 Problem**: Mark received a restaurant recommendation near campus but doesn't know its location.
+**PAS 6**
+
+**Problem**: Mark received a restaurant recommendation near campus but doesn't know its location.
 
 **Alternative**: Mark could ask fellow students for directions.
 
 **Solution**: A mobile app with GPS functionality to locate nearby restaurants.
 
-**PAS 7 Problem**: A group of friends wants to have lunch at 11:00 a.m. and prefers homemade food but isn't sure which restaurants offer this.
+**PAS 7**
+
+**Problem**: A group of friends wants to have lunch at 11:00 a.m. and prefers homemade food but isn't sure which restaurants offer this.
 
 **Alternative**: The group could visit known restaurants that serve homemade food.
 
 **Solution**: An app that lists restaurants offering homemade food along with their operating hours.
 
-**PAS 8 Problem**: A group of friends wants to dine at a specific restaurant but isn't sure if it can accommodate their group size.
+**PAS 8**
+
+**Problem**: A group of friends wants to dine at a specific restaurant but isn't sure if it can accommodate their group size.
 
 **Alternative**: The group could visit the restaurant and take their chances.
 
 **Solution**: An app that indicates available seating capacities at restaurants.
 
-**PAS 9 Problem**: Sarah heads to a popular lunch spot near campus, but it's crowded, and she's concerned about wait times.
+**PAS 9**
+
+**Problem**: Sarah heads to a popular lunch spot near campus, but it's crowded, and she's concerned about wait times.
 
 **Alternative**: Sarah could ask friends for recommendations on less crowded restaurants.
 
 **Solution**: A mobile app with a comprehensive list of nearby restaurants, allowing users to filter by factors such as wait times.
 
-**PAS 10 Problem**: A group of students typically dines at their favorite Mexican restaurant but wants to explore healthier options like vegetarian or vegan food.
+**PAS 10**
+
+**Problem**: A group of students typically dines at their favorite Mexican restaurant but wants to explore healthier options like vegetarian or vegan food.
 
 **Alternative**: The group could explore nearby streets in search of vegetarian or vegan options.
 
