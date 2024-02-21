@@ -126,7 +126,7 @@ This app proposal addresses a genuine need and offers value to both users and re
 * Competitive analysis: Research existing solutions and identify the app's unique selling proposition.
 * Business plan: Develop a detailed business plan outlining the revenue model, marketing strategy, and financial projections.
 
-### 25. **Problems-Alternative-Solutions (PAS)**
+### 2. **Problems-Alternative-Solutions (PAS)**
 
 **PAS 1**
 
