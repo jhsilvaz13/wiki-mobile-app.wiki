@@ -301,7 +301,7 @@ Justification: Knowing which sections are most popular, measured by time spent, 
 
 Justification: Analyzing frequently used search terms, measured by frequency, helps optimize content visibility and improve search result relevance. Knowing what users are searching for allows for targeting content and improving search algorithms to deliver more accurate and relevant results. This can significantly improve measurable user experience and satisfaction.
 
-### 4. **User and analytic personas**
+## 4. **User and analytic personas**
 
 * **Persona who doesn´t know the university:**  Noah Lolande is a 22-year-old student from another city who is visiting the University of the Andes for the first time. He is unfamiliar with the campus and is looking for a place to eat lunch. Noah is feeling overwhelmed by the number of options and is looking for a quick and convenient way to find a place to eat. AS a digital native, he is comfortable using technology to find information and make decisions. He is looking for a diverse range of dining options that are affordable and inside the campus.
 
