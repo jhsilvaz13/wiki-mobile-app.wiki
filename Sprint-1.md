@@ -121,7 +121,7 @@ This app proposal addresses a genuine need and offers value to both users and re
 * Competitive analysis: Research existing solutions and identify the app's unique selling proposition.
 * Business plan: Develop a detailed business plan outlining the revenue model, marketing strategy, and financial projections.
 
-### 2. **Problems-Alternative-Solutions (PAS)**
+## 2. **Problems-Alternative-Solutions (PAS)**
 
 **PAS 1**
 
@@ -202,6 +202,10 @@ This app proposal addresses a genuine need and offers value to both users and re
 **Alternative**: The group could explore nearby streets in search of vegetarian or vegan options.
 
 **Solution**: Create a mobile app with filters for vegetarian and vegan options, allowing users to discover nearby restaurants offering healthier alternatives.
+
+## 3. Context Canvas
+
+![ContextCanvasS1 drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/13c9ad44-ce71-42f7-a50e-b88e3be69460)
 
 ## 4. **User and analytic personas(3)**
 
