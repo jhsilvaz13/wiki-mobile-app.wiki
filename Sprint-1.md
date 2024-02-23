@@ -15,9 +15,14 @@ YX:
 
 4. [Max 5 points] Each persona description should include at least: You must use the template provided by the course.
 
-  * a. At least 3 prospective personas and an Analytics personas in total for the group of 6.
+* **Persona who doesn´t know the university:**  Noah Lolande is a 22-year-old student from another city who is visiting the University of the Andes for the first time. He is unfamiliar with the campus and is looking for a place to eat lunch. Noah is feeling overwhelmed by the number of options and is looking for a quick and convenient way to find a place to eat. AS a digital native, he is comfortable using technology to find information and make decisions. He is looking for a diverse range of dining options that are affordable and inside the campus.
 
-  * b. At least 2 prospective personas and an Analytics personas in total for the group of 5, 4 and 3.
+![Persona1 drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/9b2ab496-75c9-4d93-8743-a10af3ae1fc1)
+
+* **Persona who is new or recent to university:** 
+Alex is a 19-year-old freshman majoring in Computer Science, seeking to discover diverse and affordable dining options around campus. As a digital native, Alex is highly proficient with technology, using it to navigate their academic and social life. They prioritize efficiency in finding new eateries that match their culinary tastes and budget, relying on digital platforms for recommendations
+
+![persona2 drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/4e9483db-48b4-4505-82ed-1f21c5f490c8)
 
 5. [Max 5 points] Describe XY empathy maps for your problem. You must include an answer for the Thinks, Sees, Feels and Does sections relating each answer to the problems that were chosen .
 
