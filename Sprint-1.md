@@ -233,10 +233,8 @@ Alex is a 19-year-old freshman majoring in Computer Science, seeking to discover
 
 
 * **Students that have spend 2-3 years:** Students that have gone to the same lunch places during his whole career. 
-![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/78095146/cdad5f16-4b9a-4ecd-ab36-4eeecfafaec7)
 
-* **Students from some degrees:** Student between first and third semester related to Law, Industrial Engineering or Administration.
-![User2](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/88303c41-94f9-4d74-b624-b1db4c3a6d21)
+![4](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/eaacd6a7-8e69-47e3-98ce-97c6f7ea78b2)
 
 
 ## 7. Business Questions
