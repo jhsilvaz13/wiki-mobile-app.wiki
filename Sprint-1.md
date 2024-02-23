@@ -304,10 +304,19 @@ Justification: Knowing which sections are most popular, measured by time spent, 
 
 Justification: Analyzing frequently used search terms, measured by frequency, helps optimize content visibility and improve search result relevance. Knowing what users are searching for allows for targeting content and improving search algorithms to deliver more accurate and relevant results. This can significantly improve measurable user experience and satisfaction.
 
-
+## 10. Functional Scenarios
+![FS1](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/17d48b47-afd2-4205-ac3e-ba788e62d0cf)
+![FS2](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/cd81c68c-c9f6-4d5f-9261-ed0f1690a3b1)
+![FS3](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/17174ce6-0769-4ff5-ae59-045730abbef9)
+![FS4](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/c2d24c81-f692-44be-be94-f847c512e3b0)
+![FS5](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/268e2918-a0d8-40b5-bed9-35e9e05d12a4)
+![FS6](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/5df9261c-f019-4a25-9076-d8376882b275)
+![FS7](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/8f11cf63-7ff3-4d3b-8d6f-87e16243d10c)
+![FS8](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/0e0cba13-feaf-41ca-8087-2fd5504bcb2a)
+![FS9](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/511cd4bd-ab3c-4916-a94b-5994b7022274)
+![FS10](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/ebfb7081-d505-4727-af6f-d3cbdc4bc201)
 
 ## 11. Quality Scenarios
-
 1. **Screen Sizes**
    - *Scenario Name:* Adapting to Different Devices
    - *User Situation:* You're opening the app on your phone or tablet, and you notice how the layout adjusts seamlessly to fit your screen size.
