@@ -24,6 +24,10 @@ Alex is a 19-year-old freshman majoring in Computer Science, seeking to discover
 
 ![persona2 drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/4e9483db-48b4-4505-82ed-1f21c5f490c8)
 
+Analytics Persona 
+**Description**: Carolina is the manager of a coffee shop in the sorroundings of the university. She's interested in using the data retriveded from the application to make her business grow and to generate more profit.
+![analyticspersona drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/672266d8-7177-4da5-b470-11cd8679f031)
+
 5. [Max 5 points] Describe XY empathy maps for your problem. You must include an answer for the Thinks, Sees, Feels and Does sections relating each answer to the problems that were chosen .
 
   * a. At least 4 empathy maps in total for the group of 5 or 6.
