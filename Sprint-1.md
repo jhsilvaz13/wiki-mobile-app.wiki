@@ -31,7 +31,23 @@ Alex is a 19-year-old freshman majoring in Computer Science, seeking to discover
 5. [Max 5 points] Describe XY empathy maps for your problem. You must include an answer for the Thinks, Sees, Feels and Does sections relating each answer to the problems that were chosen .
 
   * a. At least 4 empathy maps in total for the group of 5 or 6.
-  * b. At least 3 empathy maps in total for the group of 4 and 3
+* **Visitor:** A visitor is a user who does not know the University of the Andes, this is not a student, professor or administrator, he is a person who had to come to the university for some purpose and is now looking for something to eat for lunch.
+
+![Emphaty Mural Visitor](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/82448a5f-636c-4eab-8603-6edb5478428d)
+
+* **News students at university(1-3 semester):** A first to third-semester university student, newly arrived and still familiarizing themselves with the campus and surrounding area. They are eager to explore and try new dining options but feel overwhelmed by the choices and lack of consolidated information.
+
+![Untitled_2024-02-08_19-48-41](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/19e25d25-2f0a-4686-84ca-0194cb278bec)
+
+* **University staff member:** University students and staff members looking for diverse dining options near the campus.
+![WhatsApp Image 2024-02-09 at 08 59 20](https://github.com/jhsilvaz13/wiki-mobile-app/assets/78179214/f07f0927-d587-4fdf-9447-4c032081eac5)
+
+* **Students that have spend 2-3 years:** Students that have gone to the same lunch places during his whole career. 
+![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/78095146/cdad5f16-4b9a-4ecd-ab36-4eeecfafaec7)
+
+* **Students from some degrees:** Student between first and third semester related to Law, Industrial Engineering or Administration.
+![User2](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/88303c41-94f9-4d74-b624-b1db4c3a6d21)
+
 
 6. [Max 30 points] You are able to justify you design decisions and choices when defining the context for a solution (persona, empathy maps, PAS, context canvas). (This is evaluated in the Viva Voce).
 
