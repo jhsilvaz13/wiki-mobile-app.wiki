@@ -40,7 +40,8 @@ Alex is a 19-year-old freshman majoring in Computer Science, seeking to discover
 ![Untitled_2024-02-08_19-48-41](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/19e25d25-2f0a-4686-84ca-0194cb278bec)
 
 * **University staff member:** University students and staff members looking for diverse dining options near the campus.
-![WhatsApp Image 2024-02-09 at 08 59 20](https://github.com/jhsilvaz13/wiki-mobile-app/assets/78179214/f07f0927-d587-4fdf-9447-4c032081eac5)
+![3](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/fc30c037-dd24-4467-95c1-9bebdcecf746)
+
 
 * **Students that have spend 2-3 years:** Students that have gone to the same lunch places during his whole career. 
 ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/78095146/cdad5f16-4b9a-4ecd-ab36-4eeecfafaec7)
