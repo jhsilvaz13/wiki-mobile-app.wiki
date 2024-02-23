@@ -300,3 +300,65 @@ Justification: Knowing which sections are most popular, measured by time spent, 
 **What are the most frequently used keywords or phrases in the search bar, measured by frequency?**
 
 Justification: Analyzing frequently used search terms, measured by frequency, helps optimize content visibility and improve search result relevance. Knowing what users are searching for allows for targeting content and improving search algorithms to deliver more accurate and relevant results. This can significantly improve measurable user experience and satisfaction.
+
+## 11. Quality Scenarios
+
+1. **Screen Sizes**
+   - *Scenario Name:* Adapting to Different Devices
+   - *User Situation:* You're opening the app on your phone or tablet, and you notice how the layout adjusts seamlessly to fit your screen size.
+   - *Changes in Context:* Whether you're using a big tablet or a small smartphone, the app ensures everything looks just right.
+   - *System Reaction:* The app's layout automatically adjusts to your device's screen size, making sure you can easily view all the information.
+
+2. **Overload System**
+   - *Scenario Name:* Busy Lunch Rush
+   - *User Situation:* It's lunchtime, and you're craving a meal from your favorite restaurant, but you notice the app is running slow.
+   - *Changes in Context:* Many users are simultaneously trying to access the app, causing it to become overloaded and unresponsive.
+   - *System Reaction:* The app switches to a backup database to handle the surge in traffic, ensuring you can still access the information you need.
+
+3. **Connectivity Issues while Searching**
+   - *Scenario Name:* Staying Connected on the Go
+   - *User Situation:* You're exploring nearby dining options on the app while walking around campus, but suddenly, you lose internet connection.
+   - *Changes in Context:* Moving to an area with poor connectivity interrupts your search for food.
+   - *System Reaction:* The app notifies you about the connectivity issue and saves your current search progress so you can continue browsing offline until you regain connection.
+
+4. **Connectivity Issues while Reviewing**
+   - *Scenario Name:* Reviewing on the Go
+   - *User Situation:* You're leaving a review for a restaurant using the app while connected to the restaurant's Wi-Fi, but suddenly, the connection drops.
+   - *Changes in Context:* The restaurant owner disables the Wi-Fi, interrupting your review submission process.
+   - *System Reaction:* Your review is temporarily stored on your device, and the app will automatically submit it once your connection is restored, ensuring your feedback is still shared.
+
+5. **Food Search Performance**
+   - *Scenario Name:* Seamless Searching
+   - *User Situation:* You're actively searching for nearby food options on the app while multitasking with several other apps open.
+   - *Changes in Context:* You switch to another app briefly, leaving the food app running in the background.
+   - *System Reaction:* The app intelligently caches your search progress, allowing you to seamlessly resume your food search without losing any data when you return.
+
+6. **Real-time Food Order Tracking**
+   - *Scenario Name:* Tracking Your Meal on the Go
+   - *User Situation:* You've just placed an order through the app and are eagerly awaiting its arrival. However, you receive an urgent work-related call.
+   - *Changes in Context:* You need to switch to a communication app for the call, but you still want to keep track of your food order.
+   - *System Reaction:* The app continues to provide real-time updates on your order status in the background, ensuring you stay informed even while attending to other tasks.
+
+7. **Low Luminosity Environment**
+   - *Scenario Name:* Navigating in Dim Lighting
+   - *User Situation:* It's evening, and you're using the app to find a restaurant in an area with minimal lighting.
+   - *Changes in Context:* Your phone's screen automatically adjusts to the low ambient light, making it harder to see.
+   - *System Reaction:* The app detects the low light conditions and adjusts its interface to enhance visibility, ensuring you can easily read restaurant information and navigate the app.
+
+8. **Voice Assistance for Blind Users**
+   - *Scenario Name:* Assisting Visually Impaired Users
+   - *User Situation:* You are visually impaired and rely on a screen reader to use your smartphone.
+   - *Changes in Context:* You launch the app to search for nearby restaurants using voice commands.
+   - *System Reaction:* The app provides auditory feedback and responds to voice commands, allowing you to effortlessly explore restaurant options, read reviews, and place orders using natural language.
+
+9. **Maintenance of the App**
+   - *Scenario Name:* App Maintenance Notification
+   - *User Situation:* You're trying to use the app to find a place to eat during your lunch break, but you notice the app isn't working.
+   - *Changes in Context:* The app is undergoing maintenance at the moment, preventing you from accessing it.
+   - *System Reaction:* A message appears on the app informing you about the maintenance, ensuring you are aware of the temporary unavailability.
+
+10. **Users Log in for a Special Offer**
+    - *Scenario Name:* Rush for Special Offers
+    - *User Situation:* It's lunchtime, and you've heard about a special offer near campus. You quickly log into the app to check if the offer is still available.
+    - *Changes in Context:* Many students are logging into the app simultaneously to check the offer, causing a surge in requests.
+    - *System Reaction:* The app handles the increased traffic efficiently, ensuring all users can access the special offer without experiencing delays or errors.
