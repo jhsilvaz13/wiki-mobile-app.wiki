@@ -15,19 +15,6 @@ YX:
 
 4. [Max 5 points] Each persona description should include at least: You must use the template provided by the course.
 
-* **Persona who doesn´t know the university:**  Noah Lolande is a 22-year-old student from another city who is visiting the University of the Andes for the first time. He is unfamiliar with the campus and is looking for a place to eat lunch. Noah is feeling overwhelmed by the number of options and is looking for a quick and convenient way to find a place to eat. AS a digital native, he is comfortable using technology to find information and make decisions. He is looking for a diverse range of dining options that are affordable and inside the campus.
-
-![Persona1 drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/9b2ab496-75c9-4d93-8743-a10af3ae1fc1)
-
-* **Persona who is new or recent to university:** 
-Alex is a 19-year-old freshman majoring in Computer Science, seeking to discover diverse and affordable dining options around campus. As a digital native, Alex is highly proficient with technology, using it to navigate their academic and social life. They prioritize efficiency in finding new eateries that match their culinary tastes and budget, relying on digital platforms for recommendations
-
-![persona2 drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/4e9483db-48b4-4505-82ed-1f21c5f490c8)
-
-**Analytics Persona** 
-**Description**: Carolina is the manager of a coffee shop in the sorroundings of the university. She's interested in using the data retriveded from the application to make her business grow and to generate more profit.
-![analyticspersona drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/672266d8-7177-4da5-b470-11cd8679f031)
-
 5. [Max 5 points] Describe XY empathy maps for your problem. You must include an answer for the Thinks, Sees, Feels and Does sections relating each answer to the problems that were chosen .
 
   * a. At least 4 empathy maps in total for the group of 5 or 6.
@@ -234,6 +221,21 @@ This app proposal addresses a genuine need and offers value to both users and re
 
 **Solution**: Create a mobile app with filters for vegetarian and vegan options, allowing users to discover nearby restaurants offering healthier alternatives.
 
+## 4. **User and analytic personas**
+
+* **Persona who doesn´t know the university:**  Noah Lolande is a 22-year-old student from another city who is visiting the University of the Andes for the first time. He is unfamiliar with the campus and is looking for a place to eat lunch. Noah is feeling overwhelmed by the number of options and is looking for a quick and convenient way to find a place to eat. AS a digital native, he is comfortable using technology to find information and make decisions. He is looking for a diverse range of dining options that are affordable and inside the campus.
+
+![Persona1 drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/9b2ab496-75c9-4d93-8743-a10af3ae1fc1)
+
+* **Persona who is new or recent to university:** 
+Alex is a 19-year-old freshman majoring in Computer Science, seeking to discover diverse and affordable dining options around campus. As a digital native, Alex is highly proficient with technology, using it to navigate their academic and social life. They prioritize efficiency in finding new eateries that match their culinary tastes and budget, relying on digital platforms for recommendations
+
+![persona2 drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/4e9483db-48b4-4505-82ed-1f21c5f490c8)
+
+**Analytics Persona** 
+**Description**: Carolina is the manager of a coffee shop in the sorroundings of the university. She's interested in using the data retriveded from the application to make her business grow and to generate more profit.
+![analyticspersona drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/672266d8-7177-4da5-b470-11cd8679f031)
+
 ## 7. Business Questions
 
 ### Type 1:
@@ -301,20 +303,7 @@ Justification: Knowing which sections are most popular, measured by time spent, 
 
 Justification: Analyzing frequently used search terms, measured by frequency, helps optimize content visibility and improve search result relevance. Knowing what users are searching for allows for targeting content and improving search algorithms to deliver more accurate and relevant results. This can significantly improve measurable user experience and satisfaction.
 
-## 4. **User and analytic personas**
 
-* **Persona who doesn´t know the university:**  Noah Lolande is a 22-year-old student from another city who is visiting the University of the Andes for the first time. He is unfamiliar with the campus and is looking for a place to eat lunch. Noah is feeling overwhelmed by the number of options and is looking for a quick and convenient way to find a place to eat. AS a digital native, he is comfortable using technology to find information and make decisions. He is looking for a diverse range of dining options that are affordable and inside the campus.
-
-![Persona1 drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/9b2ab496-75c9-4d93-8743-a10af3ae1fc1)
-
-* **Persona who is new or recent to university:** 
-Alex is a 19-year-old freshman majoring in Computer Science, seeking to discover diverse and affordable dining options around campus. As a digital native, Alex is highly proficient with technology, using it to navigate their academic and social life. They prioritize efficiency in finding new eateries that match their culinary tastes and budget, relying on digital platforms for recommendations
-
-![persona2 drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/4e9483db-48b4-4505-82ed-1f21c5f490c8)
-
-**Analytics Persona** 
-**Description**: Carolina is the manager of a coffee shop in the sorroundings of the university. She's interested in using the data retriveded from the application to make her business grow and to generate more profit.
-![analyticspersona drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/672266d8-7177-4da5-b470-11cd8679f031)
 
 ## 11. Quality Scenarios
 
