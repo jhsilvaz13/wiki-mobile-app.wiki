@@ -308,6 +308,15 @@ Justification: Knowing which sections are most popular, measured by time spent, 
 
 Justification: Analyzing frequently used search terms, measured by frequency, helps optimize content visibility and improve search result relevance. Knowing what users are searching for allows for targeting content and improving search algorithms to deliver more accurate and relevant results. This can significantly improve measurable user experience and satisfaction.
 
+## 8. VD Map
+
+All the business questions were organized in the following VD Map, in order to find a way of how the visualization of data coming from databases are going to help answer this questions
+
+
+![VDMAPSp1](https://github.com/jhsilvaz13/wiki-mobile-app/assets/78179214/f0db776d-515e-4c29-885c-e4672cf8f742)
+
+
+
 ## 10. Functional Scenarios
 ![FS1](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/17d48b47-afd2-4205-ac3e-ba788e62d0cf)
 ![FS2](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/cd81c68c-c9f6-4d5f-9261-ed0f1690a3b1)
