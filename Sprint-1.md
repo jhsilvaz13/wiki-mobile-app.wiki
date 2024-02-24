@@ -390,3 +390,7 @@ All the business questions were organized in the following VD Map, in order to f
     - *Changes in Context:* Many students are logging into the app simultaneously to check the offer, causing a surge in requests.
     - *System Reaction:* The app handles the increased traffic efficiently, ensuring all users can access the special offer without experiencing delays or errors.
 
+## 14. Ethics
+[Video Ethics](https://uniandes-my.sharepoint.com/:v:/g/personal/j_silva_uniandes_edu_co/EXOF6pAc6FBAn3r3efcW4OwBTA7XnjZ56CU_aBF2gKM_DA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=iUkFOz)
+
+**Note:**Video is stored in OneDrive because is too big to upload in the Wiki
