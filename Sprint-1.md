@@ -207,7 +207,7 @@ This app proposal addresses a genuine need and offers value to both users and re
 
 ![ContextCanvasS1 drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/13c9ad44-ce71-42f7-a50e-b88e3be69460)
 
-## 4. **User and analytic personas(3)**
+## 4. **User and analytic personas**
 
 * **Persona who doesn´t know the university:**  Noah Lolande is a 22-year-old student from another city who is visiting the University of the Andes for the first time. He is unfamiliar with the campus and is looking for a place to eat lunch. Noah is feeling overwhelmed by the number of options and is looking for a quick and convenient way to find a place to eat. AS a digital native, he is comfortable using technology to find information and make decisions. He is looking for a diverse range of dining options that are affordable and inside the campus.
 
@@ -226,7 +226,8 @@ Alex is a 19-year-old freshman majoring in Computer Science, seeking to discover
 
 * **Visitor:** A visitor is a user who does not know the University of the Andes, this is not a student, professor or administrator, he is a person who had to come to the university for some purpose and is now looking for something to eat for lunch.
 
-![Uploading Emphaty Mural Visitor.png…]()
+![Emphaty Mural Visitor](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/cafaa7d0-c8cc-4ea4-98d7-8255e1d28804)
+
 
 * **News students at university(1-3 semester):** A first to third-semester university student, newly arrived and still familiarizing themselves with the campus and surrounding area. They are eager to explore and try new dining options but feel overwhelmed by the choices and lack of consolidated information.
 
