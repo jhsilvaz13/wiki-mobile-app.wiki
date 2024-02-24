@@ -222,11 +222,11 @@ Alex is a 19-year-old freshman majoring in Computer Science, seeking to discover
 **Description**: Carolina is the manager of a coffee shop in the sorroundings of the university. She's interested in using the data retriveded from the application to make her business grow and to generate more profit.
 ![analyticspersona drawio](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/672266d8-7177-4da5-b470-11cd8679f031)
 
-## 5. **Empathy maps(4)**
+## 5. **Empathy maps**
 
 * **Visitor:** A visitor is a user who does not know the University of the Andes, this is not a student, professor or administrator, he is a person who had to come to the university for some purpose and is now looking for something to eat for lunch.
 
-![Emphaty Mural Visitor](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/82448a5f-636c-4eab-8603-6edb5478428d)
+![Uploading Emphaty Mural Visitor.png…]()
 
 * **News students at university(1-3 semester):** A first to third-semester university student, newly arrived and still familiarizing themselves with the campus and surrounding area. They are eager to explore and try new dining options but feel overwhelmed by the choices and lack of consolidated information.
 
