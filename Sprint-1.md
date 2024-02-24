@@ -392,6 +392,6 @@ All the business questions were organized in the following VD Map, in order to f
     - *System Reaction:* The app handles the increased traffic efficiently, ensuring all users can access the special offer without experiencing delays or errors.
 
 ## 14. Ethics
-[Video Ethics](https://uniandes-my.sharepoint.com/:v:/g/personal/j_silva_uniandes_edu_co/EXOF6pAc6FBAn3r3efcW4OwBTA7XnjZ56CU_aBF2gKM_DA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=rHPY72)
+[Video Ethics](https://uniandes-my.sharepoint.com/:v:/g/personal/j_silva_uniandes_edu_co/EXOF6pAc6FBAn3r3efcW4OwBTA7XnjZ56CU_aBF2gKM_DA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=LwQxCY)
 
 **Note:** Video is stored in OneDrive because is too big to upload in the Wiki
