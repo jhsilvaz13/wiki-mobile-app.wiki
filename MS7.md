@@ -21,13 +21,13 @@ Having in mind that our **value proposition** is an application that connects th
 
 **Smart features** that could be incorporated include:
 
-Personalized recommendations based on food preferences, location, ratings, and other user data through machine learning algorithms.
-Data analysis to identify trends in dining habits and popularity to suggest new or undiscovered popular places to users.
+- Personalized recommendations based on food preferences, location, ratings, and other user data through machine learning algorithms.
+- Data analysis to identify trends in dining habits and popularity to suggest new or undiscovered popular places to users.
 
 On the other hand, **CAS features** could provide value by:
 
-Real-time location tracking to show users the closest food options at any given moment.
-Context detection (time of day, weather, nearby events) to provide contextually relevant suggestions.
-Location-based notifications about new places, promotions, or events happening near the user.
+- Real-time location tracking to show users the closest food options at any given moment.
+- Context detection (time of day, weather, nearby events) to provide contextually relevant suggestions.
+- Location-based notifications about new places, promotions, or events happening near the user.
 
 By incorporating both smart and context-aware features, the application can deliver a highly personalized, relevant experience tailored to each user's needs and situation. It can proactively surface new dining discoveries while providing valuable data-driven insights to the food establishments
