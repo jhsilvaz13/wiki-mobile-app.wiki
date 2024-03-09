@@ -19,12 +19,12 @@ aspects in 2*X views (mockups). X is the number of members of your group.
 # 1
 Having in mind that our value proposition is an application that connects the students/university community with the different food establishments near the campus, allowing them to discover new gastronomic options, there are many smart features and CAS features that can help make this user need obtainable and generate value.
 
-Smart features that could be incorporated include:
+_Smart features_ that could be incorporated include:
 
 Personalized recommendations based on food preferences, location, ratings, and other user data through machine learning algorithms.
 Data analysis to identify trends in dining habits and popularity to suggest new or undiscovered popular places to users.
 
-On the other hand, CAS features could provide value by:
+On the other hand, _CAS features_ could provide value by:
 
 Real-time location tracking to show users the closest food options at any given moment.
 Context detection (time of day, weather, nearby events) to provide contextually relevant suggestions.
