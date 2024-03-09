@@ -16,7 +16,7 @@ aspects in 2*X views (mockups). X is the number of members of your group.
 
 ## Solution
 
-#1
+# 1
 Having in mind that our value proposition is an application that connects the students/university community with the different food establishments near the campus, allowing them to discover new gastronomic options, there are many smart features and CAS features that can help make this user need obtainable and generate value.
 
 Smart features that could be incorporated include:
