@@ -38,5 +38,5 @@ By incorporating both smart and context-aware features, the application can deli
 ![Home](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/c7b1fa79-05ad-479b-87a7-7bb53fa0dc86)
 ![Map](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/88f92db7-c78c-42c9-b616-8dd3fff4fe8a)
 ![Restaurant details](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/eaa89c91-8284-4abd-abf9-37789ed1e18a)
-![After a Search](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/3d81e018-45af-404c-b9e9-6025531341a9)
+![After a Search](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/8a4acd2c-960c-41c1-96ca-5de381e74df5)
 
