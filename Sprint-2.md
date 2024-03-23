@@ -74,8 +74,7 @@ Ultimately, by calling AuthenticationRepositoryFactory.instance, we get an insta
 
 ### Subgrup flutter: 
 
-* Tomas:
-
+* Tomas: I implemented the initial implementation of the registration and login views, the Authorization class that handles the layer between login and database authorization, and the structure of the home front-end (The final view was implemented by another classmate). I also connected Firebase with the application and the Google API with login. However, another colleague also implemented the Firebase implementation as well as the API due to an issue in the code. I implemented the Factory design pattern in the Auth class and made relevant changes in the main code.
 
 
 ## 6. Tasks and responsabilities
