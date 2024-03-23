@@ -49,6 +49,9 @@ In our app's development, we're incorporating Firebase as our foundational data 
 
 ## 3. Architectural Design
 
+### Architectural Pattern: Model View Controler
+
+
 ### Tomas:
 
 The implementation of the Factory pattern in this code is essential for controlling the creation of instances of the AuthenticationRepository class. Here's how it works:
@@ -65,14 +68,16 @@ Nonetheless, the Singleton ensures that a class has only one instance and provid
 
 The Factory comes into play to create instances of AuthenticationRepository. If an instance already exists, it returns it; otherwise, it creates a new one. This is achieved through the instance method of AuthenticationRepositoryFactory.
 
-Ultimately, by calling AuthenticationRepositoryFactory.instance, we get an instance of AuthenticationRepository, ensuring that we are always working with the same instance, regardless of where the call is made in the code.
+Ultimately, by calling AuthenticationRepositoryFactory.instance, we get an instance of AuthenticationRepository, ensuring that we are always 
+![MVCapp](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/0a61c741-5646-456a-a953-f61d2ff8fbc6)
+working with the same instance, regardless of where the call is made in the code.
 
 
 ## 4. Implemented Features
 
 ## 5. Implementations
 
-### Subgrup flutter: 
+### Subgroup flutter: 
 
 * Tomas: I implemented the initial implementation of the registration and login views, the Authorization class that handles the layer between login and database authorization, and the structure of the home front-end (The final view was implemented by another classmate). I also connected Firebase with the application and the Google API with login. However, another colleague also implemented the Firebase implementation as well as the API due to an issue in the code. I implemented the Factory design pattern in the Auth class and made relevant changes in the main code.
 
