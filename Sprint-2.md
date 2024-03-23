@@ -107,8 +107,7 @@ The first pattern used in order to achieve authentication through a firebase is 
 
 The second pattern which could be used was the Factory Pattern, which says that just by defining an abstract class for creating an object but letting the subclasses decide which class to instantiate. Which in this case is helpful as for having multiple authentication methods and wanting to abstract their creation behind a common interface, of which the Google Firebase includes this type of design pattern.
 
-- **Diego - Builder pattern**:
-Incorporating the Builder pattern into the Flutter application's UI design, particularly for customizable views like restaurant and food cards, significantly enhances development efficiency and code quality. This pattern allows for the flexible and step-by-step construction of complex UI elements, greatly improving readability and simplifying the process of object creation with varying configurations. Moreover, it ensures scalability and maintainability, facilitating future expansions or modifications without impacting the existing codebase. By abstracting the complexity of object instantiation and preventing inconsistent states, the Builder pattern enables developers to create more robust, adaptable, and user-friendly interfaces, streamlining the development process and improving the overall application architecture.
+
 ## 4. Implemented Features
 
 - **User Registration and Login**
@@ -143,9 +142,7 @@ Incorporating the Builder pattern into the Flutter application's UI design, part
 
 ### Developer team Kotlin:
 
-* Santiago: 
- - I made the initial implementation of the Kotlin App, which included the login and registration views, which then were connected to the Firebase through the logic in the classes SignInActivity and SignUpActivity. 
- - As both subgroups had the same architectural design, I was responsible for creating an adaptation of the same firebase as proposed in the flutter group, for which had the same configuration but a different API id in order to avoid architectural error. 
+Santiago: I made the initial implementation of the Kotlin App, which included the login and registration views, which then were connected to the Firebase through the logic in the classes SignInActivity and SignUpActivity. As both subgroups had the same architectural design, I was responsible for creating an adaptation of the same firebase as proposed in the flutter group, for which had the same configuration but a different API id in order to avoid architectural error. 
 
 ## 6. Tasks and responsibilities
 
