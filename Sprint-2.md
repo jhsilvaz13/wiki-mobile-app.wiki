@@ -161,6 +161,7 @@ Santiago: I made the initial implementation of the Kotlin App, which included th
 
 * Jhon: Firebase Configuration in Flutter, Google Maps API, Firebase Authentication, MapsIntegration(AndroidManifest.xml), MapUI (map_screen.dart, search_destination_card, bottom_nav_bar.dart, restaurant_card.dart), Singleton (firebase_db.dart), Bottom Navigation Bar (home_screen.dart), Themes (utils folder), Controllers (signin_controller.dart, signup_controller.dart, home_controller.dart), Exception Handling (exceptions.dart for each repository)
 
+* Diego: Home page(home_screen.dart), data pipeline, list of features
 
 ## 7 Ethics video
 Link:
