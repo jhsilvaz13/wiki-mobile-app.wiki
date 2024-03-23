@@ -52,3 +52,5 @@ In our app's development, we're incorporating Firebase as our foundational data 
 ## 4. Implemented Features
 
 ## 5. Implementations
+
+## 6. Tasks and responsabilities
