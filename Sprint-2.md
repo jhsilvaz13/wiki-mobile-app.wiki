@@ -124,3 +124,5 @@ The second pattern which could be used was the Factory Pattern, which says that 
 * Tomas: Login (login_screen.dart) , Auth (auth_page.dart), Register (register_screen.dart), AuthenticationRepository (authentication_repository.dart)
 
 * Santiago: Login (SignInActivity.kt, sign_in_activity.xml), Register (SignUpActiivity.kt, sign_up_activity.xml), Firebase Configuration in Kotlin
+
+* Jhon: Firebase Configuration in Flutter, Google Maps API, Firebase Authentication, MapsIntegration(AndroidManifest.xml), MapUI (map_screen.dart, search_destination_card, bottom_nav_bar.dart, restaurant_card.dart), Singleton (firebase_db.dart), Bottom Navigation Bar (home_screen.dart), Themes (utils folder), Controllers (signin_controller.dart, signup_controller.dart, home_controller.dart), Exception Handling (exceptions.dart for each repository)
