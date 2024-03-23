@@ -72,4 +72,10 @@ Ultimately, by calling AuthenticationRepositoryFactory.instance, we get an insta
 
 ## 5. Implementations
 
+### Subgrup flutter: 
+
+* Tomas:
+
+
+
 ## 6. Tasks and responsabilities
