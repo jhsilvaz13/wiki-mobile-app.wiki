@@ -110,6 +110,9 @@ The second pattern which could be used was the Factory Pattern, which says that 
 - **Diego - Builder pattern**
 
 Incorporating the Builder pattern into the Flutter application's UI design, particularly for customizable views like restaurant and food cards, significantly enhances development efficiency and code quality. This pattern allows for the flexible and step-by-step construction of complex UI elements, greatly improving readability and simplifying the process of object creation with varying configurations. Moreover, it ensures scalability and maintainability, facilitating future expansions or modifications without impacting the existing codebase. By abstracting the complexity of object instantiation and preventing inconsistent states, the Builder pattern enables developers to create more robust, adaptable, and user-friendly interfaces, streamlining the development process and improving the overall application architecture.
+
+- **Tales**
+
 ## 4. Implemented Features
 
 - **User Registration and Login**
@@ -148,10 +151,11 @@ Incorporating the Builder pattern into the Flutter application's UI design, part
 - I implement the builder design pattern to facilitate the creation of the restaurant cards.
 - I took part in the decision of the architecture pattern of the app with my team.
 
-
 ### Developer team Kotlin:
 
 Santiago: I made the initial implementation of the Kotlin App, which included the login and registration views, which then were connected to the Firebase through the logic in the classes SignInActivity and SignUpActivity. As both subgroups had the same architectural design, I was responsible for creating an adaptation of the same firebase as proposed in the flutter group, for which had the same configuration but a different API id in order to avoid architectural error. 
+
+* **Tales**
 
 ## 6. Tasks and responsibilities
 
@@ -162,6 +166,8 @@ Santiago: I made the initial implementation of the Kotlin App, which included th
 * Jhon: Firebase Configuration in Flutter, Google Maps API, Firebase Authentication, MapsIntegration(AndroidManifest.xml), MapUI (map_screen.dart, search_destination_card, bottom_nav_bar.dart, restaurant_card.dart), Singleton (firebase_db.dart), Bottom Navigation Bar (home_screen.dart), Themes (utils folder), Controllers (signin_controller.dart, signup_controller.dart, home_controller.dart), Exception Handling (exceptions.dart for each repository)
 
 * Diego: Home page(home_screen.dart), data pipeline, list of features
+
+* Tales:
 
 ## 7 Ethics video
 Link:
