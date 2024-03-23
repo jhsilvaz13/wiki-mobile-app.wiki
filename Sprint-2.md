@@ -80,3 +80,5 @@ Ultimately, by calling AuthenticationRepositoryFactory.instance, we get an insta
 ## 6. Tasks and responsabilities
 
 * Tomas: Login (login_screen.dart) , Auth (auth_page.dart), Register (register_screen.dart), AuthenticationRepository (authentication_repository.dart)
+
+* Santiago: Login (SignInActivity.kt, sign_in_activity.xml), Register (SignUpActiivity.kt, sign_up_activity.xml), Firebase Configuration in Kotlin
