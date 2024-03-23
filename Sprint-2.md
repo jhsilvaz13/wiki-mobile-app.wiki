@@ -110,6 +110,14 @@ The second pattern which could be used was the Factory Pattern, which says that 
 
 ## 4. Implemented Features
 
+- **User Registration and Login**
+
+- **Intuitive UI**
+
+- **Location Services:**
+
+- **Navigation**
+
 ## 5. Implementations
 
 ### Developer team flutter:
@@ -132,9 +140,11 @@ The second pattern which could be used was the Factory Pattern, which says that 
     - I implemented controllers for the views, which are responsible for handling user input and updating the model. The controllers are used to separate the view from the model and make the code more modular and easier to maintain.
 
 
-### Developer team kotlin:
+### Developer team Kotlin:
 
-* Santiago: I made the initial implementation of the Kotlin App, which included the login and registration views, which then were connected to the Firebase through the logic in the classes SignInActivity and SignUpActivity. As both subgroups had the same architectural design, I was responsible for creating an adaptation of the same firebase as proposed in the flutter group, for which had the same configuration but a different API id in order to avoid architectural error. 
+* Santiago: 
+ - I made the initial implementation of the Kotlin App, which included the login and registration views, which then were connected to the Firebase through the logic in the classes SignInActivity and SignUpActivity. 
+ - As both subgroups had the same architectural design, I was responsible for creating an adaptation of the same firebase as proposed in the flutter group, for which had the same configuration but a different API id in order to avoid architectural error. 
 
 ## 6. Tasks and responsibilities
 
