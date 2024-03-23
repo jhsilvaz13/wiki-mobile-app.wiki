@@ -79,4 +79,4 @@ Ultimately, by calling AuthenticationRepositoryFactory.instance, we get an insta
 
 ## 6. Tasks and responsabilities
 
-* Tomas: Login, Auth, Register
+* Tomas: Login (login_screen.dart) , Auth (auth_page.dart), Register (register_screen.dart), AuthenticationRepository (authentication_repository.dart)
