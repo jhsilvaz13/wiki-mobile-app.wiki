@@ -42,6 +42,23 @@ authentication should be connected to the backend).
 
 ## 1. Business Questions
 
+In this sprint, we tried to use the following business question with their respective type and justifications
+
+### **Type 2**:
+* Are there any specific measurable pain points or areas for improvement in terms of ease of use and efficiency?
+**Justification:** In order to answer this question, it is important for the customer to see some restaurants at the home or restaurants view, which means it should be focused on how many restaurants, and which restaurants (for example, the most popular, the cheapest) should be presented in these views
+
+* What specific measurable aspects of the search process contribute to user satisfaction or dissatisfaction?
+**Justification**: In order to answer this question, it will be approached once again through the display of some restaurants and so then, evaluating if the navigation of the restaurants shown contributes to the customer's satisfaction of dissatisfaction.
+
+### **Type 3**
+*What measurable characteristics do the most frequently favorited restaurants share?
+**Justification: ** In order to answer this question, through the restaurant display some pattern of measurable characteristics can be made
+
+### **Type 4**:
+* Can we identify measurable correlations between user preferences and specific ordering patterns?
+**Justification:** With the display of the app restaurants, some pattern could be identified in which user preference and specific order patterns are seen.
+
 ## 2. Analytics Pipeline
 ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/8c5302b0-160e-4e6a-8f4a-3aafe9ccf890)
 
@@ -49,7 +66,7 @@ In our app's development, we're incorporating Firebase as our foundational data 
 
 ## 3. Architectural Design
 
-### Architectural Pattern: Model View Controler Flutter
+### Architectural Pattern: Model View Controler Flutter and Kotlin
 
 ![MVCapp](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/0a61c741-5646-456a-a953-f61d2ff8fbc6)
 
