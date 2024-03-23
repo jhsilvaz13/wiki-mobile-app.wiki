@@ -49,7 +49,7 @@ In our app's development, we're incorporating Firebase as our foundational data 
 
 ## 3. Architectural Design
 
-### Architectural Pattern: Model View Controler
+### Architectural Pattern: Model View Controler Flutter
 
 ![MVCapp](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/0a61c741-5646-456a-a953-f61d2ff8fbc6)
 
