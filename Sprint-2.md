@@ -49,7 +49,7 @@ In our app's development, we're incorporating Firebase as our foundational data 
 
 ## 3. Architectural Design
 
-# Tomas:
+### Tomas:
 
 The implementation of the Factory pattern in this code is essential for controlling the creation of instances of the AuthenticationRepository class. Here's how it works:
 
