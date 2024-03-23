@@ -49,6 +49,25 @@ In our app's development, we're incorporating Firebase as our foundational data 
 
 ## 3. Architectural Design
 
+#Tomas:
+
+The implementation of the Factory pattern in this code is essential for controlling the creation of instances of the AuthenticationRepository class. Here's how it works:
+
+The AuthenticationRepositoryFactory class has a static method instance that returns an instance of AuthenticationRepository. If an instance already exists (_instance), it returns that instance. If not, it creates a new one using the private constructor _internal() of AuthenticationRepository and then returns it.
+
+On the other hand, the AuthenticationRepository class has a private constructor _internal(), which prevents the direct creation of a new instance of AuthenticationRepository using the new operator. Instead, an instance must be obtained through the instance method of AuthenticationRepositoryFactory.
+
+The use of the Factory pattern implies that when an instance of AuthenticationRepository is needed in the code, a new instance is not created directly. Instead, AuthenticationRepositoryFactory.instance is used to obtain an instance. This ensures that you are always working with the same instance of AuthenticationRepository, which is useful if this class maintains some state that needs to be preserved throughout the application.
+
+Tthe Factory pattern is employed here to ensure that the same instance of AuthenticationRepository is used throughout the application, which is a way of implementing the Singleton pattern. This can be especially useful for classes that maintain state that needs to be shared and consistent throughout the application.
+
+Nonetheless, the Singleton ensures that a class has only one instance and provides a global access point to it. In this case, AuthenticationRepository acts as the Singleton, with its private constructor _internal() preventing the direct creation of instances.
+
+The Factory comes into play to create instances of AuthenticationRepository. If an instance already exists, it returns it; otherwise, it creates a new one. This is achieved through the instance method of AuthenticationRepositoryFactory.
+
+Ultimately, by calling AuthenticationRepositoryFactory.instance, we get an instance of AuthenticationRepository, ensuring that we are always working with the same instance, regardless of where the call is made in the code.
+
+
 ## 4. Implemented Features
 
 ## 5. Implementations
