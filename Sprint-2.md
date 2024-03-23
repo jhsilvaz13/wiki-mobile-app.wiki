@@ -75,6 +75,16 @@ The Factory comes into play to create instances of AuthenticationRepository. If 
 
 Ultimately, by calling AuthenticationRepositoryFactory.instance, we get an instance of AuthenticationRepository, ensuring that we are always working with the same instance, regardless of where the call is made in the code.
 
+- **Santiago: Factory and Repository Design Patterns**
+
+The first pattern used in order to achieve authentication through a firebase is the Repository Pattern, which provides an abstraction layer between the application's data access logic and underlying data source. It promotes separation of concerns and enhances code maintainability, testability and scalability. In this case specifically, this pattern helps to separate concerns by providing a clean interface for data access, and makes the app more modular, testable and maintainable.
+
+The second pattern which could be used was the Factory Pattern, which says that just by defining an abstract class for creating an object but letting the subclasses decide which class to instantiate. Which in this case is helpful as for having multiple authentication methods and wanting to abstract their creation behind a common interface, of which the Google Firebase includes this type of design pattern.
+
+
+
+
+
 
 ## 4. Implemented Features
 
