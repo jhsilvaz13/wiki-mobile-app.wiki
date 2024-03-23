@@ -43,6 +43,9 @@ authentication should be connected to the backend).
 ## 1. Business Questions
 
 ## 2. Analytics Pipeline
+![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/8c5302b0-160e-4e6a-8f4a-3aafe9ccf890)
+
+In our app's development, we're incorporating Firebase as our foundational data source, managing both structured and unstructured data seamlessly. Through Firebase, we're streamlining data ingestion and integration, ensuring our data pipeline is efficient. Our storage layer currently relies on relational databases, but we're open to integrating new solutions for greater flexibility. For data processing, we're utilizing custom scripts hosted by ourselves, considering scalability and real-time processing capabilities. Lastly, for presenting insights, we're looking at using Tableau or QuickSight, aiming to provide our users with actionable data through various channels.
 
 ## 3. Architectural Design
 
