@@ -51,6 +51,7 @@ In our app's development, we're incorporating Firebase as our foundational data 
 
 ### Architectural Pattern: Model View Controler
 
+![MVCapp](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/0a61c741-5646-456a-a953-f61d2ff8fbc6)
 
 ### Tomas:
 
@@ -68,9 +69,7 @@ Nonetheless, the Singleton ensures that a class has only one instance and provid
 
 The Factory comes into play to create instances of AuthenticationRepository. If an instance already exists, it returns it; otherwise, it creates a new one. This is achieved through the instance method of AuthenticationRepositoryFactory.
 
-Ultimately, by calling AuthenticationRepositoryFactory.instance, we get an instance of AuthenticationRepository, ensuring that we are always 
-![MVCapp](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/0a61c741-5646-456a-a953-f61d2ff8fbc6)
-working with the same instance, regardless of where the call is made in the code.
+Ultimately, by calling AuthenticationRepositoryFactory.instance, we get an instance of AuthenticationRepository, ensuring that we are always working with the same instance, regardless of where the call is made in the code.
 
 
 ## 4. Implemented Features
