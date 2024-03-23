@@ -111,7 +111,13 @@ The second pattern which could be used was the Factory Pattern, which says that 
 
 Incorporating the Builder pattern into the Flutter application's UI design, particularly for customizable views like restaurant and food cards, significantly enhances development efficiency and code quality. This pattern allows for the flexible and step-by-step construction of complex UI elements, greatly improving readability and simplifying the process of object creation with varying configurations. Moreover, it ensures scalability and maintainability, facilitating future expansions or modifications without impacting the existing codebase. By abstracting the complexity of object instantiation and preventing inconsistent states, the Builder pattern enables developers to create more robust, adaptable, and user-friendly interfaces, streamlining the development process and improving the overall application architecture.
 
-- **Tales**
+- **Tales** - Model-View-Controller (MVC) 
+
+Model: The RestaurantModel class represents the data model for restaurant information. It encapsulates the data related to restaurants, such as their name, address, hours, and menus.
+
+View: The XML layout files (e.g., activity_main.xml, recycler_restaurant_list_row.xml, etc.) define the visual representation of the UI components. These files describe how the UI elements are arranged and styled.
+
+Controller: The MainActivity, RestaurantListAdapter, and SplashActivity classes act as controllers. They handle user input, manipulate data from the model, and update the view accordingly. For example, MainActivity retrieves restaurant data from the model, passes it to the adapter, and updates the RecyclerView to display the list of restaurants.
 
 ## 4. Implemented Features
 
@@ -157,7 +163,9 @@ Incorporating the Builder pattern into the Flutter application's UI design, part
 
 I made the initial implementation of the Kotlin App, which included the login and registration views, which then were connected to the Firebase through the logic in the classes SignInActivity and SignUpActivity. As both subgroups had the same architectural design, I was responsible for creating an adaptation of the same firebase as proposed in the flutter group, for which had the same configuration but a different API id in order to avoid architectural error. 
 
-* **Tales**
+* **Tales** 
+
+I made the fisrt implementation of the nearby restaurants listing page that provides users with information about nearby restaurants. Expanding the information relevant to the user about the restaurants. Also implementing the Model-View-Controller (MVC) Design Pattern, promoting a clear separation of concerns by dividing the application into three interconnected components: the model (data), the view (UI), and the controller (logic). This separation enhances maintainability, scalability, and testability of the codebase.
 
 ## 6. Tasks and responsibilities
 
@@ -169,7 +177,7 @@ I made the initial implementation of the Kotlin App, which included the login an
 
 * Diego: Home page(home_screen.dart), data pipeline, list of features
 
-* Tales:
+* Tales: Nearby Restaurants Page, first restaurants data base, list of relevant data. Activity_main.xml, recycler_restaurant_list_row.xml, MainActivity, RestaurantListAdapter, and SplashActivity. Theme, color and style changes, multiple Glide implementations.
 
 ## 7 Ethics video
 [Link for ethics video](https://youtu.be/ohoBv1xQCL0)
