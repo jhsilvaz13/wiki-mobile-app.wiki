@@ -154,6 +154,7 @@ Incorporating the Builder pattern into the Flutter application's UI design, part
 ### Developer team Kotlin:
 
 * **Santiago**
+
 I made the initial implementation of the Kotlin App, which included the login and registration views, which then were connected to the Firebase through the logic in the classes SignInActivity and SignUpActivity. As both subgroups had the same architectural design, I was responsible for creating an adaptation of the same firebase as proposed in the flutter group, for which had the same configuration but a different API id in order to avoid architectural error. 
 
 * **Tales**
