@@ -141,6 +141,13 @@ Incorporating the Builder pattern into the Flutter application's UI design, part
     - I implemeted the themes in the app to improve the quality of the code and make it easier to change the app's appearance. The themes, colors and text are defined in the utils folder and are used throughout the app to maintain a consistent look and feel.
     - I implemented controllers for the views, which are responsible for handling user input and updating the model. The controllers are used to separate the view from the model and make the code more modular and easier to maintain.
 
+* **Diego**
+- I defined the data pipeline for the app. I had to analyze the application to defined each key component in every layer of the pipeline.
+- I defined the list of the top features of the app. 
+- I implemented the majority of the UI of the home page. Including: restaurant cards, search bar, navigation bar, the food categories, the promotion cards.
+- I implement the builder design pattern to facilitate the creation of the restaurant cards.
+- I took part in the decision of the architecture pattern of the app with my team.
+
 
 ### Developer team Kotlin:
 
