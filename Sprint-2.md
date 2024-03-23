@@ -94,8 +94,11 @@ The second pattern which could be used was the Factory Pattern, which says that 
 
 * Tomas: I implemented the initial implementation of the registration and login views, the Authorization class that handles the layer between login and database authorization, and the structure of the home front-end (The final view was implemented by another classmate). I also connected Firebase with the application and the Google API with login. However, another colleague also implemented the Firebase implementation as well as the API due to an issue in the code. I implemented the Factory design pattern in the Auth class and made relevant changes in the main code.
 
+### Subgroup Kotlin:
 
-## 6. Tasks and responsabilities
+* Santiago: I made the initial implementation of the Kotlin App, which included the login and registration views, which then were connected to the Firebase through the logic in the classes SignInActivity and SignUpActivity. As both subgroups had the same architectural design, I was responsible for creating an adaptation of the same firebase as proposed in the flutter group, for which had the same configuration but a different API id in order to avoid architectural error. 
+
+## 6. Tasks and responsibilities
 
 * Tomas: Login (login_screen.dart) , Auth (auth_page.dart), Register (register_screen.dart), AuthenticationRepository (authentication_repository.dart)
 
