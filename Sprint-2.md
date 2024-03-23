@@ -57,6 +57,15 @@ In our app's development, we're incorporating Firebase as our foundational data 
 - **Jhon**:
 **Singleton for firebase instance**
 
+Singletons, such as the FirebaseSingleton that could be see in firebase_db.dart, are used when a class must have exactly one instance, with global access to it. This pattern is beneficial for coordinating actions across the system and controlling concurrent access to a shared resource. In this case, the FirebaseSingleton ensures that only one instance of the Firebase class is created and provides a global access point to it. This is useful when working with Firebase, as it allows the app to maintain a single connection to the Firebase database throughout its lifecycle, improving performance and resource usage.
+
+In the context of Firebase, using a singleton for the FirebaseAuth instance can be advantageous. Firebase authentication is used to authenticate users in your application. It supports authentication using passwords, phone numbers, popular federated identity providers like Google, Facebook, and Twitter, and more. By using a singleton, you ensure that you're always working with the same instance of FirebaseAuth, which means you're always dealing with the same authenticated user and session throughout your app.
+
+Furthermore, using a singleton can help improve performance. Initializing a FirebaseAuth instance can be expensive in terms of resources and time. By ensuring that this operation is done only once, you can avoid unnecessary initialization overhead. This is especially important in mobile applications where resource usage should be kept to a minimum. Bellow a diagram of the singleton pattern in the firebase_db.dart file.
+
+![SingletonDiagram](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/deb7ac73-fe8d-4bc9-b986-f65177d7f3c0)
+
+
 - **Tomas**:
 
 The implementation of the Factory pattern in this code is essential for controlling the creation of instances of the AuthenticationRepository class. Here's how it works:
@@ -82,19 +91,31 @@ The first pattern used in order to achieve authentication through a firebase is 
 The second pattern which could be used was the Factory Pattern, which says that just by defining an abstract class for creating an object but letting the subclasses decide which class to instantiate. Which in this case is helpful as for having multiple authentication methods and wanting to abstract their creation behind a common interface, of which the Google Firebase includes this type of design pattern.
 
 
-
-
-
-
 ## 4. Implemented Features
 
 ## 5. Implementations
 
-### Subgroup flutter: 
+### Developer team flutter:
 
-* Tomas: I implemented the initial implementation of the registration and login views, the Authorization class that handles the layer between login and database authorization, and the structure of the home front-end (The final view was implemented by another classmate). I also connected Firebase with the application and the Google API with login. However, another colleague also implemented the Firebase implementation as well as the API due to an issue in the code. I implemented the Factory design pattern in the Auth class and made relevant changes in the main code.
+* **Tomas**: 
+    - I implemented the initial implementation of the registration and login views, the Authorization class that handles the layer between login and database authorization.
+    - The structure of the home front-end (The final view was implemented by another classmate). 
+    - I also connected Firebase with the application and the Google API with login. However, another colleague also implemented the Firebase implementation as well as the API due to an issue in the code. 
+    - I implemented the Factory design pattern in the Auth class and made relevant changes in the main code.
 
-### Subgroup Kotlin:
+* **Jhon**
+    - I create folder structure for the project in a way to improve the organization of the code and also implemented module for view, model and controller to achieve the MVC pattern described in the architectural design. Also was created folder as assets, utils and constants to improve the quality of the code.
+    - I implemented the Singleton design pattern in the Firebase class, which is responsible for managing the Firebase instance. This pattern ensures that only one instance of the Firebase class is created and provides a global access point to it.
+    - I also implemented the Map User Interface, which displays the user's location on a map. This feature uses the phone's GPS sensor to get the user's location and display it on the map.
+    - I create a firebase project and connect it to the app, and I also implemented the Firebase Authentication feature, which allows users to log in and register using their email and password and Google account. This feature uses external services provided by Firebase to authenticate users, these features was before implemented by another colleague but occurs some issues in the code that I solved with the help of the team.
+    - I managed the project also in personal GCP account to consume other APIs and services. In this sprint we are using the Google Maps API to display the user's location on the map.
+    - I implmented the bottom navigation bar in the home screen, which allows users to navigate between different screens in the app.
+    - I create GitHub organization and repositories to manage the project and the code, also for flutter team create a project where the team uses a board to manage the issues and tasks.
+    - I implemeted the themes in the app to improve the quality of the code and make it easier to change the app's appearance. The themes, colors and text are defined in the utils folder and are used throughout the app to maintain a consistent look and feel.
+    - I implemented controllers for the views, which are responsible for handling user input and updating the model. The controllers are used to separate the view from the model and make the code more modular and easier to maintain.
+
+
+### Developer team kotlin:
 
 * Santiago: I made the initial implementation of the Kotlin App, which included the login and registration views, which then were connected to the Firebase through the logic in the classes SignInActivity and SignUpActivity. As both subgroups had the same architectural design, I was responsible for creating an adaptation of the same firebase as proposed in the flutter group, for which had the same configuration but a different API id in order to avoid architectural error. 
 
