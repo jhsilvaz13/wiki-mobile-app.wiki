@@ -114,7 +114,7 @@ The second pattern which could be used was the Factory Pattern, which says that 
 
 - **Intuitive UI**
 
-- **Location Services:**
+- **Location Services**
 
 - **Navigation**
 
