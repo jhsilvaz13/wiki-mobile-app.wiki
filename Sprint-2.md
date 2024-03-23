@@ -53,7 +53,11 @@ In our app's development, we're incorporating Firebase as our foundational data 
 
 ![MVCapp](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/0a61c741-5646-456a-a953-f61d2ff8fbc6)
 
-### Tomas:
+### Design Patterns
+- **Jhon**:
+**Singleton for firebase instance**
+
+- **Tomas**:
 
 The implementation of the Factory pattern in this code is essential for controlling the creation of instances of the AuthenticationRepository class. Here's how it works:
 
