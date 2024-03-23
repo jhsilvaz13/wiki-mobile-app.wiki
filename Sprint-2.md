@@ -78,3 +78,5 @@ Ultimately, by calling AuthenticationRepositoryFactory.instance, we get an insta
 
 
 ## 6. Tasks and responsabilities
+
+* Tomas: Login, Auth, Register
