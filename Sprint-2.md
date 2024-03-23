@@ -172,4 +172,4 @@ I made the initial implementation of the Kotlin App, which included the login an
 * Tales:
 
 ## 7 Ethics video
-Link:
+[Link for ethics video](https://youtu.be/ohoBv1xQCL0)
