@@ -30,3 +30,5 @@ Here you can find a detailed description of what you have to deliver this sprint
     - Specify what is your caching strategy(ies).
 
 10. **Make sure that your app works on real devices, not emulators**. Any student in the team must be able to present the app on a real device during the Viva Voce.
+
+# Solution
