@@ -44,7 +44,7 @@ Rationale:
 
 ### Type 2:
 
-**Question**
+**Which view between Map and Home is most preferred by users to search restaurants?**
 
 Rationale:
 
