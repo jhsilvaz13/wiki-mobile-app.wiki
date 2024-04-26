@@ -80,10 +80,17 @@ Description of what it does within the APP
 When the home screen lacks information, it triggers an alert for the user, notifying them that it won't display any details regarding the offers available at each restaurant. This limitation stems from the variable duration of each offer—some last for 10 minutes, others for 30 minutes, and some even extend for days. If a user were to view these promotions and attempt to visit the restaurant, there's a risk that the offer might have expired without their knowledge due to the absence of connectivity.
 
 To address this issue, we've chosen not to display offers when the user is offline. This decision ensures that users won't miss out on promotions simply because they're unable to access the internet. By withholding offer information in such scenarios, we aim to prevent any potential disappointment or frustration that could arise from expired deals.
+![Screenshot 2024-04-26 183223](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/01090b02-2525-41c6-b9ea-ae5dab4ee140)
+
+
 
 ### Restaurant
 
 Through meticulous local storage management, our application guarantees the uninterrupted availability of all pertinent information, ensuring a seamless user experience at all times. Regardless of the current internet connectivity status, users can rely on the application to consistently display comprehensive details about restaurants, including their attributes, product offerings, customer reviews, and precise locations. By leveraging local storage effectively, we prioritize user convenience and satisfaction, providing uninterrupted access to essential information for an enhanced and reliable user experience.
+
+![Img3](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/a3e0ee8a-90f7-4028-9ab2-8ff72f3c000f)
+![img2](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/6beff766-52a1-467c-b181-3b9b7a74e9d5)
+
 
 ### Map
 
@@ -102,6 +109,10 @@ Incorporating this functionality into the Home View of our application, we've im
 
 Within the Home View, users are presented with essential information about restaurants, prominently displaying their names alongside other pertinent characteristics. This approach ensures continuity in user experience, allowing them to access relevant restaurant data even in offline scenarios. By intelligently managing data retrieval and display, we prioritize user convenience and satisfaction, fostering a reliable and seamless interaction with our application.
 
+
+![Img3](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/a3e0ee8a-90f7-4028-9ab2-8ff72f3c000f)
+![img2](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/6beff766-52a1-467c-b181-3b9b7a74e9d5)
+
  
 ### Restaurant
 
@@ -109,6 +120,8 @@ Within the Home View, users are presented with essential information about resta
 In integrating this functionality within the Restaurant section of our application, we've implemented a robust mechanism to handle connectivity fluctuations. When the application detects a lack of internet connectivity, it initiates an immediate attempt to establish a connection with the API to fetch the latest restaurant data. However, should this connection attempt prove unsuccessful, the application seamlessly retrieves and displays locally cached data, ensuring uninterrupted access to critical restaurant information.
 
 Within the Restaurant section, users are provided comprehensive access to a wealth of information. This includes detailed attributes of each restaurant, comprehensive listings of available products or offerings, user reviews, and precise location details. By prioritizing the seamless retrieval and presentation of essential data, our aim is to empower users with a rich and immersive dining experience, irrespective of their current internet connectivity status.
+
+![Screenshot 2024-04-26 183223](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/01090b02-2525-41c6-b9ea-ae5dab4ee140)
 
 
 ## 5. Multi-threading strategies.
