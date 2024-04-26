@@ -71,3 +71,7 @@ Rationale:
 ## 5. Multi-threading strategies.
 ## 6. Caching Strategies
 ## 7. Ethics Video
+
+[Video Ethics](link)
+
+**Note:** Video is stored in OneDrive because is too big to upload in the Wiki, if it doesn´t works try with [Video](link) to download and see it.
