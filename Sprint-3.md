@@ -37,7 +37,7 @@ Here you can find a detailed description of what you have to deliver this sprint
 
 ### Type 1:
 
-**Question**
+**What percentage of sessions without failure navigate the application successfully during the last 7 days?**
 
 Rationale:
 
