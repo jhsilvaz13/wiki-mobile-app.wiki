@@ -69,6 +69,7 @@ This question enables us to track the usage patterns of various feature categori
 Rationale:
 
 This question serves as a catalyst for enabling users to provide feedback directly to each restaurant within the app. By facilitating this feedback loop, restaurants gain invaluable insights into customer experiences and preferences. Armed with this data, restaurants can strategically adjust their business tactics and operational strategies to enhance customer satisfaction and drive growth by getting more clicks in the App.
+
 ![img5](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/4d76b68e-1045-409e-88cb-85cde897d190)
 
 ### *Type :
