@@ -52,21 +52,31 @@ Rationale:
 
 ### Type 3:
 
-**Question**
+**Which feature of the filters categories is the most used within the APP?**
+
+![Img4](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/93fae061-a458-4907-bb27-98d0df56c281)
+
 
 Rationale:
+
+
+This question enables us to track the usage patterns of various feature categories, offering valuable insights for informed decision-making regarding future feature updates or removals. By analyzing user engagement with each category, we gain a deeper understanding of user preferences and behaviors, allowing us to prioritize the development and deployment of new features that align with user interests and needs. Additionally, this data empowers us to identify underutilized features that may warrant further optimization or removal to streamline the user experience and enhance overall satisfaction. 
 
 ### Type 4:
 
-**Question**
+**Which restaurant is being clicked more by the user?**
 
 Rationale:
+
+This question serves as a catalyst for enabling users to provide feedback directly to each restaurant within the app. By facilitating this feedback loop, restaurants gain invaluable insights into customer experiences and preferences. Armed with this data, restaurants can strategically adjust their business tactics and operational strategies to enhance customer satisfaction and drive growth by getting more clicks in the App.
+![img5](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/4d76b68e-1045-409e-88cb-85cde897d190)
 
 ### *Type :
 
-**Question**
+**Question * **
 
 Rationale:
+
 
 ## 3. Eventual connectivity strategy(ies).
 
@@ -109,9 +119,8 @@ Incorporating this functionality into the Home View of our application, we've im
 
 Within the Home View, users are presented with essential information about restaurants, prominently displaying their names alongside other pertinent characteristics. This approach ensures continuity in user experience, allowing them to access relevant restaurant data even in offline scenarios. By intelligently managing data retrieval and display, we prioritize user convenience and satisfaction, fostering a reliable and seamless interaction with our application.
 
+![Screenshot 2024-04-26 183223](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/01090b02-2525-41c6-b9ea-ae5dab4ee140)
 
-![Img3](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/a3e0ee8a-90f7-4028-9ab2-8ff72f3c000f)
-![img2](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/6beff766-52a1-467c-b181-3b9b7a74e9d5)
 
  
 ### Restaurant
@@ -121,8 +130,8 @@ In integrating this functionality within the Restaurant section of our applicati
 
 Within the Restaurant section, users are provided comprehensive access to a wealth of information. This includes detailed attributes of each restaurant, comprehensive listings of available products or offerings, user reviews, and precise location details. By prioritizing the seamless retrieval and presentation of essential data, our aim is to empower users with a rich and immersive dining experience, irrespective of their current internet connectivity status.
 
-![Screenshot 2024-04-26 183223](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/01090b02-2525-41c6-b9ea-ae5dab4ee140)
-
+![Img3](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/a3e0ee8a-90f7-4028-9ab2-8ff72f3c000f)
+![img2](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/6beff766-52a1-467c-b181-3b9b7a74e9d5)
 
 ## 5. Multi-threading strategies.
 ## 6. Caching Strategies
