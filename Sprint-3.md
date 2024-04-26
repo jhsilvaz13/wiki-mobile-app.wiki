@@ -32,3 +32,10 @@ Here you can find a detailed description of what you have to deliver this sprint
 10. **Make sure that your app works on real devices, not emulators**. Any student in the team must be able to present the app on a real device during the Viva Voce.
 
 # Solution
+## 1. List of new features
+## 2. Business Questions
+## 3. Eventual connectivity strategy(ies).
+## 4. Local Storage Strategies
+## 5. Multi-threading strategies.
+## 6. Caching Strategies
+## 7. Ethics Video
