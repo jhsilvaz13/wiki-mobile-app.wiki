@@ -85,9 +85,9 @@ To address this issue, we've chosen not to display offers when the user is offli
 
 Through meticulous local storage management, our application guarantees the uninterrupted availability of all pertinent information, ensuring a seamless user experience at all times. Regardless of the current internet connectivity status, users can rely on the application to consistently display comprehensive details about restaurants, including their attributes, product offerings, customer reviews, and precise locations. By leveraging local storage effectively, we prioritize user convenience and satisfaction, providing uninterrupted access to essential information for an enhanced and reliable user experience.
 
-# Map
+### Map
 
-### 4. Local Storage Strategies
+## 4. Local Storage Strategies
 
 In our software development approach, we have strategically implemented SQLite, leveraging its robust library, SQLflite, for efficient local data storage management. This choice was made with the intent of seamlessly integrating with varying connectivity states.
 
