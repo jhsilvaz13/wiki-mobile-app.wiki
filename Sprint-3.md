@@ -34,6 +34,38 @@ Here you can find a detailed description of what you have to deliver this sprint
 # Solution
 ## 1. List of new features
 ## 2. Business Questions
+
+### Type 1:
+
+**Question**
+
+Rationale:
+
+
+### Type 2:
+
+**Question**
+
+Rationale:
+
+### Type 3:
+
+**Question**
+
+Rationale:
+
+### Type 4:
+
+**Question**
+
+Rationale:
+
+### *Type :
+
+**Question**
+
+Rationale:
+
 ## 3. Eventual connectivity strategy(ies).
 ## 4. Local Storage Strategies
 ## 5. Multi-threading strategies.
