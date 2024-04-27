@@ -185,6 +185,13 @@ While the splash screen is displayed, the app can perform necessary background t
 The splash screen is usually a separate activity that is set as the launch activity in the AndroidManifest.xml.
 After performing any necessary initial tasks, the app can transition from the splash screen to the main activity, hiding the load of the images, which the first time is very lenghty.
 
+CoroutineScope:
+CoroutineScope is a feature of Kotlin that allows to create asynchronous tasks that can run independently from the main thread.
+It provides a way to manage multiple tasks concurrently while ensuring the app remains responsive to user interactions.
+CoroutineScope is typically used in activities or other components to run tasks asynchronously.
+In RestaurantMenuActivity, for example, CoroutineScope is used to initialize the RecyclerView with a coroutine to load the menu data in the background.
+This way, the UI remains responsive while data is being loaded.
+
 ## 5. Caching Strategies
 ### Flutter
 In flutter we have implemented a caching strategy using the **cached_network_image** package. This package allows us to cache images from the network to improve the performance of our application. This strategy is particularly useful when the user navigates between different screens and needs to load images multiple times. By caching these images, we can reduce the loading time and provide a smoother user experience. Below is an example of how we implemented this caching strategy in our application.
