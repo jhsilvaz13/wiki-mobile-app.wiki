@@ -69,20 +69,6 @@ Through meticulous local storage management, our application guarantees the unin
 
 ### Kotlin
 
-### Nearby Restaurants
-
-A service class network layer that interacts with web services and application data, mainly the images of the restaurants.
-NetworkService that handles the network operations of the application.
-Using ConnectivityManager to check the current status of your Internet connection.
-If a network request fails due to connectivity issues, implement a function to retry the request after a period of time or when the connection is reestablished.
-CoroutineScope to perform asynchronous network operations in the background without blocking the main thread.
-Use of cache local to save data and retrieve information when there is no connection.
-Implement a BroadcastReceiver to listen for changes in network connectivity.
-
-### Restaurants Menu
-Similar to the previous paragraph, a service class network layer that interacts with web services and application data, in this case the multiple menu items images.
-If a network request fails due to connectivity issues, implement a function to retry the request after a period of time or when the connection is reestablished. Use of cache local to save data and retrieve images when there is no connection or skip them altogheter.
-
 ## 3. Business Questions
 
 For this sprint, we have implemented the following business questions, we invited to reviewers to see again BQs from [Sprint 2](Sprint-2) and [Sprint 1](Sprint-1) to see the evolution  of these. We decided to change and refine some of the BQs to better fit the current stage of the application and the new features implemented in this sprint and also feedback from Viva Voce.
@@ -185,7 +171,6 @@ Delving into the intricacies of each feature offered by Google Firebase, our imp
 #### **Home**
 ## 4. Multi-threading strategies.
 ### Flutter
-In our application, we aplied multithreading stategies on offers and restaurants. The use of Isolate for network operations and async for asynchronous tasks has been crucial in enhancing performance and usability. By running the _getOffers function in an Isolate, intensive workload is decoupled from the main thread, allowing the user interface to remain smooth and responsive, which is essential for maintaining a positive user experience. Additionally, handling errors within the Isolate ensures that the app can adequately respond to failures without completely halting. On the other hand, in restaurant.dart, the use of async and await significantly simplifies writing asynchronous code, making the control flow of the program more predictable and easier to follow. This combination of techniques not only improves the efficiency and scalability of the app but also facilitates its maintenance and robustness in the face of complex and potentially disruptive operations.
 
 ### Kotlin
 
@@ -202,7 +187,9 @@ CachedNetworkImage(
 ```
 As we see is too easy to implement this strategy, we only need to use the CachedNetworkImage widget and pass the URL of the image that we want to cache. This widget will automatically cache the image and display a placeholder while the image is loading. If an error occurs while loading the image, it will display an error icon instead. This strategy helps us to improve the performance of our application by reducing the loading time of images and providing a better user experience. Below an image of how the placeholder is displayed while the image of products is loading.
 
-**INSERT IMAGE HERE**
+![image1](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/301016cf-82ea-42f3-a9c4-6d0cd8cf2493)
+![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/cb88e1c7-bdf4-445e-918f-b1c89196f858)
+
 
 But not only we save images, we determine that for user is only necessary to load the images corresponding to the products of the restaurant when the user clicks on the restaurant.Maybe un an event of connectivity the user can´t see the images of restaurants, but when the user clicks on the restaurant, the images of the products are loaded. This is a strategy to save data and improve the performance of the application. So on that way we don´t need to save all the images that are not relevant for the user. For that images we create some widget that shows a placeholder image when the image is not loaded.
 ### Kotlin
