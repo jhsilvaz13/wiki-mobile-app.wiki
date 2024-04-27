@@ -293,6 +293,8 @@ Also works in thandem with the Eventual Connectivity to save the restaurants ima
 
 
 a.
+
+
 - User registration and login
 - Login without connection
 - Location services (current location user)
@@ -304,6 +306,8 @@ a.
 - Autocomplete search
 
 b.
+
+
 - What percentage of sessions without failure navigate the application successfully during the last 7 days?
 - Which view between Map and Home is most preferred by users to search restaurants?
 - Which feature of the filters categories is the most used within the APP?
@@ -315,6 +319,8 @@ b.
 
 
 c. 
+
+
 The Flutter application employs offline capabilities by using shared preferences to store user credentials for offline login. Users can register with an email/password or Google online, but offline registration is not supported due to authentication requirements. Offline login is possible if credentials were previously stored. The home screen does not display offers when offline to prevent users from missing out on expired deals. Restaurant details are consistently available offline through effective local storage management.
 
 In Kotlin, network management involves a NetworkService that uses ConnectivityManager to check internet connectivity and employs a BroadcastReceiver to listen for network changes, ensuring the application adapts to connectivity status and maintains data accessibility through local storage and retries for failed network requests.
