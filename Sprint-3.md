@@ -294,11 +294,14 @@ Also works in thandem with the Eventual Connectivity to save the restaurants ima
 
 a.
 - User registration and login
-- Location services
+- Login without connection
+- Location services (current location user)
 - Category filter
 - Restaurants located in map screen
-- Restaurant search
-
+- See offers
+- See restaurant details
+- External google services how to go to a restaurant
+- Autocomplete search
 
 b.
 - What percentage of sessions without failure navigate the application successfully during the last 7 days?
