@@ -128,9 +128,9 @@ Through this business question we could identify the most sought after businesse
 <img width="328" alt="query" src="https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/8abce4cc-9a18-4515-8ff2-8b2f2fb11b17">
 
 
-## 3. Multi-threading strategies.
+## 3. Multi-threading and concurrence strategies.
 ### Flutter
-
+In our app, we implemented multithreadind and concurrence strategies on offers and restaurants. The use of Isolate for network operations and async for asynchronous tasks has been crucial in enhancing performance and usability. By running the _getOffers function in an Isolate, intensive workload is decoupled from the main thread, allowing the user interface to remain smooth and responsive, which is essential for maintaining a positive user experience. Additionally, handling errors within the Isolate ensures that the app can adequately respond to failures without completely halting. On the other hand, in restaurant.dart, the use of async and await significantly simplifies writing asynchronous code, making the control flow of the program more predictable and easier to follow. This combination of techniques not only improves the efficiency and scalability of the app but also facilitates its maintenance and robustness in the face of complex and potentially disruptive operations.
 ### Kotlin
 
 We implemented a splash screen and CoroutineScope in the app as a multithreading strategy that enhances user experience and app performance by allowing certain tasks to be performed asynchronously.
