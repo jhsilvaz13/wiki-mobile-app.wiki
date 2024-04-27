@@ -44,7 +44,8 @@ To ensure a seamless user experience, our application employs shared preferences
 - **Register Online**: When the user registers online, he has two options to register, with email and password or with Google. If the user chooses to register with email and password, the application will store the user's credentials locally using shared preferences. This credentials are used after to make an offline login. If the user chooses to register with Google, the application will store the user's credentials locally using shared preferences. This credentials are used after to make an offline login. So for any of the two options the user can make an offline login after the registration. But is important to mention that the user when register with Google should to set a password to make an offline login.
 
 - **Register Offline**: If users want to register offline on both cases, the applications doesn´t allow it. The user must have an internet connection to register in the application. This is because the user needs to be authenticated by the server to be able to use the application. So the user can´t register offline in the application.
-![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/687ae250-c64f-40eb-bf27-726fb1da79b2)
+<img src="https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/687ae250-c64f-40eb-bf27-726fb1da79b2" width="250">
+
 
 
 - **Login Online**: Here we have three cases, user could login pressing on Google button, if before he/she registered with Google, the application will authenticate the user with Google. Also if the user registered with email and password, the application will authenticate the user with email and password. The last case is when the user registered with Google and then set a password, the application will authenticate the user with email and password. In all cases the application will store the user's credentials locally using shared preferences. This credentials are used after to make an offline login.
@@ -57,7 +58,7 @@ When the home screen lacks information, it triggers an alert for the user, notif
 
 To address this issue, we've chosen not to display offers when the user is offline. This decision ensures that users won't miss out on promotions simply because they're unable to access the internet. By withholding offer information in such scenarios, we aim to prevent any potential disappointment or frustration that could arise from expired deals.
 
-<img src="https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/5c526f5f-46c2-4cf5-b326-a05a8ec2a495" width="250">
+<img src="https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/5c526f5f-46c2-4cf5-b326-a05a8ec2a495" width="400">
 
 
 ### Restaurant
