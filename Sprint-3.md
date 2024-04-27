@@ -155,7 +155,12 @@ Delving into the intricacies of each feature offered by Google Firebase, our imp
 
 
 ## 5. Multi-threading strategies.
+### Flutter
+### Kotlin
+
 ## 6. Caching Strategies
+### Flutter
+### Kotlin
 ## 7. Ethics Video
 
 [Video Ethics](link)
