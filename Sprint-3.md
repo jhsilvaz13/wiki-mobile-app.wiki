@@ -57,7 +57,7 @@ When the home screen lacks information, it triggers an alert for the user, notif
 
 To address this issue, we've chosen not to display offers when the user is offline. This decision ensures that users won't miss out on promotions simply because they're unable to access the internet. By withholding offer information in such scenarios, we aim to prevent any potential disappointment or frustration that could arise from expired deals.
 
-![Img6](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/5c526f5f-46c2-4cf5-b326-a05a8ec2a495)
+![Img6](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/5c526f5f-46c2-4cf5-b326-a05a8ec2a495) width = "250"
 
 ### Restaurant
 
