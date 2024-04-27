@@ -144,6 +144,17 @@ While the splash screen is displayed, the app can perform necessary background t
 The splash screen is usually a separate activity that is set as the launch activity in the AndroidManifest.xml.
 After performing any necessary initial tasks, the app can transition from the splash screen to the main activity, hiding the load of the images, which the first time is very lenghty.
 
+```dart
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+```
+
 CoroutineScope:
 CoroutineScope is a feature of Kotlin that allows to create asynchronous tasks that can run independently from the main thread.
 It provides a way to manage multiple tasks concurrently while ensuring the app remains responsive to user interactions.
@@ -151,6 +162,26 @@ CoroutineScope is typically used in activities or other components to run tasks 
 In RestaurantMenuActivity, for example, CoroutineScope is used to initialize the RecyclerView with a coroutine to load the menu data in the background.
 This way, the UI remains responsive while data is being loaded.
 
+```dart
+ CoroutineScope(Dispatchers.Main).launch {
+            initRecyclerView(menuList)
+            binding.checkoutButton.setOnClickListener {
+                if (itemsInTheCartList != null && itemsInTheCartList!!.size <= 0) {
+                    Toast.makeText(
+                        this@RestaurantMenuActivity,
+                        "",
+                        Toast.LENGTH_LONG
+                    ).show()
+                } else {
+                    restaurantModel?.menus = itemsInTheCartList
+                    val intent =
+                        Intent(this@RestaurantMenuActivity, PlaceYourOrderActivity::class.java)
+                    intent.putExtra("RestaurantModel", restaurantModel)
+                    startActivityForResult(intent, 1000)
+                }
+            }
+        }
+```
 
 ## 4. Local Storage Strategies
 
@@ -212,7 +243,26 @@ As we see is too easy to implement this strategy, we only need to use the Cached
 
 
 But not only we save images, we determine that for user is only necessary to load the images corresponding to the products of the restaurant when the user clicks on the restaurant.Maybe an event of connectivity the user can´t see the images of restaurants, but when the user clicks on the restaurant, the images of the products are loaded. This is a strategy to save data and improve the performance of the application. So on that way we don´t need to save all the images that are not relevant for the user. For that images we create some widget that shows a placeholder image when the image is not loaded.
+
 ### Kotlin
+
+In the app, cache is used as a mechanism to store data temporarily for quicker retrieval, improving performance and user experience.
+Store data that is frequently accessed or expensive to fetch in a local cache.
+This reduces the need to fetch data from a remote server repeatedly, saving time and resources.
+This cached data can be reused when the app needs it again, avoiding redundant network requests.
+Cache images locally to avoid repeatedly downloading them from the internet.
+This speeds up image loading times and reduces data usage.
+We use an image loading library of Glide, which automatically handles image caching.
+These libraries manage the caching process, storing images locally and retrieving them quickly when needed.
+Also works in thandem with the Eventual Connectivity to save the restaurants images when theres no connection, all doing it after the very first Log In.
+
+```dart
+// Carga la imagen de menú usando Glide con caché
+            Glide.with(thumbImage.context)
+                .load(menus?.url)
+                .centerCrop()
+                .into(thumbImage)
+```
 ## 6. List all the functionalities and design details 
 ## 7. Ethics Video
 
