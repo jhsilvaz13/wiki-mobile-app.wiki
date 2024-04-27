@@ -290,12 +290,16 @@ Also works in thandem with the Eventual Connectivity to save the restaurants ima
                 .into(thumbImage)
 ```
 ## 6. List all the functionalities and design details 
+
+
 a.
 - User registration and login
 - Location services
 - Category filter
 - Restaurants located in map screen
 - Restaurant search
+
+
 b.
 - What percentage of sessions without failure navigate the application successfully during the last 7 days?
 - Which view between Map and Home is most preferred by users to search restaurants?
@@ -311,14 +315,28 @@ c.
 The Flutter application employs offline capabilities by using shared preferences to store user credentials for offline login. Users can register with an email/password or Google online, but offline registration is not supported due to authentication requirements. Offline login is possible if credentials were previously stored. The home screen does not display offers when offline to prevent users from missing out on expired deals. Restaurant details are consistently available offline through effective local storage management.
 
 In Kotlin, network management involves a NetworkService that uses ConnectivityManager to check internet connectivity and employs a BroadcastReceiver to listen for network changes, ensuring the application adapts to connectivity status and maintains data accessibility through local storage and retries for failed network requests.
+
+
 d.
+
+
 In our Flutter and Kotlin applications, we've implemented robust local storage strategies to enhance user experience during connectivity fluctuations. For Flutter, we use SQLite with the SQLflite library to manage local data efficiently, ensuring users can access essential restaurant information offline. The application dynamically prioritizes data storage based on user interactions and restaurant popularity.
 
 In the Kotlin application, we utilize Google Firebase for effective data synchronization and storage. This allows the application to handle offline scenarios by using cached data, prioritizing user data based on recent activities and preferences. Both strategies are designed to ensure seamless data access and maintain application performance regardless of internet connectivity, facilitating a reliable and consistent user experience.
+
+
 e.
+
+
 In our Flutter application, we use multithreading and concurrency strategies with Isolate for network operations and async/await for asynchronous tasks to keep the UI responsive and enhance error handling. For Kotlin, we implement a splash screen for initial loading and CoroutineScope to manage asynchronous tasks efficiently, improving responsiveness and performance by handling heavy tasks in the background while the UI remains interactive. These strategies ensure our applications handle complex operations smoothly and maintain robust performance.
+
+
 f.
+
+
 In our Flutter application, we use the cached_network_image package to cache images, significantly improving performance by reducing image load times as users navigate between screens. This strategy involves displaying placeholders during image loading and error icons if loading fails. For Kotlin, we employ caching mechanisms for data and images using Glide to enhance retrieval speeds and user experience. This approach minimizes redundant network requests and ensures images are quickly accessible, especially beneficial under varying connectivity conditions.
+
+
 ## 7. Ethics Video
 
 [Video Ethics](https://youtu.be/DcqevsdBzNI)
