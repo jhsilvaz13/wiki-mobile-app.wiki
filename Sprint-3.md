@@ -174,6 +174,17 @@ Delving into the intricacies of each feature offered by Google Firebase, our imp
 
 ### Kotlin
 
+We implemented a splash screen and CoroutineScope in the app as a multithreading strategy that enhances user experience and app performance by allowing certain tasks to be performed asynchronously.
+
+Splash Screen:
+A splash screen is the initial screen that appears when the login is verifi3ed.
+It provides a visual distraction while the app is loading and performing initial setup tasks.
+Benefits:
+It makes the app more responsive to the user.
+While the splash screen is displayed, the app can perform necessary background tasks such as fetching data, initializing components, and setting up necessary resources.
+The splash screen is usually a separate activity that is set as the launch activity in the AndroidManifest.xml.
+After performing any necessary initial tasks, the app can transition from the splash screen to the main activity, hiding the load of the images, which the first time is very lenghty.
+
 ## 5. Caching Strategies
 ### Flutter
 In flutter we have implemented a caching strategy using the **cached_network_image** package. This package allows us to cache images from the network to improve the performance of our application. This strategy is particularly useful when the user navigates between different screens and needs to load images multiple times. By caching these images, we can reduce the loading time and provide a smoother user experience. Below is an example of how we implemented this caching strategy in our application.
