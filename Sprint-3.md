@@ -34,7 +34,7 @@ Explain the local storage used within the app and the decision behind the implem
 10. **Make sure that your app works on real devices, not emulators**. Any student in the team must be able to present the app on a real device during the Viva Voce.
 
 # Solution
-## 1. List of new features
+## 1. Sprint 2 features and new features
 ## 2. Eventual connectivity strategy(ies).
 
 Description of what it does within the APP
