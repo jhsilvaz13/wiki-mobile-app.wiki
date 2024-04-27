@@ -152,7 +152,7 @@ Through this business question we could identify the most sought after businesse
 
 ## 3. Multi-threading and concurrence strategies.
 ### Flutter
-In our app, we implemented multithreadind and concurrence strategies on offers and restaurants. The use of Isolate for network operations and async for asynchronous tasks has been crucial in enhancing performance and usability. By running the _getOffers function in an Isolate, intensive workload is decoupled from the main thread, allowing the user interface to remain smooth and responsive, which is essential for maintaining a positive user experience. Additionally, handling errors within the Isolate ensures that the app can adequately respond to failures without completely halting. On the other hand, in restaurant.dart, the use of async and await significantly simplifies writing asynchronous code, making the control flow of the program more predictable and easier to follow. This combination of techniques not only improves the efficiency and scalability of the app but also facilitates its maintenance and robustness in the face of complex and potentially disruptive operations.
+In our app, we implemented multithreadind and concurrence strategies in offer.dart and restaurant.dart. The use of Isolate for network operations and async for asynchronous tasks has been crucial in enhancing performance and usability. By running the _getOffers function in an Isolate, intensive workload is decoupled from the main thread, allowing the user interface to remain smooth and responsive, which is essential for maintaining a positive user experience. Additionally, handling errors within the Isolate ensures that the app can adequately respond to failures without completely halting. On the other hand, in restaurant.dart, the use of async and await significantly simplifies writing asynchronous code, making the control flow of the program more predictable and easier to follow. This combination of techniques not only improves the efficiency and scalability of the app but also facilitates its maintenance and robustness in the face of complex and potentially disruptive operations.
 ### Kotlin
 
 We implemented a splash screen and CoroutineScope in the app as a multithreading strategy that enhances user experience and app performance by allowing certain tasks to be performed asynchronously.
@@ -259,9 +259,10 @@ CachedNetworkImage(
 ```
 As we see is too easy to implement this strategy, we only need to use the CachedNetworkImage widget and pass the URL of the image that we want to cache. This widget will automatically cache the image and display a placeholder while the image is loading. If an error occurs while loading the image, it will display an error icon instead. This strategy helps us to improve the performance of our application by reducing the loading time of images and providing a better user experience. Below an image of how the placeholder is displayed while the image of products is loading.
 
-![image1](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/301016cf-82ea-42f3-a9c4-6d0cd8cf2493)
-![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/cb88e1c7-bdf4-445e-918f-b1c89196f858)
-![image3](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/15844c52-b704-4e5b-ae00-b137a1bab9bb)
+<img src="https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/301016cf-82ea-42f3-a9c4-6d0cd8cf2493" width="250">
+<img src="https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/cb88e1c7-bdf4-445e-918f-b1c89196f858" width="250">
+<img src="https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/15844c52-b704-4e5b-ae00-b137a1bab9bb" width="250">
+
 
 
 But not only we save images, we determine that for user is only necessary to load the images corresponding to the products of the restaurant when the user clicks on the restaurant.Maybe an event of connectivity the user can´t see the images of restaurants, but when the user clicks on the restaurant, the images of the products are loaded. This is a strategy to save data and improve the performance of the application. So on that way we don´t need to save all the images that are not relevant for the user. For that images we create some widget that shows a placeholder image when the image is not loaded.
@@ -286,6 +287,35 @@ Also works in thandem with the Eventual Connectivity to save the restaurants ima
                 .into(thumbImage)
 ```
 ## 6. List all the functionalities and design details 
+a.
+- User registration and login
+- Location services
+- Category filter
+- Restaurants located in map screen
+- Restaurant search
+b.
+- What percentage of sessions without failure navigate the application successfully during the last 7 days?
+- Which view between Map and Home is most preferred by users to search restaurants?
+- Which feature of the filters categories is the most used within the APP?
+- Which restaurant is being clicked more by the user?
+- What is the most searched-for restaurant by users
+- What is the distribution of user devices by operating system version?
+- What measurable characteristics do the most frequently favorited restaurants share? *
+- Can we identify measurable correlations between user preferences and specific ordering patterns?
+
+
+c. 
+The Flutter application employs offline capabilities by using shared preferences to store user credentials for offline login. Users can register with an email/password or Google online, but offline registration is not supported due to authentication requirements. Offline login is possible if credentials were previously stored. The home screen does not display offers when offline to prevent users from missing out on expired deals. Restaurant details are consistently available offline through effective local storage management.
+
+In Kotlin, network management involves a NetworkService that uses ConnectivityManager to check internet connectivity and employs a BroadcastReceiver to listen for network changes, ensuring the application adapts to connectivity status and maintains data accessibility through local storage and retries for failed network requests.
+d.
+In our Flutter and Kotlin applications, we've implemented robust local storage strategies to enhance user experience during connectivity fluctuations. For Flutter, we use SQLite with the SQLflite library to manage local data efficiently, ensuring users can access essential restaurant information offline. The application dynamically prioritizes data storage based on user interactions and restaurant popularity.
+
+In the Kotlin application, we utilize Google Firebase for effective data synchronization and storage. This allows the application to handle offline scenarios by using cached data, prioritizing user data based on recent activities and preferences. Both strategies are designed to ensure seamless data access and maintain application performance regardless of internet connectivity, facilitating a reliable and consistent user experience.
+e.
+In our Flutter application, we use multithreading and concurrency strategies with Isolate for network operations and async/await for asynchronous tasks to keep the UI responsive and enhance error handling. For Kotlin, we implement a splash screen for initial loading and CoroutineScope to manage asynchronous tasks efficiently, improving responsiveness and performance by handling heavy tasks in the background while the UI remains interactive. These strategies ensure our applications handle complex operations smoothly and maintain robust performance.
+f.
+In our Flutter application, we use the cached_network_image package to cache images, significantly improving performance by reducing image load times as users navigate between screens. This strategy involves displaying placeholders during image loading and error icons if loading fails. For Kotlin, we employ caching mechanisms for data and images using Glide to enhance retrieval speeds and user experience. This approach minimizes redundant network requests and ensures images are quickly accessible, especially beneficial under varying connectivity conditions.
 ## 7. Ethics Video
 
 [Video Ethics](https://youtu.be/DcqevsdBzNI)
