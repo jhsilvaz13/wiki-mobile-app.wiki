@@ -169,12 +169,12 @@ When the application detects a lack of internet connection, it seamlessly transi
 Delving into the intricacies of each feature offered by Google Firebase, our implementation ensures robustness, scalability, and efficiency in data management, further enhancing the user experience and overall application performance. By leveraging Firebase's real-time database and cloud storage solutions, we can optimize data synchronization and access, resulting in a seamless and responsive application experience for our users.
 
 #### **Home**
-
-
-
-
-
 ## 5. Multi-threading strategies.
+### Flutter
+
+### Kotlin
+
+## 6. Caching Strategies
 ### Flutter
 In flutter we have implemented a caching strategy using the **cached_network_image** package. This package allows us to cache images from the network to improve the performance of our application. This strategy is particularly useful when the user navigates between different screens and needs to load images multiple times. By caching these images, we can reduce the loading time and provide a smoother user experience. Below is an example of how we implemented this caching strategy in our application.
 
@@ -190,10 +190,6 @@ As we see is too easy to implement this strategy, we only need to use the Cached
 **INSERT IMAGE HERE**
 
 But not only we save images, we determine that for user is only necessary to load the images corresponding to the products of the restaurant when the user clicks on the restaurant.Maybe un an event of connectivity the user can´t see the images of restaurants, but when the user clicks on the restaurant, the images of the products are loaded. This is a strategy to save data and improve the performance of the application. So on that way we don´t need to save all the images that are not relevant for the user. For that images we create some widget that shows a placeholder image when the image is not loaded.
-### Kotlin
-
-## 6. Caching Strategies
-### Flutter
 ### Kotlin
 ## 7. List all the functionalities and design details 
 ## 8. Ethics Video
