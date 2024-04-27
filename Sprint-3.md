@@ -109,13 +109,15 @@ Through meticulous local storage management, our application guarantees the unin
 
 ## 4. Local Storage Strategies
 
+### Flutter
+
 In our software development approach, we have strategically implemented SQLite, leveraging its robust library, SQLflite, for efficient local data storage management. This choice was made with the intent of seamlessly integrating with varying connectivity states.
 
 When the application detects a lack of internet connection, it seamlessly switches to utilizing local storage. Here, it diligently downloads and organizes all pertinent information, prioritizing restaurants based on their ranking rates. Presently, our database encompasses data from five restaurants. However, as our application scales to accommodate a larger selection of restaurants, we have provisions in place to intelligently optimize data retrieval. Specifically, we will dynamically prioritize the download of data for the most frequently searched restaurants by our users.
 
 Delving into the intricacies of each feature pertaining to SQL, our implementation ensures robustness, scalability, and efficiency in data management, further enhancing the user experience and application performance.
 
-### Home
+#### Home
 
 
 Incorporating this functionality into the Home View of our application, we've implemented a seamless process for handling connectivity interruptions. Upon detecting the absence of an internet connection, the application initiates an attempt to connect to the API to fetch updated data. However, in cases where this connection attempt fails, the application seamlessly resorts to utilizing locally cached data from the user's previous interactions.
@@ -126,7 +128,7 @@ Within the Home View, users are presented with essential information about resta
 
 
  
-### Restaurant
+#### Restaurant
 
 
 In integrating this functionality within the Restaurant section of our application, we've implemented a robust mechanism to handle connectivity fluctuations. When the application detects a lack of internet connectivity, it initiates an immediate attempt to establish a connection with the API to fetch the latest restaurant data. However, should this connection attempt prove unsuccessful, the application seamlessly retrieves and displays locally cached data, ensuring uninterrupted access to critical restaurant information.
@@ -134,6 +136,13 @@ In integrating this functionality within the Restaurant section of our applicati
 Within the Restaurant section, users are provided comprehensive access to a wealth of information. This includes detailed attributes of each restaurant, comprehensive listings of available products or offerings, user reviews, and precise location details. By prioritizing the seamless retrieval and presentation of essential data, our aim is to empower users with a rich and immersive dining experience, irrespective of their current internet connectivity status.
 
 ![Img7](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/bb277c64-fcde-491a-86a9-168ac5145524)
+
+### Kotlin
+
+In our software development approach, we have implemented a Google Firebase, utilizing its robust cloud database capabilities for efficient data storage and synchronization. This choice was made with the intent of seamlessly integrating with varying connectivity states, providing a reliable and scalable solution for real-time data management across different mobile devices.
+
+
+
 
 
 ## 5. Multi-threading strategies.
