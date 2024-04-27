@@ -116,6 +116,8 @@ This question serves as a catalyst for enabling users to provide feedback direct
 
 ### *Type :
 
+**What is the most searched-for restaurant by users**
+
 **Question * **
 
 Rationale:
