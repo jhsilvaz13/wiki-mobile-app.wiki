@@ -69,7 +69,7 @@ Through meticulous local storage management, our application guarantees the unin
 
 ### Kotlin
 
-## 3. Business Questions
+## 2. Business Questions
 
 For this sprint, we have implemented the following business questions, we invited to reviewers to see again BQs from [Sprint 2](Sprint-2) and [Sprint 1](Sprint-1) to see the evolution  of these. We decided to change and refine some of the BQs to better fit the current stage of the application and the new features implemented in this sprint and also feedback from Viva Voce.
 
@@ -128,9 +128,31 @@ Through this business question we could identify the most sought after businesse
 <img width="328" alt="query" src="https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/8abce4cc-9a18-4515-8ff2-8b2f2fb11b17">
 
 
+## 3. Multi-threading strategies.
+### Flutter
+
+### Kotlin
+
+We implemented a splash screen and CoroutineScope in the app as a multithreading strategy that enhances user experience and app performance by allowing certain tasks to be performed asynchronously.
+
+Splash Screen:
+A splash screen is the initial screen that appears when the login is verifi3ed.
+It provides a visual distraction while the app is loading and performing initial setup tasks.
+Benefits:
+It makes the app more responsive to the user.
+While the splash screen is displayed, the app can perform necessary background tasks such as fetching data, initializing components, and setting up necessary resources.
+The splash screen is usually a separate activity that is set as the launch activity in the AndroidManifest.xml.
+After performing any necessary initial tasks, the app can transition from the splash screen to the main activity, hiding the load of the images, which the first time is very lenghty.
+
+CoroutineScope:
+CoroutineScope is a feature of Kotlin that allows to create asynchronous tasks that can run independently from the main thread.
+It provides a way to manage multiple tasks concurrently while ensuring the app remains responsive to user interactions.
+CoroutineScope is typically used in activities or other components to run tasks asynchronously.
+In RestaurantMenuActivity, for example, CoroutineScope is used to initialize the RecyclerView with a coroutine to load the menu data in the background.
+This way, the UI remains responsive while data is being loaded.
 
 
-## 3. Local Storage Strategies
+## 4. Local Storage Strategies
 
 ### Flutter
 
@@ -169,28 +191,7 @@ When the application detects a lack of internet connection, it seamlessly transi
 Delving into the intricacies of each feature offered by Google Firebase, our implementation ensures robustness, scalability, and efficiency in data management, further enhancing the user experience and overall application performance. By leveraging Firebase's real-time database and cloud storage solutions, we can optimize data synchronization and access, resulting in a seamless and responsive application experience for our users.
 
 #### **Home**
-## 4. Multi-threading strategies.
-### Flutter
 
-### Kotlin
-
-We implemented a splash screen and CoroutineScope in the app as a multithreading strategy that enhances user experience and app performance by allowing certain tasks to be performed asynchronously.
-
-Splash Screen:
-A splash screen is the initial screen that appears when the login is verifi3ed.
-It provides a visual distraction while the app is loading and performing initial setup tasks.
-Benefits:
-It makes the app more responsive to the user.
-While the splash screen is displayed, the app can perform necessary background tasks such as fetching data, initializing components, and setting up necessary resources.
-The splash screen is usually a separate activity that is set as the launch activity in the AndroidManifest.xml.
-After performing any necessary initial tasks, the app can transition from the splash screen to the main activity, hiding the load of the images, which the first time is very lenghty.
-
-CoroutineScope:
-CoroutineScope is a feature of Kotlin that allows to create asynchronous tasks that can run independently from the main thread.
-It provides a way to manage multiple tasks concurrently while ensuring the app remains responsive to user interactions.
-CoroutineScope is typically used in activities or other components to run tasks asynchronously.
-In RestaurantMenuActivity, for example, CoroutineScope is used to initialize the RecyclerView with a coroutine to load the menu data in the background.
-This way, the UI remains responsive while data is being loaded.
 
 ## 5. Caching Strategies
 ### Flutter
