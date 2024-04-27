@@ -38,6 +38,8 @@ Explain the local storage used within the app and the decision behind the implem
 ## 2. Eventual connectivity strategy(ies).
 
 Description of what it does within the APP
+### Flutter
+
 
 ### Login - Register
 
@@ -61,6 +63,8 @@ Through meticulous local storage management, our application guarantees the unin
 ![img2](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/6beff766-52a1-467c-b181-3b9b7a74e9d5)
 
 ### Map
+
+### Kotlin
 
 ## 3. Business Questions
 
