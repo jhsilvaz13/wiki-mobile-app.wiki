@@ -36,7 +36,6 @@ Explain the local storage used within the app and the decision behind the implem
 # Solution
 ## 1. Eventual connectivity strategy(ies).
 
-Description of what it does within the APP
 ### Flutter
 
 
