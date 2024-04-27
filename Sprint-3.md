@@ -57,14 +57,16 @@ When the home screen lacks information, it triggers an alert for the user, notif
 
 To address this issue, we've chosen not to display offers when the user is offline. This decision ensures that users won't miss out on promotions simply because they're unable to access the internet. By withholding offer information in such scenarios, we aim to prevent any potential disappointment or frustration that could arise from expired deals.
 
-![Img6](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/5c526f5f-46c2-4cf5-b326-a05a8ec2a495) width = "250"
+<img src="https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/5c526f5f-46c2-4cf5-b326-a05a8ec2a495" width="250">
+
 
 ### Restaurant
 
 Through meticulous local storage management, our application guarantees the uninterrupted availability of all pertinent information, ensuring a seamless user experience at all times. Regardless of the current internet connectivity status, users can rely on the application to consistently display comprehensive details about restaurants, including their attributes, product offerings, customer reviews, and precise locations. By leveraging local storage effectively, we prioritize user convenience and satisfaction, providing uninterrupted access to essential information for an enhanced and reliable user experience.
 
-![Img3](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/a3e0ee8a-90f7-4028-9ab2-8ff72f3c000f)
-![img2](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/6beff766-52a1-467c-b181-3b9b7a74e9d5)
+<img src="https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/a3e0ee8a-90f7-4028-9ab2-8ff72f3c000f" width="250">
+<img src="https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/6beff766-52a1-467c-b181-3b9b7a74e9d5" width="250">
+
 
 ### Kotlin
 
