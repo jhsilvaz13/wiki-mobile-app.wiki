@@ -246,7 +246,7 @@ When the application detects a lack of internet connection, it seamlessly transi
 
 Delving into the intricacies of each feature offered by Google Firebase, our implementation ensures robustness, scalability, and efficiency in data management, further enhancing the user experience and overall application performance. By leveraging Firebase's real-time database and cloud storage solutions, we can optimize data synchronization and access, resulting in a seamless and responsive application experience for our users.
 
-#### **Home**
+#### **Login and Register**
 
 In this case, we implemented a SharedPreferences object, which points to a file containing key-value pairs and provides methods to read and write them. We found this useful as it was important to store the users registered and then used for authentication, for which every time a user was logged into the Google Firebase, it was also registered to the SharedPreferences object through its name and its password, as its form suggested
 
