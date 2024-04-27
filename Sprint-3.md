@@ -121,11 +121,10 @@ This question serves as a catalyst for enabling users to provide feedback direct
 **Question * **
 
 Rationale:
-<img width="328" alt="query" src="https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/8abce4cc-9a18-4515-8ff2-8b2f2fb11b17">
 
 Through this business question we could identify the most sought after businesses and offer advertising solutions for either non-businesses that want more visibility or strengthen the position of popular restaurants.
 
-
+<img width="328" alt="query" src="https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/8abce4cc-9a18-4515-8ff2-8b2f2fb11b17">
 
 
 
