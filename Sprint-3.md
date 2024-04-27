@@ -130,8 +130,6 @@ This question serves as a catalyst for enabling users to provide feedback direct
 
 **What is the most searched-for restaurant by users**
 
-**Question * **
-
 Rationale:
 
 Through this business question we could identify the most sought after businesses and offer advertising solutions for either non-businesses that want more visibility or strengthen the position of popular restaurants.
