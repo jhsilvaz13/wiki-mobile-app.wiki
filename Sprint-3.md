@@ -215,6 +215,6 @@ But not only we save images, we determine that for user is only necessary to loa
 ## 6. List all the functionalities and design details 
 ## 7. Ethics Video
 
-[Video Ethics](link)
+[Video Ethics](https://youtu.be/DcqevsdBzNI)
 
 **Note:** Video is stored in OneDrive because is too big to upload in the Wiki, if it doesn´t works try with [Video](link) to download and see it.
