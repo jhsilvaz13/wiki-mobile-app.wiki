@@ -44,7 +44,6 @@ Description of what it does within the APP
 ### Login - Register
 
 ### Home
- 
 
 When the home screen lacks information, it triggers an alert for the user, notifying them that it won't display any details regarding the offers available at each restaurant. This limitation stems from the variable duration of each offer—some last for 10 minutes, others for 30 minutes, and some even extend for days. If a user were to view these promotions and attempt to visit the restaurant, there's a risk that the offer might have expired without their knowledge due to the absence of connectivity.
 
@@ -68,19 +67,29 @@ Through meticulous local storage management, our application guarantees the unin
 
 ## 3. Business Questions
 
+For this sprint, we have implemented the following business questions, we invited to reviewers to see again BQs from [Sprint 2](Sprint-2) and [Sprint 1](Sprint-1) to see the evolution  of these. We decided to change and refine some of the BQs to better fit the current stage of the application and the new features implemented in this sprint and alos retroalimentation from Viva Voce.
+
 ### Type 1:
 
 **What percentage of sessions without failure navigate the application successfully during the last 7 days?**
 
-Rationale:
+Rationale: One of the most important metrics for evaluating the application's performance and user experience is the success rate of user sessions. By tracking the percentage of sessions that navigate the application without any failures, we can gain valuable insights into the overall reliability and stability of the application. This data enables us to identify potential issues or bottlenecks that may be hindering user interactions and take proactive measures to address them.
 
+In order to answer this question, we will implement a robust event tracking system that captures user interactions and session data, enabling us to calculate the success rate of user sessions. Through **Crashlytics**, we will monitor and analyze user sessions to identify any failures or issues that may occur during navigation. On this case we have the following graph. On this we see that the percentage of sessions without failure navigate the application successfully on April 26th was 18.18%, thats means that 18.18% of the users navigate the application without any failure on that day. Our objective is to increase this percentage the maximum possible during the next days.
+
+**INSERT GRAPH HERE**
+
+**Note** The percentage is evident lower because we are in the testing phase of the application, so we are still fixing some bugs and improving the application.
 
 ### Type 2:
 
 **Which view between Map and Home is most preferred by users to search restaurants?**
 
-Rationale:
 
+
+Rationale: So as you see our application has two main views, the Home and the Map. The Home view displays a list of restaurants with their respective offers, while the Map view shows the location of each restaurant on a map. By analyzing user interactions with these two views, we can gain valuable insights into user preferences and behaviors, enabling us to optimize the user experience and prioritize feature development based on user interests. 
+
+Basically, we want to know which view is most preferred by users to search for restaurants. Both views show the total restaurants available in the app, but the way they are displayed is different. Here we can now is user like to search resaturants according some parametres as categories, rating or if they prefer to see the location of the restaurants on the map and then decide which one to visit, for example the nearest one.
 ### Type 3:
 
 **Which feature of the filters categories is the most used within the APP?**
