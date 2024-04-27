@@ -35,7 +35,7 @@ Explain the local storage used within the app and the decision behind the implem
 
 # Solution
 ## 1. List of new features
-## 3. Eventual connectivity strategy(ies).
+## 2. Eventual connectivity strategy(ies).
 
 Description of what it does within the APP
 
