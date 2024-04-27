@@ -176,6 +176,20 @@ Delving into the intricacies of each feature offered by Google Firebase, our imp
 
 ## 5. Multi-threading strategies.
 ### Flutter
+In flutter we have implemented a caching strategy using the **cached_network_image** package. This package allows us to cache images from the network to improve the performance of our application. This strategy is particularly useful when the user navigates between different screens and needs to load images multiple times. By caching these images, we can reduce the loading time and provide a smoother user experience. Below is an example of how we implemented this caching strategy in our application.
+
+```dart
+CachedNetworkImage(
+  imageUrl: 'https://example.com/image.jpg',
+  placeholder: (context, url) => CircularProgressIndicator(),
+  errorWidget: (context, url, error) => Icon(Icons.error),
+),
+```
+As we see is too easy to implement this strategy, we only need to use the CachedNetworkImage widget and pass the URL of the image that we want to cache. This widget will automatically cache the image and display a placeholder while the image is loading. If an error occurs while loading the image, it will display an error icon instead. This strategy helps us to improve the performance of our application by reducing the loading time of images and providing a better user experience. Below an image of how the placeholder is displayed while the image of products is loading.
+
+**INSERT IMAGE HERE**
+
+But not only we save images, we determine that for user is only necessary to load the images corresponding to the products of the restaurant when the user clicks on the restaurant.Maybe un an event of connectivity the user can´t see the images of restaurants, but when the user clicks on the restaurant, the images of the products are loaded. This is a strategy to save data and improve the performance of the application. So on that way we don´t need to save all the images that are not relevant for the user. For that images we create some widget that shows a placeholder image when the image is not loaded.
 ### Kotlin
 
 ## 6. Caching Strategies
