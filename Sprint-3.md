@@ -208,6 +208,11 @@ This way, the UI remains responsive while data is being loaded.
         }
 ```
 
+In the Kotlin App, we also implemented Multithreading in the Login View, the sign in is responsible for hanging the process, as taking the e-mail and password as parameter, then another coroutine is launched on the main thread which are operated on a Toast message. 
+
+Inside the coroutine, the Firebase login method is called, and initiates the Authentication Process, this is an asynchronous operation, and returns a Task object. Inside the thread, the code checks if the task was successful, and then it starts the Splash Activity, if it fails, then a new coroutine is launched on the main thread and an exception is thrown
+
+
 ## 4. Local Storage Strategies
 
 ### Flutter
