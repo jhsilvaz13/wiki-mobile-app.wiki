@@ -133,8 +133,8 @@ In integrating this functionality within the Restaurant section of our applicati
 
 Within the Restaurant section, users are provided comprehensive access to a wealth of information. This includes detailed attributes of each restaurant, comprehensive listings of available products or offerings, user reviews, and precise location details. By prioritizing the seamless retrieval and presentation of essential data, our aim is to empower users with a rich and immersive dining experience, irrespective of their current internet connectivity status.
 
-![Img3](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/a3e0ee8a-90f7-4028-9ab2-8ff72f3c000f)
-![img2](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/6beff766-52a1-467c-b181-3b9b7a74e9d5)
+![Img7](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/bb277c64-fcde-491a-86a9-168ac5145524)
+
 
 ## 5. Multi-threading strategies.
 ## 6. Caching Strategies
