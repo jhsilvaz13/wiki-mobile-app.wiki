@@ -248,6 +248,28 @@ Delving into the intricacies of each feature offered by Google Firebase, our imp
 
 #### **Home**
 
+In this case, we implemented a SharedPreferences object, which points to a file containing key-value pairs and provides methods to read and write them. We found this useful as it was important to store the users registered and then used for authentication, for which every time a user was logged into the Google Firebase, it was also registered to the SharedPreferences object through its name and its password, as its form suggested
+
+
+```dart
+firebaseAuth.createUserWithEmailAndPassword(email, pass).addOnCompleteListener {
+                        if (it.isSuccessful) {
+                            val intent = Intent(this, SignInActivity::class.java)
+                            startActivity(intent)
+                            PreferenceManager.saveCredentials(this,email,pass)
+),
+```
+
+To verify the user was logged in the Firebase Login, a verification that the user was registered was necessary, and if it was necessary, the user could log in through local storage, as it is seen in the following code
+
+```dart
+           firebaseAuth.signInWithEmailAndPassword(email, password)
+             .addOnCompleteListener { task ->
+                if (task.isSuccessful) {
+                    val intent = Intent(this@SignInActivity, SplashActivity::class.java)
+                     startActivity(intent)
+                    PreferenceManager.setLoggedIn(this@SignInActivity, true)
+```
 
 ## 5. Caching Strategies
 ### Flutter
@@ -283,7 +305,6 @@ These libraries manage the caching process, storing images locally and retrievin
 Also works in thandem with the Eventual Connectivity to save the restaurants images when theres no connection, all doing it after the very first Log In.
 
 ```dart
-// Carga la imagen de menú usando Glide con caché
             Glide.with(thumbImage.context)
                 .load(menus?.url)
                 .centerCrop()
