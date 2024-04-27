@@ -174,7 +174,8 @@ Delving into the intricacies of each feature offered by Google Firebase, our imp
 ## 6. Caching Strategies
 ### Flutter
 ### Kotlin
-## 7. Ethics Video
+## 7. List all the functionalities and design details 
+## 8. Ethics Video
 
 [Video Ethics](link)
 
