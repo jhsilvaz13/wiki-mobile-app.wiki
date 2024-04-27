@@ -34,8 +34,7 @@ Explain the local storage used within the app and the decision behind the implem
 10. **Make sure that your app works on real devices, not emulators**. Any student in the team must be able to present the app on a real device during the Viva Voce.
 
 # Solution
-## 1. Sprint 2 features and new features
-## 2. Eventual connectivity strategy(ies).
+## 1. Eventual connectivity strategy(ies).
 
 Description of what it does within the APP
 ### Flutter
@@ -62,9 +61,6 @@ To address this issue, we've chosen not to display offers when the user is offli
 
 ![Img6](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/5c526f5f-46c2-4cf5-b326-a05a8ec2a495)
 
-
-
-
 ### Restaurant
 
 Through meticulous local storage management, our application guarantees the uninterrupted availability of all pertinent information, ensuring a seamless user experience at all times. Regardless of the current internet connectivity status, users can rely on the application to consistently display comprehensive details about restaurants, including their attributes, product offerings, customer reviews, and precise locations. By leveraging local storage effectively, we prioritize user convenience and satisfaction, providing uninterrupted access to essential information for an enhanced and reliable user experience.
@@ -72,13 +68,11 @@ Through meticulous local storage management, our application guarantees the unin
 ![Img3](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/a3e0ee8a-90f7-4028-9ab2-8ff72f3c000f)
 ![img2](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/6beff766-52a1-467c-b181-3b9b7a74e9d5)
 
-### Map
-
 ### Kotlin
 
 ## 3. Business Questions
 
-For this sprint, we have implemented the following business questions, we invited to reviewers to see again BQs from [Sprint 2](Sprint-2) and [Sprint 1](Sprint-1) to see the evolution  of these. We decided to change and refine some of the BQs to better fit the current stage of the application and the new features implemented in this sprint and alos retroalimentation from Viva Voce.
+For this sprint, we have implemented the following business questions, we invited to reviewers to see again BQs from [Sprint 2](Sprint-2) and [Sprint 1](Sprint-1) to see the evolution  of these. We decided to change and refine some of the BQs to better fit the current stage of the application and the new features implemented in this sprint and also feedback from Viva Voce.
 
 ### Type 1:
 
@@ -95,8 +89,6 @@ In order to answer this question, we will implement a robust event tracking syst
 ### Type 2:
 
 **Which view between Map and Home is most preferred by users to search restaurants?**
-
-
 
 Rationale: So as you see our application has two main views, the Home and the Map. The Home view displays a list of restaurants with their respective offers, while the Map view shows the location of each restaurant on a map. By analyzing user interactions with these two views, we can gain valuable insights into user preferences and behaviors, enabling us to optimize the user experience and prioritize feature development based on user interests. 
 
@@ -139,7 +131,7 @@ Through this business question we could identify the most sought after businesse
 
 
 
-## 4. Local Storage Strategies
+## 3. Local Storage Strategies
 
 ### Flutter
 
@@ -178,12 +170,12 @@ When the application detects a lack of internet connection, it seamlessly transi
 Delving into the intricacies of each feature offered by Google Firebase, our implementation ensures robustness, scalability, and efficiency in data management, further enhancing the user experience and overall application performance. By leveraging Firebase's real-time database and cloud storage solutions, we can optimize data synchronization and access, resulting in a seamless and responsive application experience for our users.
 
 #### **Home**
-## 5. Multi-threading strategies.
+## 4. Multi-threading strategies.
 ### Flutter
 
 ### Kotlin
 
-## 6. Caching Strategies
+## 5. Caching Strategies
 ### Flutter
 In flutter we have implemented a caching strategy using the **cached_network_image** package. This package allows us to cache images from the network to improve the performance of our application. This strategy is particularly useful when the user navigates between different screens and needs to load images multiple times. By caching these images, we can reduce the loading time and provide a smoother user experience. Below is an example of how we implemented this caching strategy in our application.
 
@@ -200,8 +192,8 @@ As we see is too easy to implement this strategy, we only need to use the Cached
 
 But not only we save images, we determine that for user is only necessary to load the images corresponding to the products of the restaurant when the user clicks on the restaurant.Maybe un an event of connectivity the user can´t see the images of restaurants, but when the user clicks on the restaurant, the images of the products are loaded. This is a strategy to save data and improve the performance of the application. So on that way we don´t need to save all the images that are not relevant for the user. For that images we create some widget that shows a placeholder image when the image is not loaded.
 ### Kotlin
-## 7. List all the functionalities and design details 
-## 8. Ethics Video
+## 6. List all the functionalities and design details 
+## 7. Ethics Video
 
 [Video Ethics](link)
 
