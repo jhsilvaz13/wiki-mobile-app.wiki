@@ -68,6 +68,29 @@ Through meticulous local storage management, our application guarantees the unin
 
 ### Kotlin
 
+A service class or network layer that interacts with web services and application data was created, called NetworkService that handles the network operations of your application.
+Use ConnectivityManager to check the current status of your Internet connection.
+Use the isConnected method to check if there is an Internet connection.
+If a network request fails due to connectivity issues, implement logic to retry the request after a period of time or when the connection is reestablished.
+CoroutineScope to perform asynchronous network operations in the background without blocking the main thread.
+Use local databases or shared storage to save data and retrieve information when there is no connection.
+Implement a BroadcastReceiver to listen for changes in network connectivity.
+Updates the application status based on network availability.
+
+```dart
+private inner class NetworkReceiver(private val onNetworkChange: (Boolean) -> Unit) : BroadcastReceiver() {
+        override fun onReceive(context: Context, intent: Intent) {
+            val connectivityManager = context.getSystemService(Context.CONNECTIVITY_SERVICE) as ConnectivityManager
+            val network = connectivityManager.activeNetwork
+            val capabilities = connectivityManager.getNetworkCapabilities(network)
+            val isConnected = capabilities?.hasCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET) ?: false
+
+            // Llamar a la función de retorno de llamada con el estado de la conexión
+            onNetworkChange(isConnected)
+        }
+    }
+```
+
 ## 2. Business Questions
 
 For this sprint, we have implemented the following business questions, we invited to reviewers to see again BQs from [Sprint 2](Sprint-2) and [Sprint 1](Sprint-1) to see the evolution  of these. We decided to change and refine some of the BQs to better fit the current stage of the application and the new features implemented in this sprint and also feedback from Viva Voce.
