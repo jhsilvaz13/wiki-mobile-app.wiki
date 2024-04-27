@@ -208,7 +208,8 @@ As we see is too easy to implement this strategy, we only need to use the Cached
 
 ![image1](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/301016cf-82ea-42f3-a9c4-6d0cd8cf2493)
 ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/cb88e1c7-bdf4-445e-918f-b1c89196f858)
-![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/076ee1db-448b-4a53-93c7-e8c807bfa5f1)
+![image3](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/15844c52-b704-4e5b-ae00-b137a1bab9bb)
+
 
 But not only we save images, we determine that for user is only necessary to load the images corresponding to the products of the restaurant when the user clicks on the restaurant.Maybe an event of connectivity the user can´t see the images of restaurants, but when the user clicks on the restaurant, the images of the products are loaded. This is a strategy to save data and improve the performance of the application. So on that way we don´t need to save all the images that are not relevant for the user. For that images we create some widget that shows a placeholder image when the image is not loaded.
 ### Kotlin
