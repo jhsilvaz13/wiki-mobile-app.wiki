@@ -35,7 +35,32 @@ Explain the local storage used within the app and the decision behind the implem
 
 # Solution
 ## 1. List of new features
-## 2. Business Questions
+## 3. Eventual connectivity strategy(ies).
+
+Description of what it does within the APP
+
+### Login - Register
+
+### Home
+ 
+
+When the home screen lacks information, it triggers an alert for the user, notifying them that it won't display any details regarding the offers available at each restaurant. This limitation stems from the variable duration of each offer—some last for 10 minutes, others for 30 minutes, and some even extend for days. If a user were to view these promotions and attempt to visit the restaurant, there's a risk that the offer might have expired without their knowledge due to the absence of connectivity.
+
+To address this issue, we've chosen not to display offers when the user is offline. This decision ensures that users won't miss out on promotions simply because they're unable to access the internet. By withholding offer information in such scenarios, we aim to prevent any potential disappointment or frustration that could arise from expired deals.
+
+![Img6](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/5c526f5f-46c2-4cf5-b326-a05a8ec2a495)
+
+
+
+
+### Restaurant
+
+Through meticulous local storage management, our application guarantees the uninterrupted availability of all pertinent information, ensuring a seamless user experience at all times. Regardless of the current internet connectivity status, users can rely on the application to consistently display comprehensive details about restaurants, including their attributes, product offerings, customer reviews, and precise locations. By leveraging local storage effectively, we prioritize user convenience and satisfaction, providing uninterrupted access to essential information for an enhanced and reliable user experience.
+
+![Img3](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/a3e0ee8a-90f7-4028-9ab2-8ff72f3c000f)
+![img2](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/6beff766-52a1-467c-b181-3b9b7a74e9d5)
+
+## 3. Business Questions
 
 ### Type 1:
 
@@ -79,30 +104,6 @@ This question serves as a catalyst for enabling users to provide feedback direct
 Rationale:
 
 
-## 3. Eventual connectivity strategy(ies).
-
-Description of what it does within the APP
-
-### Login - Register
-
-### Home
- 
-
-When the home screen lacks information, it triggers an alert for the user, notifying them that it won't display any details regarding the offers available at each restaurant. This limitation stems from the variable duration of each offer—some last for 10 minutes, others for 30 minutes, and some even extend for days. If a user were to view these promotions and attempt to visit the restaurant, there's a risk that the offer might have expired without their knowledge due to the absence of connectivity.
-
-To address this issue, we've chosen not to display offers when the user is offline. This decision ensures that users won't miss out on promotions simply because they're unable to access the internet. By withholding offer information in such scenarios, we aim to prevent any potential disappointment or frustration that could arise from expired deals.
-
-![Img6](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/5c526f5f-46c2-4cf5-b326-a05a8ec2a495)
-
-
-
-
-### Restaurant
-
-Through meticulous local storage management, our application guarantees the uninterrupted availability of all pertinent information, ensuring a seamless user experience at all times. Regardless of the current internet connectivity status, users can rely on the application to consistently display comprehensive details about restaurants, including their attributes, product offerings, customer reviews, and precise locations. By leveraging local storage effectively, we prioritize user convenience and satisfaction, providing uninterrupted access to essential information for an enhanced and reliable user experience.
-
-![Img3](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/a3e0ee8a-90f7-4028-9ab2-8ff72f3c000f)
-![img2](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/6beff766-52a1-467c-b181-3b9b7a74e9d5)
 
 
 ### Map
