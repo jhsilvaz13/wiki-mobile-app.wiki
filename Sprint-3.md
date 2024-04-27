@@ -77,7 +77,7 @@ Rationale: One of the most important metrics for evaluating the application's pe
 
 In order to answer this question, we will implement a robust event tracking system that captures user interactions and session data, enabling us to calculate the success rate of user sessions. Through **Crashlytics**, we will monitor and analyze user sessions to identify any failures or issues that may occur during navigation. On this case we have the following graph. On this we see that the percentage of sessions without failure navigate the application successfully on April 26th was 18.18%, thats means that 18.18% of the users navigate the application without any failure on that day. Our objective is to increase this percentage the maximum possible during the next days.
 
-**INSERT GRAPH HERE**
+![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/b83afe5e-01d3-400d-98f6-e301e09d7011)
 
 **Note** The percentage is evident lower because we are in the testing phase of the application, so we are still fixing some bugs and improving the application.
 
