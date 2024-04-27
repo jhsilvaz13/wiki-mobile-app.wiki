@@ -43,6 +43,17 @@ Description of what it does within the APP
 
 ### Login - Register
 
+To ensure a seamless user experience, our application employs shared preferences to manage user data effectively. By storing user credentials locally, we enable users to access the application without the need for repeated logins, enhancing convenience and usability. This approach prioritizes user satisfaction and convenience, fostering a positive interaction with our application. To achieve this was neccesary to make some according to the login/register scenario:
+- **Register Online**: When the user registers online, he has two options to register, with email and password or with Google. If the user chooses to register with email and password, the application will store the user's credentials locally using shared preferences. This credentials are used after to make an offline login. If the user chooses to register with Google, the application will store the user's credentials locally using shared preferences. This credentials are used after to make an offline login. So for any of the two options the user can make an offline login after the registration. But is important to mention that the user when register with Google should to set a password to make an offline login.
+
+- **Register Offline**: If users want to register offline on both cases, the applications doesn´t allow it. The user must have an internet connection to register in the application. This is because the user needs to be authenticated by the server to be able to use the application. So the user can´t register offline in the application.
+
+**IMAGE HERE**
+
+- **Login Online**: Here we have three cases, user could login pressing on Google button, if before he/she registered with Google, the application will authenticate the user with Google. Also if the user registered with email and password, the application will authenticate the user with email and password. The last case is when the user registered with Google and then set a password, the application will authenticate the user with email and password. In all cases the application will store the user's credentials locally using shared preferences. This credentials are used after to make an offline login.
+
+- **Login Offline**: If the user wants to login offline, the application will check if the user has already logged in before. If the user has already logged in before, the application will allow the user to login offline. If the user has not logged in before, the application will not allow the user to login offline.
+
 ### Home
 
 When the home screen lacks information, it triggers an alert for the user, notifying them that it won't display any details regarding the offers available at each restaurant. This limitation stems from the variable duration of each offer—some last for 10 minutes, others for 30 minutes, and some even extend for days. If a user were to view these promotions and attempt to visit the restaurant, there's a risk that the offer might have expired without their knowledge due to the absence of connectivity.
