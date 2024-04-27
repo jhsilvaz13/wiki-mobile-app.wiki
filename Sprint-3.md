@@ -60,6 +60,8 @@ Through meticulous local storage management, our application guarantees the unin
 ![Img3](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/a3e0ee8a-90f7-4028-9ab2-8ff72f3c000f)
 ![img2](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/6beff766-52a1-467c-b181-3b9b7a74e9d5)
 
+### Map
+
 ## 3. Business Questions
 
 ### Type 1:
@@ -106,7 +108,7 @@ Rationale:
 
 
 
-### Map
+
 
 ## 4. Local Storage Strategies
 
