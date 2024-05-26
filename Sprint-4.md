@@ -131,6 +131,17 @@ In order to answer this question, we will implement a robust event tracking syst
 
 ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/b83afe5e-01d3-400d-98f6-e301e09d7011)
 
+### Type 3:
+
+**Which feature of the filters categories is the most used within the APP?**
+
+Rationale:
+
+This question enables us to track the usage patterns of various feature categories, offering valuable insights for informed decision-making regarding future feature updates or removals. By analyzing user engagement with each category, we gain a deeper understanding of user preferences and behaviors, allowing us to prioritize the development and deployment of new features that align with user interests and needs. Additionally, this data empowers us to identify underutilized features that may warrant further optimization or removal to streamline the user experience and enhance overall satisfaction.
+
+![326134942-93fae061-a458-4907-bb27-98d0df56c281](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/017223ad-6165-4390-b096-3ef49dab904d)
+
+
 ### Business Questions for Sprint 3 (cada uno debe tener 1)
 
 ### Type 2:
@@ -142,6 +153,16 @@ Rationale: So as you see our application has two main views, the Home and the Ma
 Basically, we want to know which view is most preferred by users to search for restaurants. Both views show the total restaurants available in the app, but the way they are displayed is different. Here we can now is user like to search resaturants according some parametres as categories, rating or if they prefer to see the location of the restaurants on the map and then decide which one to visit, for example the nearest one.
 
 ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/cafdd74a-72e4-49bb-8568-d7a1dde0d4d3)
+
+### Type 4
+
+**Which restaurant is being clicked more by the user?**
+
+Rationale:
+
+This question serves as a catalyst for enabling users to provide feedback directly to each restaurant within the app. By facilitating this feedback loop, restaurants gain invaluable insights into customer experiences and preferences. Armed with this data, restaurants can strategically adjust their business tactics and operational strategies to enhance customer satisfaction and drive growth by getting more clicks in the App.
+
+![326135779-4d76b68e-1045-409e-88cb-85cde897d190](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/1d1cd8fc-99d7-441a-ab01-c46e03429279)
 
 ### Business Questions for Sprint 4 (cada uno debe tener 1)
 
