@@ -72,7 +72,6 @@ In order to optimize the performance of the application, first we will evaluate 
     ![alt text](image-6.png)
     
     **Search**
-
     ![alt text](image-8.png)
 
     ![alt text](image-9.png)
@@ -85,12 +84,24 @@ In order to optimize the performance of the application, first we will evaluate 
     **Sign up**
     ![alt text](image-3.png)
 
-For each one of the image shown is poosible to see three different aspects that we tried to optimize:
-- **FlameChart**: The FlameChart is divided into two main sections: the UI thread and the Raster thread. The UI thread is responsible for building the layout and rendering the components of the application, while the Raster thread is responsible for painting the pixels on the screen. By analyzing the FlameChart, we can identify any performance bottlenecks or inefficiencies that may be causing performance issues. We can see the time taken to build the layout and render the components of the application, as well as the time taken to paint the pixels on the screen.
+    For each one of the image shown is poosible to see three different aspects that we tried to optimize:
+    - **FlameChart**: The FlameChart is divided into two main sections: the UI thread and the Raster thread. The UI thread is responsible for building the layout and rendering the components of the application, while the Raster thread is responsible for painting the pixels on the screen. By analyzing the FlameChart, we can identify any performance bottlenecks or inefficiencies that may be causing performance issues. We can see the time taken to build the layout and render the components of the application, as well as the time taken to paint the pixels on the screen.
+    - **Raster Stats**: The Raster Stats section provides detailed information about the rasterization process, including the number of raster tasks, the number of raster frames, and the time taken to rasterize the frames. Also taking snapshots we can identify if exist overdraws on the app, which is a common issue that can cause performance issues.
+    - **Timeline Events:** For the frames that are classified as Janks, i.e. frames that take more than 16ms to render, we can see the events that are causing the jank. By analyzing the timeline events, we can identify any performance bottlenecks or inefficiencies that may be causing the jank and take proactive measures to address them.
 
-- **Raster Stats**: The Raster Stats section provides detailed information about the rasterization process, including the number of raster tasks, the number of raster frames, and the time taken to rasterize the frames. Also taking snapshots we can identify if exist overdraws on the app, which is a common issue that can cause performance issues.
 
-- **Timeline Events:** For the frames that are classified as Janks, i.e. frames that take more than 16ms to render, we can see the events that are causing the jank. By analyzing the timeline events, we can identify any performance bottlenecks or inefficiencies that may be causing the jank and take proactive measures to address them.
+- **CPU Consumption**: We will analyze the CPU consumption of the application using the CPU profiler, here is provide the Bottom Up table where is possible to identify which methods are consuming more time and if a method is computationally expensive it is shown first, this is useful if we want to know how much time consumes each method and so suggest performance strategies. To use that we tap in the record section and execute the tasks in the app that we want to analyze, then we stop the record and we see the Bottom Up table.
+
+    - **Search a restaurant:** ![alt text](image-11.png)
+
+    - **See restaurant in map:** ![alt text](image-12.png)
+
+    - **See restaurant details:** ![alt text](image-13.png)
+
+    - **Add a review:** ![alt text](image-14.png)
+
+    - **Filter by food cstegory:** ![alt text](image-15.png)
+
 ## 3. List of Funcionalities
 
 Next we will list all the functionalities that we will deliver in this sprint, including those that we already had in Sprint 2 and Sprint 3.
