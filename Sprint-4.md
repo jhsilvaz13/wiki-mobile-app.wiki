@@ -53,36 +53,40 @@ In order to optimize the performance of the application, first we will evaluate 
 
 - **Memory Usage**: We will analyze the memory usage of the application to identify any memory leaks or inefficient memory management that may be causing performance issues. By optimizing memory usage, we can improve the overall performance and stability of the application. As developer we avoid creating unnecessary objects, reuse objects when possible and use efficient data structures to minimize memory usage as dictionaries. The app doesnt use memory as data storage because all data provides from the backend services or the local storage. So for test the app we run the app and we see the memory usage on the dashboard of the profiling tool while using the app and different functionalities. As is shown on the image below, the memory use implicit by us, which is **Dart/Flutter** is very low, so we dont have to worry about this.
 
-    ![alt text](image.png)
+    ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/0b4723ee-9c9b-41c8-94a7-f24011a5cf26)
 
     Also in the image are shown the events represent by purple triangles and the VM GC, i.e. the Virtual Machine garbage collector events. The garbage collector is a process that automatically frees up memory by deleting objects that are no longer needed. The garbage collector runs periodically to clean up memory and prevent memory leaks. The VM GC are managed by the Dart Virtual Machine and are responsible for cleaning up memory used by Dart objects. The VM GC events are shown in the timeline to indicate when the garbage collector runs and how much memory is freed up, that funcionalities is managed by the Dart Virtual Machine and we dont have to worry about that. Finally for the char is neccesary to mention that the orange line represents the RSS (Resident Set Size) of the application, which is the amount of memory that the application is currently using. The RSS is a measure of the memory consumption of the application and is used to monitor the memory usage of the application. The RSS also is managed by the Dart Virtual Machine and we dont have to worry about that.
 
     As a second stragy we use the profile memory to see the total quantity of intances declared by classes the we use in the app, as in shown in the image some clases have a lot of instances declared, so we have to be careful with the use of that classes and the instances that we create, here is a possibility to implement a memory optimization strategy that reduce the number of instances declared by classes and improve the performance of the app.
 
-    ![alt text](image-1.png)
+    ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/7305db08-22c0-46bc-8b36-c71a70bf74e1)
 
 - **GPU Consumption**: We will analyze the GPU consumption of the application to identify any performance bottlenecks or inefficiencies that may be causing performance issues. By optimizing GPU consumption, we can improve the overall performance and responsiveness of the application. With this objective we will analyze the GPU consumption using the performance view of dev tools, on this we can measure and analyze frame construction, for each principal view of the app we analyze the frame construction seeing the UI and Rester time shown in the FlameChart.
 
     **Home**
-    ![alt text](image-5.png)
+    ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/d4034879-a992-4365-963c-4df13a8cbe65)
 
     **Map**
-    ![alt text](image-7.png)
+    ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/bc151143-daa2-4465-9ad9-6c10f633f3b8)
 
-    ![alt text](image-6.png)
-    
+    ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/349517af-12c0-4fff-b9de-baacddc89761)
+
     **Search**
-    ![alt text](image-8.png)
+![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/a73cd153-7bb4-4a3f-b2a9-df15c907f379)
 
-    ![alt text](image-9.png)
+    ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/5b883939-7dca-49c9-990f-f138e9f91af4)
+
     **Restaurant details**
-    ![alt text](image-10.png)
+    ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/b1a03f75-4013-4a2d-95b7-f3c765917e8f)
+
     **Login**
 
-    ![alt text](image-4.png)
+    ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/cb3ea919-5c54-4b54-b179-e2c7b8faf9ee)
+
 
     **Sign up**
-    ![alt text](image-3.png)
+    ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/bcc41330-e74e-4cbe-a5a7-d75bb911414d)
+
 
     For each one of the image shown is poosible to see three different aspects that we tried to optimize:
     - **FlameChart**: The FlameChart is divided into two main sections: the UI thread and the Raster thread. The UI thread is responsible for building the layout and rendering the components of the application, while the Raster thread is responsible for painting the pixels on the screen. By analyzing the FlameChart, we can identify any performance bottlenecks or inefficiencies that may be causing performance issues. We can see the time taken to build the layout and render the components of the application, as well as the time taken to paint the pixels on the screen.
@@ -92,15 +96,17 @@ In order to optimize the performance of the application, first we will evaluate 
 
 - **CPU Consumption**: We will analyze the CPU consumption of the application using the CPU profiler, here is provide the Bottom Up table where is possible to identify which methods are consuming more time and if a method is computationally expensive it is shown first, this is useful if we want to know how much time consumes each method and so suggest performance strategies. To use that we tap in the record section and execute the tasks in the app that we want to analyze, then we stop the record and we see the Bottom Up table.
 
-    - **Search a restaurant:** ![alt text](image-11.png)
+    - **Search a restaurant:** ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/cffd57ff-6d8a-4cb4-9862-a857d9495542)
 
-    - **See restaurant in map:** ![alt text](image-12.png)
+    - **See restaurant in map:** ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/044d92e2-d2d1-4fba-9274-b73908d5924c)
 
-    - **See restaurant details:** ![alt text](image-13.png)
 
-    - **Add a review:** ![alt text](image-14.png)
+    - **See restaurant details:** ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/679b710e-640b-4f5a-b7dd-90836cc3bc8b)
 
-    - **Filter by food cstegory:** ![alt text](image-15.png)
+    - **Add a review:** ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/bedb0bff-f71e-48e6-b046-73f5ac0b76cb)
+
+    - **Filter by food category:** ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/2fffe763-3b63-4310-9621-127c8c9f606d)
+
 
 ### Adopted Strategies
 
@@ -108,12 +114,14 @@ In order to optimize the performance of the application, first we will evaluate 
 
     In the MapPage class, the dispose method is used to clean up resources when the widget is removed from the widget tree. In this specific case, the dispose method is used to dispose of the _draggableController, which is a DraggableScrollableController. This controller is used to control the behavior of the DraggableScrollableSheet widget, which allows the bottom sheet to be dragged up and down.By calling _draggableController.dispose(), any resources held by the DraggableScrollableController are released, such as listeners or animations, preventing memory leaks and improving performance. This ensures that the controller is properly cleaned up and no longer holds references to objects that are no longer needed.
 
-    ![alt text](image-16.png)
+    ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/3f2bbb64-cd7a-46f3-8b17-c839f54a2d74)
+
 
 - **Avoiding Redundant Controller Initialization:** The team identifies that in a lot of class the initialization of contreollers is redundant,i.e. the controllers are initialized in the build method of the class, this is not a good practice because the controllers are initialized every time the build method is called, which can lead to performance issues and memory leaks. To avoid this, the team moves the initialization of the controllers to the initState method, which is called only once when the widget is first created. This ensures that the controllers are initialized only once and are not reinitialized every time the build method is called, improving performance and stability.
 
-    ![alt text](image-17.png)  
-    ![alt text](image-18.png)
+    ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/57911e7d-0b2f-4900-91ab-787ac41c1dfd)
+    ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/1a88436d-5fef-48a7-87e8-2691ba6b1ebf)
+
     ![alt text](image-19.png)
     ![alt text](image-20.png)
 
