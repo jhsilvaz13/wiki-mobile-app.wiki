@@ -121,28 +121,31 @@ In order to optimize the performance of the application, first we will evaluate 
 
     ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/57911e7d-0b2f-4900-91ab-787ac41c1dfd)
     ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/1a88436d-5fef-48a7-87e8-2691ba6b1ebf)
+    ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/5d0ec462-406a-41d1-8b00-a76b2df7f558)
+    ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/50773f7c-47e6-45af-ab07-795e68be9b17)
 
-    ![alt text](image-19.png)
-    ![alt text](image-20.png)
 
 
 - **Correct CPU intensive methods:** The team identifies with the CPU profiler that the app does not have any method that is computationally expensive, so we dont have to worry about that, but we have to be careful with the methods that we implement in the future, because if we have a method that is computationally expensive, it can cause performance issues and slow down the app. To avoid this, we can use performance optimization techniques such as memoization, lazy loading, or caching to reduce the computational complexity of the method and improve performance. According to the Bottom Up table, the methods that are computationally expensive are shown first, so we can identify them and as you can see in the images above, the methods not consume a lot of time.
 
-    ![alt text](image-21.png)
+    ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/4efda94b-e0f8-439e-84db-8c8e7e88537e)
+
 
 - **Changing initialization of map:** To optimize the MapPage widget, consider reducing unnecessary widget rebuilds by using const constructors where possible, optimizing the GoogleMap widget by creating it once in the initState method, minimizing setState calls, disposing resources properly in the dispose method, and removing unnecessary widgets to simplify the widget tree and improve performance. These optimizations can help reduce unnecessary overhead and improve the efficiency of the widget.
 
-    ![alt text](image-22.png)
+    ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/4bda6de0-662d-42a6-bab8-36abd01802c8)
+
 
 ### Results
 
 As results we have some optimization mainly in memory usage, GPU and CPU consumption, the app is more efficient and stable, the memory usage is low, the GPU consumption is low and the CPU consumption is low, so the app is more efficient and stable. We can see that now for the intances declared by classes the number of instances is lower than before, it is result of avoid redundant controller initialization or other classes that we use in the app, next we can see the results that shows that indeed the number of instances is lower than before.
 
-![alt text](image-23.png)
+![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/1eb821dd-7dd9-4147-a220-ed55ee6f15e2)
 
 Also as a effect of optimize the map initialization we can see that the time taken to build the layout and render the components of the application is lower than before now are not janks on the app, the time taken to paint the pixels on the screen is lower than before, the number of raster tasks is lower than before, the number of raster frames is lower than before and the time taken to rasterize the frames is lower than before, so the app is more efficient and stable.
 
-![alt text](image-24.png)
+![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/a51e1d28-0623-4298-b2d7-bda6535d6b86)
+
 ## 3. List of Funcionalities
 
 Next we will list all the functionalities that we will deliver in this sprint, including those that we already had in Sprint 2 and Sprint 3.
