@@ -166,6 +166,19 @@ This question serves as a catalyst for enabling users to provide feedback direct
 
 ### Business Questions for Sprint 4 (cada uno debe tener 1)
 
+### Type 3
+
+**How many times is a user using the add review feature, is it really being used?**
+
+Rationale:
+
+By analyzing how frequently users utilize the "Add Review" feature, we can gauge its adoption rate among our user base. High usage indicates that users find this feature valuable, while low usage may suggest potential issues such as lack of awareness, usability problems, or limited perceived value. This measurement will help us determine whether our investment in developing and maintaining the review feature is justified, and if not, guide us on potential areas for improvement.
+
+![db091327-db2f-42b6-9e78-5b0c975ea571](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/ba4f22dd-f395-45f0-993f-a19aa0200258)
+
+![WhatsApp Image 2024-05-26 at 12 38 17 AM](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/51c706c4-2a5d-4326-8356-dcb0ebe39a43)
+
+
 ## Eventual Connectivity Strategy
 
 ## Local Storage Strategy
