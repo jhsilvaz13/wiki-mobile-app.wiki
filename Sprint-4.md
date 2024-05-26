@@ -121,6 +121,8 @@ Next we will list all the functionalities that we will deliver in this sprint, i
 
 ### Business Questions for Sprint 2 (cada uno debe tener 1)
 
+### Type 1:
+
 **What percentage of sessions without failure navigate the application successfully during the last 7 days?**
 
 Rationale: One of the most important metrics for evaluating the application's performance and user experience is the success rate of user sessions. By tracking the percentage of sessions that navigate the application without any failures, we can gain valuable insights into the overall reliability and stability of the application. This data enables us to identify potential issues or bottlenecks that may be hindering user interactions and take proactive measures to address them.
