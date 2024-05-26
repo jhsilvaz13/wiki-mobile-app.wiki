@@ -102,6 +102,39 @@ In order to optimize the performance of the application, first we will evaluate 
 
     - **Filter by food cstegory:** ![alt text](image-15.png)
 
+### Adopted Strategies
+
+- **Dispose to reduce memory leaks:** Using dispose in Flutter is beneficial for cleaning up resources and preventing memory leaks. When you dispose of objects such as controllers, animation controllers, or streams, you release any resources they hold, such as memory or open connections. This can lead to improved performance and stability in your app, especially over time or in long-running apps. Additionally, disposing of objects properly is a good practice for maintaining a clean and organized codebase, making it easier to understand and maintain your Flutter projects.
+
+    In the MapPage class, the dispose method is used to clean up resources when the widget is removed from the widget tree. In this specific case, the dispose method is used to dispose of the _draggableController, which is a DraggableScrollableController. This controller is used to control the behavior of the DraggableScrollableSheet widget, which allows the bottom sheet to be dragged up and down.By calling _draggableController.dispose(), any resources held by the DraggableScrollableController are released, such as listeners or animations, preventing memory leaks and improving performance. This ensures that the controller is properly cleaned up and no longer holds references to objects that are no longer needed.
+
+    ![alt text](image-16.png)
+
+- **Avoiding Redundant Controller Initialization:** The team identifies that in a lot of class the initialization of contreollers is redundant,i.e. the controllers are initialized in the build method of the class, this is not a good practice because the controllers are initialized every time the build method is called, which can lead to performance issues and memory leaks. To avoid this, the team moves the initialization of the controllers to the initState method, which is called only once when the widget is first created. This ensures that the controllers are initialized only once and are not reinitialized every time the build method is called, improving performance and stability.
+
+    ![alt text](image-17.png)  
+    ![alt text](image-18.png)
+    ![alt text](image-19.png)
+    ![alt text](image-20.png)
+
+
+- **Correct CPU intensive methods:** The team identifies with the CPU profiler that the app does not have any method that is computationally expensive, so we dont have to worry about that, but we have to be careful with the methods that we implement in the future, because if we have a method that is computationally expensive, it can cause performance issues and slow down the app. To avoid this, we can use performance optimization techniques such as memoization, lazy loading, or caching to reduce the computational complexity of the method and improve performance. According to the Bottom Up table, the methods that are computationally expensive are shown first, so we can identify them and as you can see in the images above, the methods not consume a lot of time.
+
+    ![alt text](image-21.png)
+
+- **Changing initialization of map:** To optimize the MapPage widget, consider reducing unnecessary widget rebuilds by using const constructors where possible, optimizing the GoogleMap widget by creating it once in the initState method, minimizing setState calls, disposing resources properly in the dispose method, and removing unnecessary widgets to simplify the widget tree and improve performance. These optimizations can help reduce unnecessary overhead and improve the efficiency of the widget.
+
+    ![alt text](image-22.png)
+
+### Results
+
+As results we have some optimization mainly in memory usage, GPU and CPU consumption, the app is more efficient and stable, the memory usage is low, the GPU consumption is low and the CPU consumption is low, so the app is more efficient and stable. We can see that now for the intances declared by classes the number of instances is lower than before, it is result of avoid redundant controller initialization or other classes that we use in the app, next we can see the results that shows that indeed the number of instances is lower than before.
+
+![alt text](image-23.png)
+
+Also as a effect of optimize the map initialization we can see that the time taken to build the layout and render the components of the application is lower than before now are not janks on the app, the time taken to paint the pixels on the screen is lower than before, the number of raster tasks is lower than before, the number of raster frames is lower than before and the time taken to rasterize the frames is lower than before, so the app is more efficient and stable.
+
+![alt text](image-24.png)
 ## 3. List of Funcionalities
 
 Next we will list all the functionalities that we will deliver in this sprint, including those that we already had in Sprint 2 and Sprint 3.
@@ -112,16 +145,11 @@ Next we will list all the functionalities that we will deliver in this sprint, i
 
 ### New Features
 
-**Flutter Group**
+## Business Questions
 
-* Add New review view.
-* Users can comment on each restaurant what they want. 
-* SQL local for reviews
-* SQL local for products
+Next we will specify what are our Business Questions for this sprint.
 
 ### Business Questions for Sprint 2 (cada uno debe tener 1)
-
-### Type 1:
 
 **What percentage of sessions without failure navigate the application successfully during the last 7 days?**
 
@@ -130,17 +158,6 @@ Rationale: One of the most important metrics for evaluating the application's pe
 In order to answer this question, we will implement a robust event tracking system that captures user interactions and session data, enabling us to calculate the success rate of user sessions. Through **Crashlytics**, we will monitor and analyze user sessions to identify any failures or issues that may occur during navigation. On this case we have the following graph. On this we see that the percentage of sessions without failure navigate the application successfully on April 26th was 18.18%, thats means that 18.18% of the users navigate the application without any failure on that day. Our objective is to increase this percentage the maximum possible during the next days.
 
 ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/b83afe5e-01d3-400d-98f6-e301e09d7011)
-
-### Type 3:
-
-**Which feature of the filters categories is the most used within the APP?**
-
-Rationale:
-
-This question enables us to track the usage patterns of various feature categories, offering valuable insights for informed decision-making regarding future feature updates or removals. By analyzing user engagement with each category, we gain a deeper understanding of user preferences and behaviors, allowing us to prioritize the development and deployment of new features that align with user interests and needs. Additionally, this data empowers us to identify underutilized features that may warrant further optimization or removal to streamline the user experience and enhance overall satisfaction.
-
-![326134942-93fae061-a458-4907-bb27-98d0df56c281](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/017223ad-6165-4390-b096-3ef49dab904d)
-
 
 ### Business Questions for Sprint 3 (cada uno debe tener 1)
 
@@ -154,40 +171,16 @@ Basically, we want to know which view is most preferred by users to search for r
 
 ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/cafdd74a-72e4-49bb-8568-d7a1dde0d4d3)
 
-### Type 4
-
-**Which restaurant is being clicked more by the user?**
-
-Rationale:
-
-This question serves as a catalyst for enabling users to provide feedback directly to each restaurant within the app. By facilitating this feedback loop, restaurants gain invaluable insights into customer experiences and preferences. Armed with this data, restaurants can strategically adjust their business tactics and operational strategies to enhance customer satisfaction and drive growth by getting more clicks in the App.
-
-![326135779-4d76b68e-1045-409e-88cb-85cde897d190](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/1d1cd8fc-99d7-441a-ab01-c46e03429279)
-
 ### Business Questions for Sprint 4 (cada uno debe tener 1)
-
-### Type 3
-
-**How many times is a user using the add review feature, is it really being used?**
-
-Rationale:
-
-By analyzing how frequently users utilize the "Add Review" feature, we can gauge its adoption rate among our user base. High usage indicates that users find this feature valuable, while low usage may suggest potential issues such as lack of awareness, usability problems, or limited perceived value. This measurement will help us determine whether our investment in developing and maintaining the review feature is justified, and if not, guide us on potential areas for improvement.
-
-![db091327-db2f-42b6-9e78-5b0c975ea571](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/ba4f22dd-f395-45f0-993f-a19aa0200258)
-
-![WhatsApp Image 2024-05-26 at 12 38 17 AM](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/51c706c4-2a5d-4326-8356-dcb0ebe39a43)
-
 
 ## Eventual Connectivity Strategy
 
 ## Local Storage Strategy
 
-For this sprint, we've developed a new strategy for local storage. Our approach ensures that all product data is stored locally when there is no internet connectivity, while all reviews are stored in SQLite. This decision was made with the user experience in mind, particularly for situations where users lack internet access but still want to find something to eat. For example, if a user is on the basement floor of RGD or the first floor of ML and has a poor connection, they will still be able to see the available products for the restaurant they are interested in. Regarding to reviews, we wanted to make sure that even though there is no connection, the user is able to see if there is a similar conception about a restaurant between other users.
-
 ## Multi-threading Strategy
 
 ## Caching Strategy
+
 
 ## 4. Ethics Video
 
