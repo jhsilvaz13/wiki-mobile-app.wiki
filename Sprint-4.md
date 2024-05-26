@@ -58,8 +58,6 @@ Next we will list all the functionalities that we will deliver in this sprint, i
 
 ### New Features
 
-## Business Questions
-
 Next we will specify what are our Business Questions for this sprint.
 
 ### Business Questions for Sprint 2 (cada uno debe tener 1)
