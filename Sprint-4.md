@@ -183,7 +183,7 @@ By analyzing how frequently users utilize the "Add Review" feature, we can gauge
 
 ## Local Storage Strategy
 
-For this sprint, we've developed a new strategy for local storage. Our approach ensures that all product data is stored locally when there is no internet connectivity, while all reviews are stored in SQLite. This decision was made with the user experience in mind, particularly for situations where users lack internet access but still want to find something to eat. For example, if a user is on the basement floor of RGD or the first floor of ML and has a poor connection, they will still be able to see the available products for the restaurant they are interested in.
+For this sprint, we've developed a new strategy for local storage. Our approach ensures that all product data is stored locally when there is no internet connectivity, while all reviews are stored in SQLite. This decision was made with the user experience in mind, particularly for situations where users lack internet access but still want to find something to eat. For example, if a user is on the basement floor of RGD or the first floor of ML and has a poor connection, they will still be able to see the available products for the restaurant they are interested in. Regarding to reviews, we wanted to make sure that even though there is no connection, the user is able to see if there is a similar conception about a restaurant between other users.
 
 ## Multi-threading Strategy
 
