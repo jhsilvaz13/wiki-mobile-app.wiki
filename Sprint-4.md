@@ -112,6 +112,8 @@ Next we will list all the functionalities that we will deliver in this sprint, i
 
 ### New Features
 
+**Flutter Group**
+
 * Add New review view.
 * Users can comment on each restaurant what they want. 
 * SQL local for reviews
