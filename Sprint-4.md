@@ -181,6 +181,17 @@ Basically, we want to know which view is most preferred by users to search for r
 
 ### Business Questions for Sprint 4 (cada uno debe tener 1)
 
+### Type 4:
+
+** When people uses the map, in which location they are usually located?**
+
+Rationale: The map view is one of the most important features of the application, as it allows users to visualize the location of restaurants and navigate to them. By analyzing the location data of users who use the map view, we can gain valuable insights into user behavior and preferences, enabling us to optimize the user experience and tailor our services to meet user needs. This data can help us identify popular locations, user trends, and potential areas for expansion or improvement. This information could be used by restaurants to target specific areas or demographics, or by the app to provide personalized recommendations based on user location.
+
+![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/a2624e8a-98f5-4023-aac1-eebe00469ce4)
+
+![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/1f75485c-96b1-42f6-80b8-4d731f12d4d8)
+
+
 ## Eventual Connectivity Strategy
 
 ## Local Storage Strategy
