@@ -1,7 +1,7 @@
 # Sprint 4 – Detailed Description
 Here you can find a detailed description of what you have to deliver this sprint.
 ### Deliverable Description
-1. If you haven’t done it yet, implement all the features from Sprint 2 and 3. If you have to change or improve any feature because of the feedback that you received in the oral exam, you should do it.
+1. If you haven’t done it yet, implement all the features from Sprint 2 and 3. If you have to change or improve any feature because of the feedback that you received in theoral exam, you should do it.
 
 2. **[Max 10 points]** Propose and justify the value proposition of your app basing on your implemented features, implemented business  questions, proposed revenue  model, and collected data. (This is evaluated in the Wiki)
 
@@ -48,6 +48,49 @@ a. If you are a group of X, you should implement X BQs in total; each of you mus
 
 ## 2. Micro-optimization strategies
 
+### Flutter
+In order to optimize the performance of the application, first we will evaluate the performance using the profiling tool flutter devtools. WiIth the dashboard provided by the tool we can see the performance of the application; memory usage, CPU and GPU consumption, network usage and multithreading are the principal metrics that we will analyze. After that we will implement the optimization strategies and then we will use the profiling tool again to test the modified features if it has improved the performance of the application.
+
+- **Memory Usage**: We will analyze the memory usage of the application to identify any memory leaks or inefficient memory management that may be causing performance issues. By optimizing memory usage, we can improve the overall performance and stability of the application. As developer we avoid creating unnecessary objects, reuse objects when possible and use efficient data structures to minimize memory usage as dictionaries. The app doesnt use memory as data storage because all data provides from the backend services or the local storage. So for test the app we run the app and we see the memory usage on the dashboard of the profiling tool while using the app and different functionalities. As is shown on the image below, the memory use implicit by us, which is **Dart/Flutter** is very low, so we dont have to worry about this.
+
+    ![alt text](image.png)
+
+    Also in the image are shown the events represent by purple triangles and the VM GC, i.e. the Virtual Machine garbage collector events. The garbage collector is a process that automatically frees up memory by deleting objects that are no longer needed. The garbage collector runs periodically to clean up memory and prevent memory leaks. The VM GC are managed by the Dart Virtual Machine and are responsible for cleaning up memory used by Dart objects. The VM GC events are shown in the timeline to indicate when the garbage collector runs and how much memory is freed up, that funcionalities is managed by the Dart Virtual Machine and we dont have to worry about that. Finally for the char is neccesary to mention that the orange line represents the RSS (Resident Set Size) of the application, which is the amount of memory that the application is currently using. The RSS is a measure of the memory consumption of the application and is used to monitor the memory usage of the application. The RSS also is managed by the Dart Virtual Machine and we dont have to worry about that.
+
+    As a second stragy we use the profile memory to see the total quantity of intances declared by classes the we use in the app, as in shown in the image some clases have a lot of instances declared, so we have to be careful with the use of that classes and the instances that we create, here is a possibility to implement a memory optimization strategy that reduce the number of instances declared by classes and improve the performance of the app.
+
+    ![alt text](image-1.png)
+
+- **GPU Consumption**: We will analyze the GPU consumption of the application to identify any performance bottlenecks or inefficiencies that may be causing performance issues. By optimizing GPU consumption, we can improve the overall performance and responsiveness of the application. With this objective we will analyze the GPU consumption using the performance view of dev tools, on this we can measure and analyze frame construction, for each principal view of the app we analyze the frame construction seeing the UI and Rester time shown in the FlameChart.
+
+    **Home**
+    ![alt text](image-5.png)
+
+    **Map**
+    ![alt text](image-7.png)
+
+    ![alt text](image-6.png)
+    
+    **Search**
+
+    ![alt text](image-8.png)
+
+    ![alt text](image-9.png)
+    **Restaurant details**
+    ![alt text](image-10.png)
+    **Login**
+
+    ![alt text](image-4.png)
+
+    **Sign up**
+    ![alt text](image-3.png)
+
+For each one of the image shown is poosible to see three different aspects that we tried to optimize:
+- **FlameChart**: The FlameChart is divided into two main sections: the UI thread and the Raster thread. The UI thread is responsible for building the layout and rendering the components of the application, while the Raster thread is responsible for painting the pixels on the screen. By analyzing the FlameChart, we can identify any performance bottlenecks or inefficiencies that may be causing performance issues. We can see the time taken to build the layout and render the components of the application, as well as the time taken to paint the pixels on the screen.
+
+- **Raster Stats**: The Raster Stats section provides detailed information about the rasterization process, including the number of raster tasks, the number of raster frames, and the time taken to rasterize the frames. Also taking snapshots we can identify if exist overdraws on the app, which is a common issue that can cause performance issues.
+
+- **Timeline Events:** For the frames that are classified as Janks, i.e. frames that take more than 16ms to render, we can see the events that are causing the jank. By analyzing the timeline events, we can identify any performance bottlenecks or inefficiencies that may be causing the jank and take proactive measures to address them.
 ## 3. List of Funcionalities
 
 Next we will list all the functionalities that we will deliver in this sprint, including those that we already had in Sprint 2 and Sprint 3.
@@ -57,6 +100,8 @@ Next we will list all the functionalities that we will deliver in this sprint, i
 ### Features from Sprint 3
 
 ### New Features
+
+## Business Questions
 
 Next we will specify what are our Business Questions for this sprint.
 
