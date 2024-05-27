@@ -215,9 +215,8 @@ Rationale: The map view is one of the most important features of the application
 
 ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/1f75485c-96b1-42f6-80b8-4d731f12d4d8)
 
-
 ## Eventual Connectivity Strategy
-
+### Flutter
 ### Not searching for restaurants
 When the internet connection is lost, the app will display a message informing the user that the app is not able to search for restaurants due to the lack of internet connection. The user will be prompted to check their internet connection and try again later. This strategy is used to inform the user of the issue and provide guidance on how to resolve it. The app will periodically check for internet connectivity and display the message until the connection is restored.
 
