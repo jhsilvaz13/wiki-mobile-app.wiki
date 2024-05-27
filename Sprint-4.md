@@ -345,7 +345,7 @@ For this sprint, we've developed a new strategy for local storage. Our approach 
 **Products**
 ![Screenshot 2024-05-27 000954](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/b389a6f3-2811-4a95-ae52-f979dc686814)
 
-### Kottlin
+### Kotlin
 
 ## Multi-threading Strategy
 
@@ -401,6 +401,39 @@ checkNetworkStatusAsync is used to verify the network connection status without 
 
 Improvement:
 Keeps the main UI thread responsive, improving user experience.
+
+In this Sprint, the multithreading was also added to the register, the same way it was added to the login screen in sprint 3. It consists mainly on creating a process while the user tries to register, including the password and re-entering the password. If the password or for any conditions the user fails to register, it simply creates another process and starts again with the process of register, as seen in this snippet of code. Which basically resumes the management of exceptions in this process
+
+```dart
+
+private fun registerUser(email: String, password: String) {
+        CoroutineScope(Dispatchers.Main).launch {
+            try {
+                withContext(Dispatchers.IO) {
+                    firebaseAuth.createUserWithEmailAndPassword(email, password)
+                        .addOnCompleteListener { task ->
+                            launch {
+                                if (task.isSuccessful) {
+                                    val intent = Intent(this@SignUpActivity, SignInActivity::class.java)
+                                    startActivity(intent)
+                                    PreferenceManager.saveCredentials(this@SignUpActivity, email, password)
+                                } else {
+                                    withContext(Dispatchers.Main) {
+                                        Toast.makeText(this@SignUpActivity, task.exception?.toString(), Toast.LENGTH_SHORT).show()
+                                    }
+                                }
+                            }
+                        }
+                }
+            } catch (e: Exception) {
+                withContext(Dispatchers.Main) {
+                    Toast.makeText(this@SignUpActivity, e.message, Toast.LENGTH_SHORT).show()
+                }
+            }
+        }
+    }
+
+```
 
 ## Caching Strategy
 
