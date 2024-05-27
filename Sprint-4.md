@@ -232,7 +232,7 @@ How frequently do users of our app experience a lack of connectivity while using
 
 This question focuses on app monitoring, specifically detecting situations where users experience connectivity issues. The information obtained can help the development team understand the frequency and circumstances of these situations to improve the app's stability and performance.
 
-![BQ](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/9cd2985f-fdf1-423d-88b2-2b3b0e5f95ec)
+<img src="https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/9cd2985f-fdf1-423d-88b2-2b3b0e5f95ec" alt="BQ" width="300"/>
 
 
 ### Type 3:
