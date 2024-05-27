@@ -151,10 +151,15 @@ Also as a effect of optimize the map initialization we can see that the time tak
 Next we will list all the functionalities that we will deliver in this sprint, including those that we already had in Sprint 2 and Sprint 3.
 
 ### Features from Sprint 2
+- **User Registration and Login**
 
+- **Intuitive UI**
+
+- **Location Services**
+
+- **Navigation**
 ### Features from Sprint 3
 
-- User registration and login
 - Login without connection
 - Location services (current location user)
 - Category filter
@@ -165,6 +170,15 @@ Next we will list all the functionalities that we will deliver in this sprint, i
 - Autocomplete search
 
 ### New Features
+
+- Create a review
+- See reviews for a restaurant
+- See information of a restaurant in the map view
+- Search a restaurant
+- See the recommended products
+- Navigate offline in the map
+- See products for a restaurant
+- See products by categories
 
 
 ### Business Questions for Sprint 2 (cada uno debe tener 1)
@@ -193,7 +207,7 @@ Basically, we want to know which view is most preferred by users to search for r
 
 ### Type 4:
 
-** When people uses the map, in which location they are usually located?**
+**When people uses the map, in which location they are usually located?**
 
 Rationale: The map view is one of the most important features of the application, as it allows users to visualize the location of restaurants and navigate to them. By analyzing the location data of users who use the map view, we can gain valuable insights into user behavior and preferences, enabling us to optimize the user experience and tailor our services to meet user needs. This data can help us identify popular locations, user trends, and potential areas for expansion or improvement. This information could be used by restaurants to target specific areas or demographics, or by the app to provide personalized recommendations based on user location.
 
@@ -232,4 +246,4 @@ For achieve this we implement a splash screen that is shown when the app is open
 
 Following is the link to the video that we have prepared for the Ethics part of the project.
 
-[Video Ethics](https://youtu.be/DcqevsdBzNI)
+[Video Ethics](LINK)
