@@ -200,6 +200,14 @@ Rationale: The map view is one of the most important features of the application
 
 ## Caching Strategy
 
+### Save map local
+
+For this sprint we implement a caching strategy that allows the app to save the map locally, so that the map can be accessed offline. This is useful for users who may not have access to the internet or who want to save data usage. By caching the map locally, users can access the map and navigate to restaurants even when they are offline. This feature improves the user experience and provides added convenience for users who want to use the app in areas with limited or no internet connectivity.
+
+For achieve this we implement a splash screen that is shown when the app is opened, this screen is used to load the map and save it locally, is important to mention that the should be used at least once with internet connection to save the map locally, after that the map can be accessed offline. Also the map is limited to a specific area which is the area near to Universidad de los Andes well we know that the users of the app are mainly students of the university.
+
+![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/23acec66-1e3a-4fc3-a7c4-839b6d0b1896)
+
 
 ## 4. Ethics Video
 
