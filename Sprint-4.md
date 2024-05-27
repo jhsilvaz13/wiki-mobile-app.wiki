@@ -46,6 +46,7 @@ a. If you are a group of X, you should implement X BQs in total; each of you mus
 
 ## 1. Value Proposition
 
+> ***“With Foodes we offer to the comunity of Universidad de los Andes a platform where they can find the best restaurants near or inside to the university, now people not have to worry about where to eat, they can find the best restaurants with the best offers and the best reviews in our app. Is a perfect app for people who know the uni but also for who is new in the campus. So if you are a student, a teacher or a worker of the university, Foodes is the best option for you.“ ***
 ## 2. Micro-optimization strategies
 
 ### Flutter
