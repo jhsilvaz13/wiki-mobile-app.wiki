@@ -367,7 +367,7 @@ This code helps cut down on the amount of data stored in the app by organizing r
         val hours: Map<String, String>
     )
     ```
-**SQLite **
+**SQLite**
 
 ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/53950946/a1925237-2952-4e6b-8a81-e960aa91d9a2)
 
