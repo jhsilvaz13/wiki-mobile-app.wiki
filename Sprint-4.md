@@ -149,6 +149,12 @@ Also as a effect of optimize the map initialization we can see that the time tak
 
 ### Kotlin
 
+### Adopted Strategies
+
+### Results
+
+
+
 ## 3. List of Funcionalities
 
 Next we will list all the functionalities that we will deliver in this sprint, including those that we already had in Sprint 2 and Sprint 3.
