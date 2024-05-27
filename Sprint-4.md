@@ -518,19 +518,23 @@ Methods saveDataToCache and readDataFromCache handle saving the data to the devi
 
 we also implement this code :
 
- fun bind(restaurantModel: RestaurantModel?) {
-            tvRestaurantName.text = restaurantModel?.name
-            tvRestaurantAddress.text = "Address: "+restaurantModel?.address
-            tvRestaurantHours.text = "Today's Hours: " + getTodaysHours(restaurantModel?.hours!!)
+    ```kotlin
+    fun bind(restaurantModel: RestaurantModel?) {
+        tvRestaurantName.text = restaurantModel?.name
+        tvRestaurantAddress.text = "Address: "+restaurantModel?.address
+        tvRestaurantHours.text = "Today's Hours: " + getTodaysHours(restaurantModel?.hours!!)
 
-            Glide.with(thumbImage)
-                .load(restaurantModel?.image)
-                .diskCacheStrategy(DiskCacheStrategy.ALL) // Cachea todas las versiones de la imagen
-                .into(thumbImage)
-        }
-
+        Glide.with(thumbImage)
+            .load(restaurantModel?.image)
+            .diskCacheStrategy(DiskCacheStrategy.ALL) // Cachea todas las versiones de la imagen
+            .into(thumbImage)
+    }
+    ```
+so it saves all the versions of  the images 
 Improvement:
 Allows the application to load data even when offline, providing a seamless experience and faster loading times when the data is already available in the cache.
+
+ also the change of the images contributes to cache optimization by instructing the system to cache all versions of the image. Caching is a technique used to store data temporarily so that it can be retrieved quickly when needed again. By caching all versions of the image, including different sizes or resolutions, the app ensures that it doesn't need to fetch the image repeatedly from the internet or disk storage every time it's needed. This reduces the app's reliance on network requests and disk read operations, improving performance and user experience by providing quicker access to images. Additionally, caching all versions of the image allows the app to adapt dynamically to different display requirements without incurring the overhead of reloading or resizing images repeatedly. 
 
 ## 4. Ethics Video
 
