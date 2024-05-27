@@ -149,9 +149,21 @@ Also as a effect of optimize the map initialization we can see that the time tak
 
 ### Kotlin
 
+
+
 ### Adopted Strategies
 
-### Results
+After analyzing the performance of the application, we realized that there was room for improvement in the way threads were used. So we decided to implement several strategies to optimize its use.
+
+First, we focused on minimizing the time threads spent blocking or waiting. To do this, we reduced shared resource contention and minimized blocking I/O operations. We also began using asynchronous programming techniques to allow threads to continue working on other tasks instead of getting blocked.
+
+Then we made sure that we were using the correct number of threads. We discovered that we had too many threads, which led to excessive context switching and slowed down the application. So we reduced the number of threads to avoid this problem.
+
+Additionally, we implemented a thread pool to reuse threads instead of constantly creating and destroying new ones. This reduced the overhead associated with creating threads and improved application performance.
+
+Finally, we established a process of regularly monitoring the application's performance. This way, we were able to adjust his threading strategy as needed and ensure the application continued to run efficiently.
+****
+
 
 
 
