@@ -218,6 +218,17 @@ Rationale: The map view is one of the most important features of the application
 
 ## Eventual Connectivity Strategy
 
+### Not searching for restaurants
+When the internet connection is lost, the app will display a message informing the user that the app is not able to search for restaurants due to the lack of internet connection. The user will be prompted to check their internet connection and try again later. This strategy is used to inform the user of the issue and provide guidance on how to resolve it. The app will periodically check for internet connectivity and display the message until the connection is restored.
+
+As is shown in the image below for both view to search, when user is in map and when is in advanced search view, the app will display the same message.
+
+<img src="https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/7b7124e3-667e-4b64-829c-9a1ea41f0f5c" width="250">
+
+<img src="https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/1e469fff-34a7-42db-ae8d-264a7a7d7e01" width="250">
+
+
+
 ## Local Storage Strategy
 
 ## Multi-threading Strategy
