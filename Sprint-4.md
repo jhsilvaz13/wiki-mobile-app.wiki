@@ -169,10 +169,27 @@ Then we made sure that we were using the correct number of threads. We discovere
 Additionally, we implemented a thread pool to reuse threads instead of constantly creating and destroying new ones. This reduced the overhead associated with creating threads and improved application performance.
 
 Finally, we established a process of regularly monitoring the application's performance. This way, we were able to adjust his threading strategy as needed and ensure the application continued to run efficiently.
-****
+
+After analyzing the application's memory usage graph, several areas for improvement were identified. It was observed that there were significant spikes in memory usage at certain times, indicating that some activities were consuming a large amount of memory.
+
+First, it was decided to investigate the activities that were running during these memory usage spikes. By doing so, we were able to identify activities that were particularly memory-intensive and work to optimize these activities.
+
+Additionally, a memory management strategy was implemented to ensure that memory was freed efficiently after activities were completed. This involved removing unnecessary objects and releasing resources after use.
+
+The use of programming techniques that are more memory efficient was also considered. For example, we chose to use more efficient data structures and avoided the creation of unnecessary objects.
+
+Finally, a process of regular monitoring of the application's memory usage was established. This allowed us to adjust the memory management strategy as needed and ensure the application continued to run efficiently.
 
 
+### Results
 
+In terms of CPU usage, a notable reduction in resource consumption was achieved. Code optimizations, load balancing, and efficient thread management resulted in more balanced and efficient CPU usage. Additionally, implementing a thread pool reduced the overhead associated with creating and destroying threads, which also contributed to improved performance.
+
+Regarding memory usage, implementing an efficient memory management strategy and optimizing activities that were consuming a large amount of memory resulted in a significant decrease in memory usage. Removing unnecessary objects and freeing resources after use helped keep memory usage under control.
+
+Finally, establishing regular monitoring processes allowed optimization strategies to be adjusted as necessary, ensuring that the application continued to operate efficiently in the long term.
+
+The implemented optimization strategies resulted in a significant improvement in application performance, both in terms of CPU and memory usage. This demonstrates the value of a proactive and well-planned approach to performance optimization.
 
 ## 3. List of Funcionalities
 
