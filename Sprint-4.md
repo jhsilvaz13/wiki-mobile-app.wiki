@@ -210,6 +210,8 @@ Rationale: The map view is one of the most important features of the application
 
 ## Caching Strategy
 
+### Flutter
+
 ### Save map local
 
 For this sprint we implement a caching strategy that allows the app to save the map locally, so that the map can be accessed offline. This is useful for users who may not have access to the internet or who want to save data usage. By caching the map locally, users can access the map and navigate to restaurants even when they are offline. This feature improves the user experience and provides added convenience for users who want to use the app in areas with limited or no internet connectivity.
