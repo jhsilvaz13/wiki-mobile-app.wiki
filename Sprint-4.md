@@ -151,11 +151,29 @@ Also as a effect of optimize the map initialization we can see that the time tak
 
 ![WhatsApp Image 2024-05-27 at 00 42 18](https://github.com/jhsilvaz13/wiki-mobile-app/assets/78179214/58b24d43-61bb-4cf2-a7bc-72c00acdfee2)
 
+This graph represents the usage analysis of the application over time. The upper row shows CPU usage, which appears as a periodic spike, indicating efficient resource utilization.
+
+The lower part shows the various threads involved in the implementation of the application. One thread, labeled "e.resturantapp", appears to be consistently active throughout the investigation, indicating a well-designed and responsive application core
+
+All photos are clean and organized, with clear labeling of products. This makes it easier for developers to pinpoint potential challenges or areas for improvement. Color coding and breaking down shapes helps to understand the connections between different elements.
+
 
 ![WhatsApp Image 2024-05-27 at 00 43 12](https://github.com/jhsilvaz13/wiki-mobile-app/assets/78179214/2e8e1208-b9bd-4cfa-ad11-1546a9209b83)
 
+Green bars represent CPU usage over time. They exhibit periodic peaks, indicating efficient resource allocation and optimization of transactions as needed, without excessive or underutilized CPU cycles
+
+The blue bars below show the different threads running in the application. One particular thread, possibly the main application thread, shows consistent activity throughout the exposure time, indicating core application logic that is responsive and optimized
+
 
 ![WhatsApp Image 2024-05-27 at 00 43 39](https://github.com/jhsilvaz13/wiki-mobile-app/assets/78179214/1d3b939b-a75e-4f3d-9185-1c845cfd6351)
+
+The figure shows a memory usage graph over time for an application or system process. The graph is divided into several color-coded blocks, which represent memory regions or objects.
+
+The largest block, shown in dark green, occupies the largest proportion of the total memory, and indicates the original operation or process by which it was created. This section remains relatively stable throughout the exposure time, indicating effective memory management and minimal memory leaks or over-allocation
+
+The second largest blue block represents a separate memory region or component. This section also shows how memory is consistently used and controlled, which contributes to the overall stability and predictability of the system.
+
+Although the gray block is small, it plays an important role in controlling time or energy memory allocation. Its flexibility means that the system uses memory resources efficiently and releases them as needed, optimizing overall memory utilization.
 
 
 ### Adopted Strategies
