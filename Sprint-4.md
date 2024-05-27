@@ -273,6 +273,7 @@ The getRestaurantData method is updated to either fetch data from the network or
 These changes allow your application to efficiently manage network connectivity and maintain basic functionality even without an internet connection, thus improving the user experience.
 
 ## Local Storage Strategy
+For this sprint, we've developed a new strategy for local storage. Our approach ensures that all product data is stored locally when there is no internet connectivity, while all reviews are stored in SQLite. This decision was made with the user experience in mind, particularly for situations where users lack internet access but still want to find something to eat. For example, if a user is on the basement floor of RGD or the first floor of ML and has a poor connection, they will still be able to see the available products for the restaurant they are interested in
 
 ## Multi-threading Strategy
 
