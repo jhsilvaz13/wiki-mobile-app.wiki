@@ -228,7 +228,7 @@ Basically, we want to know which view is most preferred by users to search for r
 ### Business Questions for Sprint 4 (cada uno debe tener 1)
 
 ### Type 1: 
-How frequently do users of our app experience a lack of connectivity while using the app?
+**How frequently do users of our app experience a lack of connectivity while using the app?**
 
 This question focuses on app monitoring, specifically detecting situations where users experience connectivity issues. The information obtained can help the development team understand the frequency and circumstances of these situations to improve the app's stability and performance.
 
