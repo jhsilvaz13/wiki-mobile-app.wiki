@@ -184,7 +184,7 @@ Next we will list all the functionalities that we will deliver in this sprint, i
 - See products by categories
 
 
-### Business Questions for Sprint 2 (cada uno debe tener 1)
+### Business Questions for Sprint 2 
 
 ### Type 1
 **What percentage of sessions without failure navigate the application successfully during the last 7 days?**
@@ -212,7 +212,7 @@ This question enables us to track the usage patterns of various feature categori
 ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/0385c5a7-ded6-4b02-aa9b-8ef55cf04b0b)
 
 
-### Business Questions for Sprint 3 (cada uno debe tener 1)
+### Business Questions for Sprint 3 
 
 ### Type 4
 **Which restaurant is being clicked more by the user?**
@@ -239,7 +239,7 @@ Rationale: Similar to the previous question, this directly addresses user pain p
 
 To answer this questions we must. Gather feedback from users through surveys, reviews, or direct communication channels. Ask them about their experience using the app and if they encountered any difficulties or frustrations.
 
-### Business Questions for Sprint 4 (cada uno debe tener 1)
+### Business Questions for Sprint 4 
 
 ### Type 1: 
 **How frequently do users of our app experience a lack of connectivity while using the app?**
