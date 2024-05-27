@@ -154,6 +154,16 @@ Next we will list all the functionalities that we will deliver in this sprint, i
 
 ### Features from Sprint 3
 
+- User registration and login
+- Login without connection
+- Location services (current location user)
+- Category filter
+- Restaurants located in map screen
+- See offers
+- See restaurant details
+- External google services how to go to a restaurant
+- Autocomplete search
+
 ### New Features
 
 
