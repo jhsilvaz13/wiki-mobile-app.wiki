@@ -149,6 +149,13 @@ Also as a effect of optimize the map initialization we can see that the time tak
 
 ### Kotlin
 
+![WhatsApp Image 2024-05-27 at 00 42 18](https://github.com/jhsilvaz13/wiki-mobile-app/assets/78179214/58b24d43-61bb-4cf2-a7bc-72c00acdfee2)
+
+
+![WhatsApp Image 2024-05-27 at 00 43 12](https://github.com/jhsilvaz13/wiki-mobile-app/assets/78179214/2e8e1208-b9bd-4cfa-ad11-1546a9209b83)
+
+
+![WhatsApp Image 2024-05-27 at 00 43 39](https://github.com/jhsilvaz13/wiki-mobile-app/assets/78179214/1d3b939b-a75e-4f3d-9185-1c845cfd6351)
 
 
 ### Adopted Strategies
