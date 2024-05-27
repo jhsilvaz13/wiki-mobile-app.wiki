@@ -235,9 +235,9 @@ Rationale
 
 By analyzing how frequently users utilize the "Add Review" feature, we can gauge its adoption rate among our user base. High usage indicates that users find this feature valuable, while low usage may suggest potential issues such as lack of awareness, usability problems, or limited perceived value.
 
-![326135779-4d76b68e-1045-409e-88cb-85cde897d190](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/cddd22de-e70d-40c3-a4af-db7c496728c0)
-![326134942-93fae061-a458-4907-bb27-98d0df56c281](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/1dcc4c96-27ca-49e4-a19e-57527386805f)
+![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/841d7ea6-8b72-4d55-8f0a-b0aa91d70d5e)
 
+![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/99a9076e-5186-4abf-a05e-b4a4b60879e5)
 
 
 ### Type 4:
