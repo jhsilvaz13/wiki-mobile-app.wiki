@@ -227,11 +227,101 @@ As is shown in the image below for both view to search, when user is in map and 
 
 <img src="https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/1e469fff-34a7-42db-ae8d-264a7a7d7e01" width="250">
 
+### Kotlin 
 
+Added a method checkNetworkStatusAsync to check network status asynchronously.
+```dart
+class NetworkService(private val context: Context) {
+
+    fun checkNetworkStatusAsync(onResult: (Boolean) -> Unit) {
+        val handler = Handler(Looper.getMainLooper())
+        handler.post {
+            onResult(isConnected())
+        }
+    }
+
+}
+```
+
+Modified onCreate to use checkNetworkStatusAsync for asynchronous network status checking
+checkNetworkStatusAsync is used to verify the network connection status without blocking the main thread.
+
+```dart
+override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_main)
+
+        networkService = NetworkService(this)
+
+        val actionBar: ActionBar? = supportActionBar
+        actionBar?.title = "Restaurant List"
+
+        // Asynchronously check network status
+        networkService.checkNetworkStatusAsync { isConnected ->
+            if (isConnected) {
+                val restaurantModel = getRestaurantData(true)
+                initRecyclerView(restaurantModel)
+            } else {
+                val restaurantModel = getRestaurantData(false)
+                initRecyclerView(restaurantModel)
+                Toast.makeText(this, "No internet connection", Toast.LENGTH_SHORT).show()
+            }
+        }
+```
+NetworkService: We have added a checkNetworkStatusAsync method to check the network status asynchronously using a Handler.
+The getRestaurantData method is updated to either fetch data from the network or load from cache based on the network availability.
+These changes allow your application to efficiently manage network connectivity and maintain basic functionality even without an internet connection, thus improving the user experience.
 
 ## Local Storage Strategy
 
 ## Multi-threading Strategy
+
+### Kotlin 
+
+NetworkService: We have added a checkNetworkStatusAsync method to check the network status asynchronously using a Handler.
+MainActivity: We have modified onCreate to use checkNetworkStatusAsync, allowing the network status to be checked without blocking the main thread. This is important to improve the user experience and keep the UI responsive.
+
+```dart
+class NetworkService(private val context: Context) {
+
+    fun checkNetworkStatusAsync(onResult: (Boolean) -> Unit) {
+        val handler = Handler(Looper.getMainLooper())
+        handler.post {
+            onResult(isConnected())
+        }
+    }
+
+}
+```
+This method was added to perform network status checks on a separate thread, ensuring that the main UI thread remains responsive and not blocked by potentially slow network operations.
+
+```dart
+
+ override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_main)
+
+        networkService = NetworkService(this)
+
+        val actionBar: ActionBar? = supportActionBar
+        actionBar?.title = "Restaurant List"
+
+        // Asynchronously check network status
+        networkService.checkNetworkStatusAsync { isConnected ->
+            if (isConnected) {
+                val restaurantModel = getRestaurantData(true)
+                initRecyclerView(restaurantModel)
+            } else {
+                val restaurantModel = getRestaurantData(false)
+                initRecyclerView(restaurantModel)
+                Toast.makeText(this, "No internet connection", Toast.LENGTH_SHORT).show()
+            }
+        }
+```
+checkNetworkStatusAsync is used to verify the network connection status without blocking the main thread.
+
+Improvement:
+Keeps the main UI thread responsive, improving user experience.
 
 ## Caching Strategy
 
@@ -252,6 +342,46 @@ For achieve this we implement a splash screen that is shown when the app is open
 <img src="https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/7c42ceba-109e-43ae-a6ed-b54e498e66af" width="250">
 <img src="https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/9f86d175-f5c5-4483-9922-167426e56780" width="250">
 <img src="https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/5b19ebe9-8bb3-47bf-a393-eed19b7b3c3f" width="250">
+
+### Kotlin
+
+The saveDataToCache and readDataFromCache methods are used to save and read data to local storage, allowing the application to work offline.
+These changes allow your application to efficiently manage network connectivity and maintain basic functionality even without an internet connection, thus improving the user experience.
+Implemented caching strategies using `saveDataToCache` and `readDataFromCache` methods
+
+```dart
+  private fun saveDataToCache(data: String) {
+        try {
+            val file = File(cacheDir, "restaurant_cache.json")
+            val writer = BufferedWriter(FileWriter(file))
+            writer.use {
+                it.write(data)
+            }
+        } catch (e: IOException) {
+            e.printStackTrace()
+        }
+    }
+
+    private fun readDataFromCache(): String? {
+        return try {
+            val file = File(cacheDir, "restaurant_cache.json")
+            val reader = BufferedReader(FileReader(file))
+            val stringBuilder = StringBuilder()
+            reader.useLines { lines ->
+                lines.forEach { stringBuilder.append(it) }
+            }
+            stringBuilder.toString()
+        } catch (e: IOException) {
+            e.printStackTrace()
+            null
+        }
+    }
+```
+The getRestaurantData method is updated to either fetch data from the network or load from cache based on the network availability.
+Methods saveDataToCache and readDataFromCache handle saving the data to the device's cache and reading from it, respectively.
+
+Improvement:
+Allows the application to load data even when offline, providing a seamless experience and faster loading times when the data is already available in the cache.
 
 ## 4. Ethics Video
 
