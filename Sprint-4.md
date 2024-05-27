@@ -147,6 +147,8 @@ Also as a effect of optimize the map initialization we can see that the time tak
 
 ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/a51e1d28-0623-4298-b2d7-bda6535d6b86)
 
+### Kotlin
+
 ## 3. List of Funcionalities
 
 Next we will list all the functionalities that we will deliver in this sprint, including those that we already had in Sprint 2 and Sprint 3.
