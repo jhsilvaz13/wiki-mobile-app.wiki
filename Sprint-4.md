@@ -215,6 +215,8 @@ This question serves as a catalyst for enabling users to provide feedback direct
 
 ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/1de6844b-f5d0-40bb-9836-297931a6c8e1)
 
+### Type 2
+
 **Which view between Map and Home is most preferred by users to search restaurants?**
 
 Rationale: So as you see our application has two main views, the Home and the Map. The Home view displays a list of restaurants with their respective offers, while the Map view shows the location of each restaurant on a map. By analyzing user interactions with these two views, we can gain valuable insights into user preferences and behaviors, enabling us to optimize the user experience and prioritize feature development based on user interests. 
@@ -224,6 +226,19 @@ Basically, we want to know which view is most preferred by users to search for r
 ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/cafdd74a-72e4-49bb-8568-d7a1dde0d4d3)
 
 ### Business Questions for Sprint 4 (cada uno debe tener 1)
+
+### Type 3:
+
+**How many times is a user using the add review feature, and is it really being used?**
+
+Rationale
+
+By analyzing how frequently users utilize the "Add Review" feature, we can gauge its adoption rate among our user base. High usage indicates that users find this feature valuable, while low usage may suggest potential issues such as lack of awareness, usability problems, or limited perceived value.
+
+![326135779-4d76b68e-1045-409e-88cb-85cde897d190](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/cddd22de-e70d-40c3-a4af-db7c496728c0)
+![326134942-93fae061-a458-4907-bb27-98d0df56c281](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/1dcc4c96-27ca-49e4-a19e-57527386805f)
+
+
 
 ### Type 4:
 
@@ -292,7 +307,17 @@ The getRestaurantData method is updated to either fetch data from the network or
 These changes allow your application to efficiently manage network connectivity and maintain basic functionality even without an internet connection, thus improving the user experience.
 
 ## Local Storage Strategy
-For this sprint, we've developed a new strategy for local storage. Our approach ensures that all product data is stored locally when there is no internet connectivity, while all reviews are stored in SQLite. This decision was made with the user experience in mind, particularly for situations where users lack internet access but still want to find something to eat. For example, if a user is on the basement floor of RGD or the first floor of ML and has a poor connection, they will still be able to see the available products for the restaurant they are interested in
+
+### Flutter
+
+For this sprint, we've developed a new strategy for local storage. Our approach ensures that all product data is stored locally when there is no internet connectivity, while all reviews are stored in SQLite. This decision was made with the user experience in mind, particularly for situations where users lack internet access but still want to find something to eat. For example, if a user is on the basement floor of RGD or the first floor of ML and has a poor connection, they will still be able to see the available products for the restaurant they are interested in.
+
+**Reviews**
+![Screenshot 2024-05-27 001011](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/8d4120d3-27f0-4bbe-9b20-77b1d9c73a84)
+
+**Products**
+![Screenshot 2024-05-27 000954](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/b389a6f3-2811-4a95-ae52-f979dc686814)
+
 
 ## Multi-threading Strategy
 
