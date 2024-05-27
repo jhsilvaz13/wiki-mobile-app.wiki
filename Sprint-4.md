@@ -206,8 +206,14 @@ For this sprint we implement a caching strategy that allows the app to save the 
 
 For achieve this we implement a splash screen that is shown when the app is opened, this screen is used to load the map and save it locally, is important to mention that the should be used at least once with internet connection to save the map locally, after that the map can be accessed offline. Also the map is limited to a specific area which is the area near to Universidad de los Andes well we know that the users of the app are mainly students of the university.
 
-![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/23acec66-1e3a-4fc3-a7c4-839b6d0b1896)
+**Map with connection**
 
+<img src="https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/23acec66-1e3a-4fc3-a7c4-839b6d0b1896" width="250">
+
+**Map without connection**
+<img src="https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/7c42ceba-109e-43ae-a6ed-b54e498e66af" width="250">
+<img src="https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/9f86d175-f5c5-4483-9922-167426e56780" width="250">
+<img src="https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/5b19ebe9-8bb3-47bf-a393-eed19b7b3c3f" width="250">
 
 ## 4. Ethics Video
 
