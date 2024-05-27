@@ -326,8 +326,11 @@ For this sprint, we've developed a new strategy for local storage. Our approach 
 **Products**
 ![Screenshot 2024-05-27 000954](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/b389a6f3-2811-4a95-ae52-f979dc686814)
 
+### Kottlin
 
 ## Multi-threading Strategy
+
+### Flutter
 
 This code employs a multithreading strategy using Dart's asynchronous programming features, specifically through the use of Future, async, and await. The getAllProducts function is marked as async, which enables it to perform asynchronous operations. When this function is called, it immediately returns a Future, allowing the program to continue executing other tasks without waiting for the function to complete. Inside the function, the await keyword is used to pause execution until the HTTP GET request completes. This request is made using the http.get method, which returns a Future that completes with the HTTP response. By awaiting this future, the function can process the response once it arrives, without blocking the main thread.
 
