@@ -195,6 +195,12 @@ In order to answer this question, we will implement a robust event tracking syst
 
 ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/b83afe5e-01d3-400d-98f6-e301e09d7011)
 
+### What is the average app loading time?**
+
+Rationale:Knowing motivation helps attract more reviews. Some motivators include feeling valued, helping others, or sharing their experience. This information helps tailor incentives and improve the review system.
+
+In order to answer this question,  when we open the app we, note down the time it takes for the app to fully load and become usable. You can simply use a stopwatch or the clock app on your phone to do this.
+
 ### Type 3:
 
 **Which feature of the filters categories is the most used within the APP?**
@@ -227,6 +233,12 @@ Basically, we want to know which view is most preferred by users to search for r
 
 ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/cafdd74a-72e4-49bb-8568-d7a1dde0d4d3)
 
+**Are there any pain points or areas for improvement in terms of ease of use and efficiency?**
+
+Rationale: Similar to the previous question, this directly addresses user pain points and guides efforts to improve ease of use and efficiency, leading to better user experience and engagement.
+
+To answer this questions we must. Gather feedback from users through surveys, reviews, or direct communication channels. Ask them about their experience using the app and if they encountered any difficulties or frustrations.
+
 ### Business Questions for Sprint 4 (cada uno debe tener 1)
 
 ### Type 1: 
@@ -249,6 +261,11 @@ By analyzing how frequently users utilize the "Add Review" feature, we can gauge
 
 ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/99a9076e-5186-4abf-a05e-b4a4b60879e5)
 
+**How long does a user take to search a restaurant?**
+
+Rationale:This information helps assess search efficiency and identify potential problems. If searches take too long, it could indicate issues with search functionality or user understanding. Identifying these issues helps improve search experience and save user time.
+
+To answer this questions we must use use the data from the app (App Analytics) you have a restaurant search app or platform, analyze user interaction data to understand how long users spend on the app, particularly during restaurant searches. Look for patterns in session duration, search queries, and other relevant metrics.
 
 ### Type 4:
 
