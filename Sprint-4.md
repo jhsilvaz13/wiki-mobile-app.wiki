@@ -184,6 +184,7 @@ Next we will list all the functionalities that we will deliver in this sprint, i
 
 ### Business Questions for Sprint 2 (cada uno debe tener 1)
 
+### Type 1
 **What percentage of sessions without failure navigate the application successfully during the last 7 days?**
 
 Rationale: One of the most important metrics for evaluating the application's performance and user experience is the success rate of user sessions. By tracking the percentage of sessions that navigate the application without any failures, we can gain valuable insights into the overall reliability and stability of the application. This data enables us to identify potential issues or bottlenecks that may be hindering user interactions and take proactive measures to address them.
@@ -192,9 +193,27 @@ In order to answer this question, we will implement a robust event tracking syst
 
 ![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/72768954/b83afe5e-01d3-400d-98f6-e301e09d7011)
 
+### Type 3:
+
+**Which feature of the filters categories is the most used within the APP?**
+
+Rationale:
+
+This question enables us to track the usage patterns of various feature categories, offering valuable insights for informed decision-making regarding future feature updates or removals. By analyzing user engagement with each category, we gain a deeper understanding of user preferences and behaviors, allowing us to prioritize the development and deployment of new features that align with user interests and needs. Additionally, this data empowers us to identify underutilized features that may warrant further optimization or removal to streamline the user experience and enhance overall satisfaction.
+
+![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/0385c5a7-ded6-4b02-aa9b-8ef55cf04b0b)
+
+
 ### Business Questions for Sprint 3 (cada uno debe tener 1)
 
-### Type 2:
+### Type 4
+**Which restaurant is being clicked more by the user?**
+
+Rationale:
+
+This question serves as a catalyst for enabling users to provide feedback directly to each restaurant within the app. By facilitating this feedback loop, restaurants gain invaluable insights into customer experiences and preferences. Armed with this data, restaurants can strategically adjust their business tactics and operational strategies to enhance customer satisfaction and drive growth by getting more clicks in the App.
+
+![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/69702936/1de6844b-f5d0-40bb-9836-297931a6c8e1)
 
 **Which view between Map and Home is most preferred by users to search restaurants?**
 
