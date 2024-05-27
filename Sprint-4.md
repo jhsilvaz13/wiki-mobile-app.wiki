@@ -329,6 +329,10 @@ For this sprint, we've developed a new strategy for local storage. Our approach 
 
 ## Multi-threading Strategy
 
+This code employs a multithreading strategy using Dart's asynchronous programming features, specifically through the use of Future, async, and await. The getAllProducts function is marked as async, which enables it to perform asynchronous operations. When this function is called, it immediately returns a Future, allowing the program to continue executing other tasks without waiting for the function to complete. Inside the function, the await keyword is used to pause execution until the HTTP GET request completes. This request is made using the http.get method, which returns a Future that completes with the HTTP response. By awaiting this future, the function can process the response once it arrives, without blocking the main thread.
+
+![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/98600889/be8c4be4-1746-49e1-8c05-823324564c23)
+
 ### Kotlin 
 
 NetworkService: We have added a checkNetworkStatusAsync method to check the network status asynchronously using a Handler.
