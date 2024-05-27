@@ -257,4 +257,4 @@ For achieve this we implement a splash screen that is shown when the app is open
 
 Following is the link to the video that we have prepared for the Ethics part of the project.
 
-[Video Ethics](LINK)
+[Video Ethics](https://youtu.be/zBPDq6XpEL4)
