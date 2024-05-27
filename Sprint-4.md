@@ -347,6 +347,30 @@ For this sprint, we've developed a new strategy for local storage. Our approach 
 
 ### Kotlin
 
+This code helps cut down on the amount of data stored in the app by organizing restaurant and menu details neatly in a special storage area called a SQLite database. Instead of keeping all the restaurant information directly within the app, like a big list, it stores things like restaurant names, addresses, and menus in a smart database format. This means the app doesn't have to store huge amounts of data itself, which can slow things down. Also, by using a format called JSON, it keeps the data compact and easy to manage. So, the app runs faster and uses less memory because it doesn't have to carry around all that extra data. Plus, because the info is stored locally, users can still check out restaurants even if they don't have an internet connection, making the app more reliable and handy for users on the go. Overall, it's a way of making the app work better while still giving users all the restaurant info they need.
+
+**data stored and format**
+
+    ```kotlin
+    data class Menu(
+        val name: String,
+        val price: Double,
+        val url: String
+    )
+    ```
+
+    ```kotlin
+    data class Restaurant(
+        val name: String,
+        val address: String,
+        val deliveryCharge: Int,
+        val hours: Map<String, String>
+    )
+    ```
+**SQLite **
+
+![image](https://github.com/jhsilvaz13/wiki-mobile-app/assets/53950946/a1925237-2952-4e6b-8a81-e960aa91d9a2)
+
 ## Multi-threading Strategy
 
 ### Flutter
@@ -491,6 +515,19 @@ Implemented caching strategies using `saveDataToCache` and `readDataFromCache` m
 ```
 The getRestaurantData method is updated to either fetch data from the network or load from cache based on the network availability.
 Methods saveDataToCache and readDataFromCache handle saving the data to the device's cache and reading from it, respectively.
+
+we also implement this code :
+
+ fun bind(restaurantModel: RestaurantModel?) {
+            tvRestaurantName.text = restaurantModel?.name
+            tvRestaurantAddress.text = "Address: "+restaurantModel?.address
+            tvRestaurantHours.text = "Today's Hours: " + getTodaysHours(restaurantModel?.hours!!)
+
+            Glide.with(thumbImage)
+                .load(restaurantModel?.image)
+                .diskCacheStrategy(DiskCacheStrategy.ALL) // Cachea todas las versiones de la imagen
+                .into(thumbImage)
+        }
 
 Improvement:
 Allows the application to load data even when offline, providing a seamless experience and faster loading times when the data is already available in the cache.
